@@ -1,0 +1,27 @@
+{
+  "accepted": true,
+  "desktop_root": "D:\\data\\OneDrive\\Desktop\\cpmodel",
+  "beats": 100,
+  "physiological_time_s": 85,
+  "mean_BrAr_mmhg": 91.49905767685541,
+  "LV_RV_mean_CO_L_min": [
+    5.0997407398837495,
+    5.099733717198875
+  ],
+  "artven_mean_flow_L_min": [
+    0.7648663616077597,
+    0.6120070832581843,
+    2.907029378521853,
+    0.8158339344896876,
+    5.09969143111059
+  ],
+  "maximum_artven_target_relative_error": 0.00020351165479459699,
+  "max_blood_volume_error_ml": 4.547473508864641e-12,
+  "max_air_volume_error_L": 0.0,
+  "geometry_and_microvascular_load_unchanged": true,
+  "source_feedback_frozen": true,
+  "state_cycle_relative_difference": 9.53355988257524e-12,
+  "circadapt_module_loaded": false,
+  "dll_required": false,
+  "matlab_required": false
+}

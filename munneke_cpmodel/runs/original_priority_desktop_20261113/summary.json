@@ -1,0 +1,44 @@
+{
+  "heart_backend": "Munneke2023_python_source",
+  "circulation_backend": "Munneke_original_ArtVen_Tube_no_coronary",
+  "beats": 2,
+  "end_time_s": 1.7,
+  "dt_s": 0.00025,
+  "physical_states": 76,
+  "patch_count": 20,
+  "coronary_network": false,
+  "coronary_supply_demand": false,
+  "max_blood_volume_error_ml": 0.000319318033689342,
+  "max_air_volume_error_L": 0.0,
+  "last_beat": {
+    "LV_RV_CO_L_min": [
+      5.418180313646609,
+      4.010150682332061
+    ],
+    "MAP_mmhg": 97.88670815457422,
+    "baroreceptor_pressure_mmhg": 97.84416677917494,
+    "mean_PAP_mmhg": 6.81868157789095,
+    "mean_RAP_mmhg": -2.4553603500379166,
+    "artven_flow_m3_s": [
+      1.4501393492430404e-05,
+      1.0731637215184746e-05,
+      5.210056446165349e-05,
+      1.5226403028941226e-05,
+      7.13046120988773e-05
+    ],
+    "min_cardiac_volume_ml": 19.70608690110746,
+    "blood_volume_ml": 1037.7287564229105,
+    "max_C": 1.8147434000225464,
+    "beat": 2,
+    "blood_volume_error_ml": 0.000319318033689342,
+    "air_volume_error_L": 0.0
+  },
+  "circadapt_module_loaded": false,
+  "dll_required": false,
+  "matlab_required": false,
+  "formal_steady_reference": true,
+  "clinical_validation": false,
+  "integration_coordinates": "munneke_log_asinh",
+  "blood_volume_error_limit_ml": 0.10377284480422377,
+  "exact_discrete_blood_conservation": false
+}

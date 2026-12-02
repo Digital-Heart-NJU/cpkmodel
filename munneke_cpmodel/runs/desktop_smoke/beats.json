@@ -1,0 +1,15 @@
+[
+  {
+    "beat": 1,
+    "boundary_pressure_error_mmhg": 4.9089555176351496e-05,
+    "blood_volume_error_ml": 1.9099388737231493e-11,
+    "air_volume_error_L": 4.274358644806853e-15,
+    "native_evaluations": 34,
+    "LV_RV_CO_L_min": [
+      7.626923695632582,
+      7.515376900998694
+    ],
+    "MAP_mmhg": 146.2793328181649,
+    "mean_RAP_mmhg": 0.9242751802334686
+  }
+]

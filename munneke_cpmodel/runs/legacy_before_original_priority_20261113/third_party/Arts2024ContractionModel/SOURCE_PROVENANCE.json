@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/CircAdapt/Arts2024ContractionModel",
+  "commit": "d8bebc1c9dc99031abe5412e09f1af9322aa276c",
+  "commit_url": "https://github.com/CircAdapt/Arts2024ContractionModel/commit/d8bebc1c9dc99031abe5412e09f1af9322aa276c",
+  "latest_default_branch_verified_on": "2026-11-12",
+  "commit_date_utc": "2024-03-25T12:04:22Z",
+  "commit_message": "minor fixes",
+  "upstream_file_count": 35,
+  "matlab_file_count": 34,
+  "upstream_files_unmodified": true,
+  "git_blob_and_sha256_verified": true,
+  "role": "心肺项目中的完整MATLAB参考源码；不参与默认2409仿真",
+  "equivalence_with_2409": "未验证",
+  "matlab_execution_performed": false
+}

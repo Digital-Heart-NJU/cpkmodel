@@ -3,8 +3,8 @@ import argparse
 from pathlib import Path
 import time as timer
 import numpy as np
-from .model import (CardiorespiratoryModel,odeca_beat,beat_data,beat_metrics,save_json)
-from .settings import DATA,PA
+from .model import (CardiorespiratoryModel,odeca_beat,beat_data,beat_metrics,save_json,blood_error_limit_ml)
+from .settings import DATA,PA,DEFAULT_DT
 
 COMMON_BEATS=100
 TARGET_P=12200/PA
@@ -79,6 +79,9 @@ def common_period(model,state):
     joined={k:np.concatenate([r[k] for r in rows]) for k in rows[0]}
     metric=beat_metrics(joined,model.period*COMMON_BEATS)
     metric['max_blood_volume_error_ml']=max_error
+    metric['integration_coordinates']=model.integration_coordinates
+    metric['initial_blood_volume_ml']=start_total*1e6
+    metric['blood_volume_error_limit_ml']=blood_error_limit_ml(model,start_total,85.)
     metric['max_air_volume_error_L']=air_error
     metric['max_chest_invariant_error_L']=chest_error
     metric['minimum_blood_compartment_volume_ml']=float(joined['states'][:,:22].min()*1e6)
@@ -136,7 +139,7 @@ def settle(model,state,folder,prefix,min_periods=3,max_periods=10,save_periods=T
     raise RuntimeError('预设共同周期轨迹收敛标准未达到，未输出正式标定初态')
 
 
-def run_source_feedback(folder,dt=.0005,feedback_beats=300):
+def run_source_feedback(folder,dt=DEFAULT_DT,feedback_beats=300):
     folder=Path(folder);folder.mkdir(parents=True,exist_ok=False)
     model=CardiorespiratoryModel(dt,use_calibrated=False);state=model.initial_state()
     save_json(folder/'protocol.json',dict(target_BrAr_mmhg=TARGET_P,target_CO_L_min=TARGET_Q,period_s=.85,
@@ -165,7 +168,7 @@ def run(folder):
     from .regional_calibration import match as regional_match
     from .rest_initialization import initialize
     folder=Path(folder);folder.mkdir(parents=True,exist_ok=False)
-    model=CardiorespiratoryModel(.0005,use_calibrated=False)
+    model=CardiorespiratoryModel(DEFAULT_DT,use_calibrated=False)
     save_json(folder/'protocol.json',dict(method='原AdaptRest血管Diameter与PFC初始化后冻结，再求根并独立验收',
         targets=dict(BrAr_mmhg=TARGET_P,CO_L_min=TARGET_Q,heart_period_s=.85),
         common_period_s=85,adjusted_parameters=['总模型血量','系统4个p0AV独立倍率'],

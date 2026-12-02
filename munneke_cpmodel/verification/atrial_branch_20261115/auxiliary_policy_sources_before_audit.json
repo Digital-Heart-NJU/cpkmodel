@@ -1,0 +1,16 @@
+{
+  "recorded_at_utc": "2026-11-15T13:45:56.155353+00:00",
+  "files": {
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\pressure_correction_20261114\\phase_convergence.py": "05ab4b01a200b3fe56145816041b231a82b457952f8215a30d314cd3d822e7c1",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\pressure_correction_20261114\\reassess_phase_verification.py": "1793568cb6c3ff1b243296ca4ef27ffaa6414eaad52b8b4579e13157ae735263",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\pressure_correction_20261114\\release_policy.py": "25c5c3c7b6d4ec23dad1437d4e205ab6a1a34bbd4eee29aeb85f59d51dcf9712",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_factorial_20261115\\new_dynamic_15.625us\\result_v2.json": "788ca7f4cbe5323157cad19c6a1da977adc2936ec507e27422b0bedabff86fd5"
+  },
+  "original_independent_run_already_started": true,
+  "full_grid_audit_not_yet_started": true,
+  "historical_installed_module_matches": {
+    "phase_convergence.py": true,
+    "reassess_phase_verification.py": true
+  },
+  "disclosure": "此清单未在独立coarse/fine启动前建立，不回填为起点审计；完整网格审计与新进程纯观测重评另核前后身份"
+}

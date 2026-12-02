@@ -1,0 +1,18 @@
+{
+  "status": "通过",
+  "heart_backend": "Munneke2023_python_source",
+  "manifest_files": 166,
+  "circadapt_module_loaded": false,
+  "dll_required": false,
+  "matlab_required": false,
+  "patch_count": 20,
+  "physical_states": 76,
+  "coronary_network": false,
+  "coronary_supply_demand": false,
+  "initial_cardiac_volumes_ml": [
+    32.651518443729735,
+    48.00627257658439,
+    94.95932541731024,
+    69.55525447096225
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-12",
+  "source_commit": "d8bebc1c9dc99031abe5412e09f1af9322aa276c",
+  "original_manifest_files_verified": 66,
+  "upstream_files_verified": 35,
+  "source_sha256_and_git_blob_match": true,
+  "matlab_source_files": 34,
+  "numerical_program_and_parameters_changed": false,
+  "validation_scope": "本次为源码资料与文档补充，核查文件身份、文档链接与原生库加载；不重跑数值仿真",
+  "matlab_execution_performed": false,
+  "equivalence_with_native_2409": "未验证"
+}

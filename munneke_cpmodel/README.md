@@ -1,27 +1,73 @@
-# Munneke 心肺模型
+# 当前默认：Munneke两房联合校正研究参考
 
-本目录保存用于 2026 年 11 月 13 日心腔压力对比的负荷匹配版本。它包含四腔五壁、20 个心肌 Patch、TriSeg 室间隔力学、心包、5 个 ArtVen 血管床、8 条 Tube 和自主呼吸。呼吸力学通过胸膜压单向作用于循环。模型包含 76 个物理状态和 1 个口端气量账本状态，并另存 Tube 波传播历史。
+2026-11-15：固定原20Patch心肌、激活、瓣膜与全部方程，仅在初始化联合调整循环负荷、等效血量和心包VRef，随后冻结；保持自主呼吸与原ArtVen/Tube。两房容积及静脉流量研究目标通过独立主/细步与完整网格检查。
+
+右房Vmax的55.8mL名义CMR筛查仍未通过，不称全指标健康或临床外部验证。肺静脉负流量原样保留，未截零。证据和原始图见verification/atrial_branch_20261115/REPORT.md；下文旧版本说明属于历史背景。
+
+# cpmodel：Munneke20Patch—原ArtVen/Tube—自主呼吸
+
+心脏与循环均由项目内Python源码直接运行，不调用circadapt模块、CircAdapt.dll、MEX或MATLAB运行时。MATLAB仅用于离线独立参考验证。
+
+当前包含20个心肌Patch（左房1、右房1、左室游离壁12、室间隔5、右室1）、四腔五壁、TriSeg、心包、6个心脏/大血管流量连接；外围为原5对ArtVen、8条非冠脉Tube和自主呼吸。没有冠脉网络、冠脉供需/耗氧、肾脏、慢体液或肺泡O₂/CO₂交换。
 
 ## 运行
 
-在 D 盘的仓库副本中，从仓库根目录执行以下 PowerShell 命令。脚本使用现有 `D:\anaconda\envs\biomodel\python.exe`，在本目录的 `runs/` 保存输出和缓存。
+仅使用已有环境D:/anaconda/envs/biomodel/python.exe。PowerShell：
 
-```powershell
-& .\munneke_cpmodel\run_windows.ps1 -Check
-& .\munneke_cpmodel\run_windows.ps1 -Beats 2 -Out 'runs\example'
-& .\munneke_cpmodel\run_windows.ps1 -Beats 100 -Out 'runs\pressure_flow_85s'
-```
+~~~powershell
+Set-Location -LiteralPath 'D:\data\OneDrive\Desktop\cpmodel'
+& .\run_windows.ps1 -Check
+& .\run_windows.ps1 -Beats 2 -Out 'runs\example'
+& .\run_windows.ps1 -Beats 1 -Out 'runs\example' -Resume
+& .\run_windows.ps1 -Beats 2 -DtUs 15.625 -Out 'runs\fine_example'
+~~~
 
-默认 500 微秒使用 `data/calibrated_reference.npz`。传入 `-DtUs 250` 使用对应的半步长标定参考。每搏输出心腔压、血管压、流量、容积与检查点。`cardiac_pressure` 为心腔源压，`node_pressure` 为计算连接流量的节点压。
+默认步长31.25微秒；15.625微秒用于独立半步长复核。250微秒未通过共同周期收敛，125/62.5与62.5/31.25微秒复核未达到全部观测0.5%门，因此不作为当前正式精度。脚本将临时文件、Python/Numba缓存及Matplotlib配置全部放在D盘本项目runs。已有输出目录不会被自动覆盖。
 
-## 参数和示例
+时间网格采用上述整分心周期的实际步长；不逐字复用原TimingInit中由名义Dt经ceil换算的网格规则。独立整搏对照使用两边相同的实际dt，证明的是相同输入/步长下的心脏计算一致；原PRef实际约1.00118ms的默认轨迹不作为逐点复现目标。
 
-- `data/` 保存心肌、血管、呼吸参数及冻结参考状态。初始化以 0.85 s 心周期、约 91.5 mmHg 参考压力和 5.1 L/min 心输出量为目标。正式运行冻结负荷参数。
-- `source_identity.json` 记录与历史实验完全匹配的 35 份模型源码及参数文件摘要。`manifest.json` 用于校验此目录的交付文件。
-- `example/pressure_flow.png` 展示历史 85 秒运行的末一个完整射血到射血周期。上排是压力，下排是流量，竖虚线标记同一时刻。`example/` 还保存绘图对应的压力数据和运行摘要。
+默认步长从data/calibrated_reference.npz初始化；15.625微秒使用独立稳定后的data/calibrated_reference_15p625us.npz。两者包含77个状态、匹配后的血管负荷、冻结心包VRef及全部波传播历史。当前为压力修正研究候选；右房最大容积名义筛查未通过，不称全指标健康基准，详细压力与数值验收见docs/压力修正与验收报告.md。源码或数值参数改变后，旧参考会被身份核验拒绝，不能继续标成已达稳态。旧物理坐标、16池、Arts2024、2409及不同波压力模式检查点均不能隐式续算。
 
-该版本用于研究计算，负荷匹配仅覆盖原设定的目标。肺动脉和两房压力仍有偏差，临床外部验证尚未完成。模型范围为心脏、体肺循环和自主呼吸力学。
+历史原MAP/CO及分支流量匹配诊断（不重建当前健康压力基准，默认只写结果，不覆盖冻结参考）：
 
-## 来源
+~~~powershell
+& .\run_calibration.ps1 -Out 'runs\recalibration'
+~~~
 
-心肌与 ArtVen/Tube 方程参考 [CircAdapt/Munneke2023 的固定提交](https://github.com/CircAdapt/Munneke2023/tree/85d9d8bdaddb6b09902ba3578cba1721caa6e145)，在本项目用 Python 实现。呼吸力学参考 Laudenzi、Dalmaso 和 Muller 的 Cardio-respiratory-model，呼吸模块的原始许可随附于 `third_party/respiratory_LICENSE`。冻结参考和示例属于本项目计算产物。
+## 循环与数值
+
+原ArtVen为Ca、Br、Ce、Fe、Pu，共10个血管容积；原8条Tube为AoBrAr、BrArCaAr、BrArCeAr、CeArFeAr、VcBrVe、BrVeCaVe、BrVeCeVe、CeVeFeVe。主动脉Ao和腔静脉Vc是连接节点，没有另加容积池。
+
+Tube保留壁本构、Womersley衰减、流速依赖阻抗、真实传播延迟、反射与waterfall。全部内部血液容积使用m³；输出为mmHg、mL、mL/s。
+
+状态为18血管＋52心脏＋6呼吸＋1口端气量账本，共77维；另保存Tube整搏q/pL/pR/uP/uD和左右延迟。心肌保留原4次材料—几何迭代与每次2次TriSeg修正。Numba只加速确定性计算，不减少迭代。
+
+心血管恢复原P2SVar/SVar2P/P2SVarDot的log/asinh坐标和OdeCA二阶推进顺序，输出与API仍为SI物理状态。心房/心室激活按原TimingInit的TimeAct及有序激活路径计算。极小心腔阻抗下，用同一节点方程的连接流平衡计算容积导数，避免压力相减放大舍入误差。自主呼吸方程保持不变，采用分段矩阵指数精确传播。输出在推进时保存，避免波历史被后续更新后改变早期输出。
+
+原log/asinh离散积分不精确保持血量。正式运行不改血量、不作归一化，但单独报告积分数值漂移；85秒漂移须小于初始模型血量0.01%，且细步长复核漂移小于主步长的0.4倍。不得将这一有限误差验收称为严格离散守恒或严格周期轨道。历史物理积分仅供明确诊断，其1e-6mL守恒界保留。旧检查点必须显式迁移为数值初猜并重新标定，不能直接续算或继承验收标签。
+
+## 外压与原源码的区别
+
+胸膜压作用于原Thorax覆盖的肺血管、四心腔及4条胸内Tube；心包仅包含心腔和心壁，不包含已删除冠脉。按用户授权，在健康压力基准初始化时将VRef与循环负荷联合标定，保留原心包公式、k=10及pAdapt=200Pa；正式运行冻结VRef并完整保存/恢复。全部心肌、壁量、激活和瓣膜参数保持原值。
+
+原调用链会把已含外压的反射源写入历史，再与跨壁DC基线及当前外压混合。自主呼吸下采用明确的跨壁波缓存：写反射历史前还原当前外压，节点处只加入一次当前外压。零外压下与原式一致；非零外压下属于明确的压力基准修正，不能声称所有原始MATLAB输出逐点相同。native_absolute模式保留供来源核对，正式模型使用transmural模式。
+
+## 负荷匹配与稳态
+
+当前修正目标事先固定为静息健康压力范围：MAP85–100mmHg、CO4.5–7.2L/min、末呼气RAP2–6/LAP6–12/mPAP10–20mmHg，另检验双室峰压、充盈代理、EF、四腔容积和主动脉/肺动脉收缩舒张压。2409仅作对照，不拟合它的原始曲线。心周期0.85s、自主呼吸周期5s固定。
+
+本次初始化联合调整七项：原PRef等效模型血量倍率、系统ArtVen微循环p0AV共同倍率、肺p0AV倍率、肺静脉A0、肺动脉A0、心包VRef及系统静脉p0共同倍率。系统动脉保留修正前已匹配几何，系统静脉从原PRef参考几何重建。初始化沿完整健康检查点延续，全部状态、心包VRef及Tube波历史共同决定分支，不能只用参数向量冷启动代替。正式运行关闭PFC、结构及心包适应；参数冻结，数值血量漂移单列，不归一化。
+
+呼吸与心动共同周期为85s（100心搏、17呼吸）。至少3段共同周期，连续两次压力、流量、血管容积、心肌状态及波历史归一化差≤0.2%；左右排量差≤0.2%，气量/胸壁不变量≤1e-8L，血液隔室容积为正。当前压力/EF范围通过；右房最大容积名义筛查未通过，按用户明确选择保留并报告。独立半步长复算全部源/节点压力、容积极值及EF，差≤0.5%，漂移比<0.4。完整积分网格用于事件测量，原2.5ms显示网格旧门并列通过；不要求不同呼吸相位的相邻心搏完全重合。
+
+详细数值与参考几何变化见data/calibrated_reference.json、docs/压力修正与验收报告.md及verification/pressure_correction_20261114。旧docs/联合模型标定报告.md和run_calibration.ps1描述原MAP约91.5、CO5.1及各器官流量目标，属于历史方案；该入口默认不发布参考。本次完整求解与路径记录保存在D盘科研工作区runs/pressure_correction_20261114。
+
+这里的血量是原参考循环的等效模型血量，不能当作人体约5L总血量。四腔容积仅按固定名义BSA1.8m²筛查，尚无CMR分割映射。最大容积时相压力是舒张末充盈代理，不等同已验证临床EDP；左房压力也不改名楔压。当前仍沿用原Thorax外压覆盖，非胸腔隔室外压取0，尚未连接腹压到Ce腹腔床。文献范围与数值周期检查通过不代表临床外部验证或唯一参数识别。
+
+## 输出和来源
+
+每搏输出NPZ、JSON、CSV、含波历史的检查点及四腔/主动脉/肺动脉压力、流量和PV图。cardiac_pressure是实际心腔源压力；node_pressure是瓣膜计算所用节点压力，两者分别保存。保留反向流量和自主呼吸造成的PV轨迹变化，不强制闭合。
+
+固定来源为CircAdapt/Munneke2023提交85d9d8bdaddb6b09902ba3578cba1721caa6e145。源文件、原PRef与来源记录在third_party/Munneke2023；心肌及循环独立MATLAB参考在verification和tests/fixtures。测试入口为run_tests.ps1。历史16池说明仅存docs/历史16池，不描述当前默认模型。
+
+当前精度验收使用完整物理波形、固定激活时相压力和其他连续观测（0.5%门限），含完整主步公共积分网格、ArtVen/Tube流及传播历史。心室最大容积平台的argmax压力不可作为可靠EDP或连续精度指标，旧代理数值、旧范围门及5.05%非收敛记录仍保留；不宣称旧全部观测精度门通过。Node为主验收口径；RV的Cavity源压峰约31.85mmHg仍超旧源压范围，检查未改标通过。详见压力修正报告及measurement_amendment_20261115.md。

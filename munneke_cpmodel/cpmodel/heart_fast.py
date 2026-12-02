@@ -205,6 +205,7 @@ class FastMunnekeHeart(MunnekeHeart):
         self._bag = np.empty(3)
 
     def _packed_parameters(self):
+        self.refresh_timings()
         # 公开数组原位写入直接共享；数组替换也会同步，避免过期参数。
         for i, key in enumerate(PATCH_FIELDS):
             if self.patch[key] is not self._p_views[i]:

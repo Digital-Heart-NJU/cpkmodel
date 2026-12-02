@@ -1,0 +1,67 @@
+{
+  "id": 25,
+  "log_parameters": [
+    0.04604476597211514,
+    0.012578834210899665,
+    -1.6360103723501138,
+    -1.6190891816969204,
+    0.03582056028834924
+  ],
+  "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_025",
+  "blood_target_ml": 761.6268036608906,
+  "p0av_target_pa": [
+    2644.1667295565117,
+    43.64550625425599,
+    43.11518049346419,
+    3282.775478413758,
+    750.0
+  ],
+  "rejected": false,
+  "metrics": {
+    "LV_RV_CO_L_min": [
+      3.531876617372677,
+      3.5318961813719345
+    ],
+    "MAP_mmhg": 89.72734984136447,
+    "baroreceptor_pressure_mmhg": 89.69731961067154,
+    "mean_PAP_mmhg": 9.705680974827105,
+    "mean_RAP_mmhg": -2.9300128520419455,
+    "artven_flow_m3_s": [
+      1.2377189665223113e-05,
+      5.382747636138273e-06,
+      2.7348280297359684e-05,
+      1.3756530405779839e-05,
+      5.886471159219793e-05
+    ],
+    "min_cardiac_volume_ml": 17.96302983373843,
+    "blood_volume_ml": 761.6268036608861,
+    "max_C": 1.6613202771786113,
+    "max_blood_volume_error_ml": 4.0115480381963664e-12,
+    "max_air_volume_error_L": 0.0,
+    "max_chest_invariant_error_L": 1.2542411553795318e-11,
+    "minimum_blood_compartment_volume_ml": 0.31097514278069355,
+    "relative_LV_RV_output_difference": 3.8360782857863315e-06,
+    "pressure_target_relative_error": 0.019782044774789398,
+    "flow_target_relative_error": 0.307473255025038,
+    "block": 4,
+    "trajectory_difference": {
+      "pressure": 1.077396530744706e-10,
+      "flow": 1.0693903785800036e-10,
+      "volume": 7.444366552139918e-11,
+      "heart_states": 1.0693909846661206e-10,
+      "wave_history": 6.07750633983323e-11
+    },
+    "consecutive_passes": 2,
+    "elapsed_wall_s": 6.439814299999853
+  },
+  "residual": [
+    -0.019980328754433837,
+    -0.029676036157892483,
+    -0.639188763449196,
+    -0.5718786890559141,
+    0.01144385722510357
+  ],
+  "accepted_periods": 4,
+  "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_025\\candidate_checkpoint.npz",
+  "elapsed_wall_s": 30.627619200007757
+}

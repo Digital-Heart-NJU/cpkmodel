@@ -11,7 +11,8 @@
     "rho_b": 1050.0,
     "p0": 12200.0,
     "tau_av": 0.15725,
-    "time_fac": 1.0
+    "time_fac": 1.0,
+    "q_ref_m3_s": 8.5e-05
   },
   "patch_names": [
     "La1",

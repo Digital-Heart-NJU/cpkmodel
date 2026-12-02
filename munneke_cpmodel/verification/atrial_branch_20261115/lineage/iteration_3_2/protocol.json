@@ -1,0 +1,50 @@
+{
+  "name": "iteration_3_2",
+  "x": [
+    0.004050480076916038,
+    0.08,
+    0.12,
+    -0.027875171839905642,
+    0.06948093521885022,
+    -0.06986834032051478,
+    -0.010040366944144837
+  ],
+  "anchor_x": [
+    0.00383122699649111,
+    0.08,
+    0.08,
+    -0.027875171839905642,
+    0.06,
+    -0.06986834032051478,
+    -0.00893548578197009
+  ],
+  "anchor_record": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_2_2\\result.json",
+  "anchor_result_sha256": "f052aa869532355284b1e3f974a7f98dbf145e4e4a283c6d7de1ea1c396b9794",
+  "source_checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_2_2\\settled_checkpoint.npz",
+  "source_sha256": "2b7d92477162d33fdb435da5e88ed78e777dc76b3972a20f93da1f02ed407052",
+  "initial_state_sha256": "fa6b088af29a0af1e54290a599a77e18b499fb26e01d8e84f40dd593b0ba90f3",
+  "initial_wave_sha256": {
+    "delay__q": "e8691349261d9d5ad14f8cf35c94bddf7abb18054d7f5cfaacb1f52903589ffc",
+    "delay__pL": "a952f8ec2ea468348e8e9c777df5401abe52eb80d7ddf4de2bcedfe44bcc1a63",
+    "delay__pR": "15f7499d9cb6596eb3d49336d4cd5258db6084161ce53a93b942d63fa28b4f66",
+    "delay__uP": "e32be46725ade4150d4ddb305ed028ac289f90e6cc185c3ba1cfa971e807cd40",
+    "delay__uD": "60b6a70d69a6617593ea6c6e97d842765c235156d3b7320ca2a1545bd9c32f4a",
+    "delay__TauL": "e829fb2b714e7ea7ef4d6e4d401564a2198dc544ef1db33a00d801233cc36988",
+    "delay__TauR": "f20ccd0d1960880d4ef2f1105b8526841a5904c1a903b89fcbbfd6d3f596982a",
+    "delay__t": "cb1ce5311194677cc3ab683eb720d72f873317ba585135883624fe725d1c39df",
+    "delay__dt": "17fd522da66b091e6e10ccade3e192eb142a6db2e701a832ee771e6d714d4a6b",
+    "delay__period_s": "37249e03321df964601ce1432b5a1b663891908e21bd289fc059a5cf9f0520f7",
+    "delay__beat_index": "9972049d6c800bbd6ef8e15678fb374d341bb8155eeb3f774de641e12b9286d5",
+    "delay__wave_pressure_mode": "aad0604df93fe3bd57f5a481d6326bd2aff80b21ad94b49014ee6dd1b414b12d",
+    "delay__history_initialization": "98edbad66ad8e42326ea3ba186f2bc2c97b1bad2f0ffa7985e55a23c9a5acda0"
+  },
+  "dt_us": 31.25,
+  "full": false,
+  "base_blood_ml": 1049.7892266557417,
+  "initial_blood_ml": 1053.821881060911,
+  "planned_added_blood_ml": 0.23107837623176614,
+  "inherited_blood_drift_ml": 0.002959169882223167,
+  "no_normalization": true,
+  "immutable_signature": "2b9f3e208a500b948332b6edfde1f4b6eb5b568bee84fc13c86251af4400fa53",
+  "all_original_myocardium_activation_valves_fixed": true
+}

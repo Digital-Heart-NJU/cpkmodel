@@ -6,11 +6,13 @@ from .heart_fast import _evaluate_core
 from .original_circulation import _network_core, _delay_core, VALVE_PROX, VALVE_DIST
 from .respiratory.propagator import evaluate_respiration_fast
 from .settings import PA
+from .state_coordinates import encode, decode, derivative as scaled_derivative
 
 HEART_NODES = np.array([10, 11, 12, 13, 15, 9, 14, 8])
 
 
 @njit(cache=True)
+#计算血流加速度
 def _valve_acceleration(q, nodes, valve, rho, dt):
     out = np.empty(6)
     for j in range(6):
@@ -31,6 +33,7 @@ def _valve_acceleration(q, nodes, valve, rho, dt):
 
 
 @njit(cache=True)
+#计算70维心血管物理导数
 def _rhs(t, state, ppl, dt, fac, heart_parameters, network_parameters, buffers,
          length, period, transmural, update):
     for i in range(70):
@@ -73,43 +76,53 @@ def _rhs(t, state, ppl, dt, fac, heart_parameters, network_parameters, buffers,
 
 
 @njit(cache=True)
+#处理积分坐标
+def _rhs_coordinates(t,state,ppl,dt,fac,hp,np_,buffers,length,period,transmural,update,qref,scaled):
+    physical=decode(state,qref,period) if scaled else state
+    d,n,a,tube=_rhs(t,physical,ppl,dt,fac,hp,np_,buffers,length,period,transmural,update)
+    if scaled:d=scaled_derivative(physical,d,qref,period)
+    return d,n,a,tube
+
+
+@njit(cache=True)
+#分配采样数组并保存初态
 def _beat_core(start, respiratory, ledger, ppl, dt, count, stride, fac, hp, np_,
-               buffers, length, period, transmural):
+               buffers, length, period, transmural, qref, scaled):
     samples = count//stride+1+(1 if count % stride else 0)
     time, states = np.empty(samples), np.empty((samples, 77))
     node_samples, qav_samples = np.empty((samples, 2, 16)), np.empty((samples, 5))
     tube_samples = np.empty((samples, 13, 8))
-    h = start[:70].copy()
-    _, nodes, qav, tube = _rhs(0., h, ppl[0], dt, fac, hp, np_, buffers, length,
-                         period, transmural, False)
+    h = encode(start[:70],qref,period) if scaled else start[:70].copy()
+    _, nodes, qav, tube = _rhs_coordinates(0., h, ppl[0], dt, fac, hp, np_, buffers, length,
+                         period, transmural, False,qref,scaled)
     time[0], states[0] = 0., start
     node_samples[0], qav_samples[0] = nodes, qav
     tube_samples[0] = tube
     sample = 1
-    first, _, _, _ = _rhs(0., h, ppl[0], dt, fac, hp, np_, buffers, length,
-                        period, transmural, True)
-    derivative, _, _, _ = _rhs(dt, h+first*dt, ppl[1], dt, fac, hp, np_, buffers,
-                             length, period, transmural, True)
+    first, _, _, _ = _rhs_coordinates(0., h, ppl[0], dt, fac, hp, np_, buffers, length,
+                        period, transmural, True,qref,scaled)
+    derivative, _, _, _ = _rhs_coordinates(dt, h+first*dt, ppl[1], dt, fac, hp, np_, buffers,
+                             length, period, transmural, True,qref,scaled)
     g = .5*(derivative+first)
     h = h+g*dt
     if stride == 1:
-        _, nodes, qav, tube = _rhs(dt, h, ppl[1], dt, fac, hp, np_, buffers, length,
-                             period, transmural, False)
-        time[sample], states[sample, :70] = dt, h
+        _, nodes, qav, tube = _rhs_coordinates(dt, h, ppl[1], dt, fac, hp, np_, buffers, length,
+                             period, transmural, False,qref,scaled)
+        time[sample], states[sample, :70] = dt, decode(h,qref,period) if scaled else h
         states[sample, 70:76], states[sample, 76] = respiratory[1], ledger[1]
         node_samples[sample], qav_samples[sample] = nodes, qav
         tube_samples[sample] = tube
         sample += 1
     for step in range(2, count+1):
         t = step*dt
-        derivative, _, _, _ = _rhs(t, h+g*dt, ppl[step], dt, fac, hp, np_, buffers,
-                                 length, period, transmural, True)
+        derivative, _, _, _ = _rhs_coordinates(t, h+g*dt, ppl[step], dt, fac, hp, np_, buffers,
+                                 length, period, transmural, True,qref,scaled)
         g = (g+2*derivative)/3
         h = h+g*dt
         if step % stride == 0 or step == count:
-            _, nodes, qav, tube = _rhs(t, h, ppl[step], dt, fac, hp, np_, buffers,
-                                 length, period, transmural, False)
-            time[sample], states[sample, :70] = t, h
+            _, nodes, qav, tube = _rhs_coordinates(t, h, ppl[step], dt, fac, hp, np_, buffers,
+                                 length, period, transmural, False,qref,scaled)
+            time[sample], states[sample, :70] = t, decode(h,qref,period) if scaled else h
             states[sample, 70:76], states[sample, 76] = respiratory[step], ledger[step]
             node_samples[sample], qav_samples[sample] = nodes, qav
             tube_samples[sample] = tube
@@ -153,7 +166,8 @@ def fused_fast_beat(model, start77):
     buffers = (v.q, v.pL, v.pR, v.uP, v.uD, v.TauL, v.TauR)
     time, states, nodes, qav, tubes = _beat_core(start, respiratory, ledger, ppl, dt,
         count, stride, float(model.facp_control), hp, np_, buffers, v.tb['Len'],
-        v.period_s, v.wave_pressure_mode == 'transmural')
+        v.period_s, v.wave_pressure_mode == 'transmural',model.qref,
+        model.integration_coordinates=='munneke_log_asinh')
     observations = []
     tube_keys = ('pTrans', 'A', 'ZR', 'ZL', 'cR', 'cL', 'Att', 'pSProx',
                  'pSDist', 'p', 'qProx', 'qDist', 'VDot')

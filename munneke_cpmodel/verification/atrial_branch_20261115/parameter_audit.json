@@ -1,0 +1,265 @@
+{
+  "accepted": true,
+  "parameters": [
+    {
+      "name": "Ca微循环p0AV",
+      "unit": "Pa",
+      "before": 5446.836325838617,
+      "after": 5900.487351523161
+    },
+    {
+      "name": "Br微循环p0AV",
+      "unit": "Pa",
+      "before": 5526.7658762273,
+      "after": 5987.073999784296
+    },
+    {
+      "name": "Ce微循环p0AV",
+      "unit": "Pa",
+      "before": 5368.005608808181,
+      "after": 5815.091055228546
+    },
+    {
+      "name": "Fe微循环p0AV",
+      "unit": "Pa",
+      "before": 5879.342854797816,
+      "after": 6369.016081029646
+    },
+    {
+      "name": "Pu微循环p0AV",
+      "unit": "Pa",
+      "before": 1132.905543386935,
+      "after": 1346.4325450179608
+    },
+    {
+      "name": "肺动脉A0",
+      "unit": "mm²",
+      "before": 541.6435338374791,
+      "after": 580.6156659898768
+    },
+    {
+      "name": "肺静脉A0",
+      "unit": "mm²",
+      "before": 541.643533837479,
+      "after": 526.7536208382095
+    },
+    {
+      "name": "Ca静脉p0",
+      "unit": "Pa",
+      "before": 644.5283863511626,
+      "after": 601.0334108449996
+    },
+    {
+      "name": "Br静脉p0",
+      "unit": "Pa",
+      "before": 644.5283863511626,
+      "after": 601.0334108449996
+    },
+    {
+      "name": "Ce静脉p0",
+      "unit": "Pa",
+      "before": 644.5283863511626,
+      "after": 601.0334108449996
+    },
+    {
+      "name": "Fe静脉p0",
+      "unit": "Pa",
+      "before": 644.5283863511626,
+      "after": 601.0334108449996
+    },
+    {
+      "name": "静脉Tube4 p0",
+      "unit": "Pa",
+      "before": 644.5283863511626,
+      "after": 601.0334108449996
+    },
+    {
+      "name": "静脉Tube5 p0",
+      "unit": "Pa",
+      "before": 644.5283863511626,
+      "after": 601.0334108449996
+    },
+    {
+      "name": "静脉Tube6 p0",
+      "unit": "Pa",
+      "before": 644.5283863511626,
+      "after": 601.0334108449996
+    },
+    {
+      "name": "静脉Tube7 p0",
+      "unit": "Pa",
+      "before": 644.5283863511626,
+      "after": 601.0334108449996
+    },
+    {
+      "name": "心包VRef",
+      "unit": "mL",
+      "before": 481.6470018876501,
+      "after": 476.7656849540204
+    }
+  ],
+  "parameter_names": [
+    "log_B",
+    "log_Rs",
+    "log_Rp",
+    "log_A0_PuVe",
+    "log_A0_PuAr",
+    "log_systemic_venous_p0",
+    "log_VRef"
+  ],
+  "global_x": [
+    0.004050480076916038,
+    0.08,
+    0.17267292550138988,
+    -0.027875171839905642,
+    0.06948093521885022,
+    -0.06986834032051478,
+    -0.010186340828582397
+  ],
+  "parameter_multipliers": [
+    1.0040586943581924,
+    1.0832870676749586,
+    1.188477320882962,
+    0.9725097558281987,
+    1.0719516244868368,
+    0.9325165866589694,
+    0.9898653642304446
+  ],
+  "baseline_blood_ml": 1049.7892266557417,
+  "reference_actual_blood_ml": 1054.0557546881087,
+  "known_total_blood_intervention_ml": 4.260773611518899,
+  "chain_summed_intervention_ml": 4.260773611518815,
+  "current_total_numeric_drift_ml": 0.005754420848028477,
+  "immutable_parameters_match": true,
+  "all_original_myocardium_activation_valves_unchanged": true,
+  "all_formulae_unchanged": true,
+  "chain": [
+    {
+      "result": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_5_1\\result.json",
+      "sha256": "b71b0b2a159e67c39e82a82f429df86e0b9d75dada11d0bf68ff94916fce34bc",
+      "source": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_4_1\\settled_checkpoint.npz",
+      "source_sha256": "79a44296bb8503a10fe5ec779844a5d57b08fd2fcc675342af82d1240e7f3196",
+      "anchor_record": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_4_1\\result.json",
+      "x": [
+        0.004050480076916038,
+        0.08,
+        0.17267292550138988,
+        -0.027875171839905642,
+        0.06948093521885022,
+        -0.06986834032051478,
+        -0.010186340828582397
+      ],
+      "known_added_blood_ml": 0.0,
+      "new_numeric_drift_ml": 0.0006559770424335171,
+      "total_numeric_drift_ml": 0.0049357193844176694,
+      "segment_model_time_s": 340.0,
+      "segment_time_reconstructed_for_legacy_record": false
+    },
+    {
+      "result": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_4_1\\result.json",
+      "sha256": "2f5c556d8ddc0f9b4944c73122d3ca8db52faa96bc5efdb86f3ca251c452fc28",
+      "source": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_3_2\\settled_checkpoint.npz",
+      "source_sha256": "f79607e09d0001bfab5e9364c2ee9c792b7695b1a93ae1abb6f58da5789fc0b3",
+      "anchor_record": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_3_2\\result.json",
+      "x": [
+        0.004050480076916038,
+        0.08,
+        0.1721756795203489,
+        -0.027875171839905642,
+        0.06948093521885022,
+        -0.06986834032051478,
+        -0.010146098930043769
+      ],
+      "known_added_blood_ml": 0.0,
+      "new_numeric_drift_ml": 0.0006570261472469557,
+      "total_numeric_drift_ml": 0.004279742341984152,
+      "segment_model_time_s": 340.0,
+      "segment_time_reconstructed_for_legacy_record": false
+    },
+    {
+      "result": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_3_2\\result.json",
+      "sha256": "42535d38a69ed67bf8c96d630cde2dfb6893a3204d138eb557c98bbfa98d7384",
+      "source": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_2_2\\settled_checkpoint.npz",
+      "source_sha256": "2b7d92477162d33fdb435da5e88ed78e777dc76b3972a20f93da1f02ed407052",
+      "anchor_record": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_2_2\\result.json",
+      "x": [
+        0.004050480076916038,
+        0.08,
+        0.12,
+        -0.027875171839905642,
+        0.06948093521885022,
+        -0.06986834032051478,
+        -0.010040366944144837
+      ],
+      "known_added_blood_ml": 0.23107837623176608,
+      "new_numeric_drift_ml": 0.0006635463125272115,
+      "total_numeric_drift_ml": 0.0036227161947371966,
+      "segment_model_time_s": 340.0,
+      "segment_time_reconstructed_for_legacy_record": false
+    },
+    {
+      "result": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_2_2\\result.json",
+      "sha256": "f052aa869532355284b1e3f974a7f98dbf145e4e4a283c6d7de1ea1c396b9794",
+      "source": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_1_2\\settled_checkpoint.npz",
+      "source_sha256": "d3fd54d85dfd16af6da5beb36996bdb28b4b899a3f3057afd8b8ef5e0c712aa5",
+      "anchor_record": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_1_2\\result.json",
+      "x": [
+        0.00383122699649111,
+        0.08,
+        0.08,
+        -0.027875171839905642,
+        0.06,
+        -0.06986834032051478,
+        -0.00893548578197009
+      ],
+      "known_added_blood_ml": 5.2559438000766034,
+      "new_numeric_drift_ml": 0.0008402567438740504,
+      "total_numeric_drift_ml": 0.002959169882223167,
+      "segment_model_time_s": 425.0,
+      "segment_time_reconstructed_for_legacy_record": false
+    },
+    {
+      "result": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\iteration_1_2\\result.json",
+      "sha256": "62e5faf79f0f09fb64949ad04aef8b9b397450e4269a4782029e49e1ba25b1d0",
+      "source": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\baseline\\settled_checkpoint.npz",
+      "source_sha256": "30274b7e6f67e82cf970bbcfde36fe966fe8f543d2f80f692b9685750bbbe9ab",
+      "anchor_record": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\baseline\\result.json",
+      "x": [
+        -0.0011687730035088901,
+        0.04,
+        0.04,
+        -0.03,
+        0.03,
+        -0.037185855827106096,
+        -0.004953229548295462
+      ],
+      "known_added_blood_ml": -1.226248564789555,
+      "new_numeric_drift_ml": 0.0006926674487112847,
+      "total_numeric_drift_ml": 0.002118913138482101,
+      "segment_model_time_s": 340.0,
+      "segment_time_reconstructed_for_legacy_record": false
+    },
+    {
+      "result": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_branch_continuation_20261115\\baseline\\result.json",
+      "sha256": "d9f99f6bab80cdcf82186d75e4b94a2b029b44ce60a8f68eb645e0e3d83279d7",
+      "source": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_joint_constraints_20261115\\baseline\\settled_checkpoint.npz",
+      "source_sha256": "498f520aaf7c496ee8359cfd1cbd06d80b5bae9ce907b7cf1a2806aec0dd0efb",
+      "anchor_record": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\atrial_joint_constraints_20261115\\baseline\\result.json",
+      "x": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "known_added_blood_ml": 0.0,
+      "new_numeric_drift_ml": 0.0007131220191181759,
+      "total_numeric_drift_ml": 0.0014262456896931008,
+      "segment_model_time_s": 340.0,
+      "segment_time_reconstructed_for_legacy_record": true
+    }
+  ],
+  "no_normalization": true
+}

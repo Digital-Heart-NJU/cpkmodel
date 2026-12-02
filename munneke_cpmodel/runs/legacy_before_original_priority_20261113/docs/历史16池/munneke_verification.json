@@ -1,0 +1,181 @@
+{
+  "status": "通过",
+  "heart_backend": "Munneke2023_python_source",
+  "patch_count": 20,
+  "joint_physical_states": 74,
+  "joint_total_states": 75,
+  "heart_states": 52,
+  "source_commit": "85d9d8bdaddb6b09902ba3578cba1721caa6e145",
+  "reference_cases": 6,
+  "reference_scalar_values_checked": 3564,
+  "max_absolute_errors": {
+    "initial_linear_patch.Am0": 4.336808689942018e-19,
+    "initial_linear_patch.DADT": 5.421010862427522e-19,
+    "initial_linear_patch.Ef": 0.0,
+    "initial_linear_patch.Sf": 5.6843418860808015e-12,
+    "initial_linear_patch.DSfDEf": 4.656612873077393e-10,
+    "initial_linear_patch.CDot": 1.7763568394002505e-15,
+    "initial_linear_patch.LsiDot": 0.0,
+    "initial_linear_patch.Ls": 0.0,
+    "initial_linear_patch.SfEcm": 3.296918293926865e-12,
+    "initial_linear_patch.SfTit": 2.5011104298755527e-12,
+    "initial_linear_wall.Am0": 1.734723475976807e-18,
+    "initial_linear_wall.DADT": 5.421010862427522e-19,
+    "initial_linear_wall.VWall": 0.0,
+    "derivative": 2.7711166694643907e-13,
+    "pressure_mmhg": 1.9326762412674725e-12,
+    "source_pressure_mmhg": 1.9326762412674725e-12,
+    "node_pressure_mmhg": 1.9326762412674725e-12,
+    "volume_ml": 0.0,
+    "flow_ml_s": 0.0,
+    "C": 0.0,
+    "Lsi": 0.0,
+    "sarcomere_length": 1.3322676295501878e-15,
+    "patch_stress_pa": 1.1859810911118984e-09,
+    "patch_stiffness_pa": 1.3969838619232178e-09,
+    "patch_ecm_stress_pa": 1.546140993013978e-11,
+    "patch_titin_stress_pa": 1.0118128557223827e-11,
+    "patch_strain": 6.622306869541461e-16,
+    "patch_area_m2": 8.673617379884035e-18,
+    "wall_tension_N_m": 4.661160346586257e-12,
+    "wall_area_m2": 1.0408340855860843e-17,
+    "wall_curvature_m_inv": 1.7763568394002505e-14,
+    "wall_Am0_m2": 6.938893903907228e-18,
+    "wall_compliance_m3_N": 4.336808689942018e-19,
+    "patch_Am0_m2": 5.204170427930421e-18,
+    "patch_compliance_m3_N": 4.336808689942018e-19,
+    "cavity_area_m2": 0.0,
+    "source_impedance_pa_s_m3": 9.313225746154785e-10,
+    "cavity_transmural_pressure_pa": 2.601154847070575e-10,
+    "node_area_m2": 0.0,
+    "pericardial_pressure_mmhg": 0.0,
+    "pericardial_volume_m3": 0.0,
+    "valve_open_fraction": 0.0,
+    "valve_acceleration_m3_s2": 2.706168622523819e-15,
+    "activation_delay_s": 0.0,
+    "triseg_volume_m3": 3.3881317890172014e-20,
+    "junction_radius_m": 1.3877787807814457e-17
+  },
+  "test_suite": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "298",
+    "time": "60.429",
+    "timestamp": "2026-11-12T15:19:01.586012+08:00",
+    "hostname": "DESKTOP-E2P0TBO"
+  },
+  "pytest_report": "14 passed, 284 subtests passed in 60.43s",
+  "resume_matches_fresh_exactly": true,
+  "previous_blood_and_respiratory_initial_values_preserved": true,
+  "initial_blood_volume_ml": 5344.489696834733,
+  "blood_derivative_balance_ml_s": 0.0,
+  "coarse_50us": {
+    "heart_backend": "Munneke2023_python_source",
+    "beats": 2,
+    "end_time_s": 1.7,
+    "dt_s": 4.9999999999999996e-05,
+    "physical_states": 74,
+    "patch_count": 20,
+    "coronary_network": false,
+    "coronary_supply_demand": false,
+    "max_blood_volume_error_ml": 1.4551915228366852e-11,
+    "max_air_volume_error_L": 3.7192471324942744e-14,
+    "last_beat": {
+      "beat": 2,
+      "blood_volume_error_ml": 1.2732925824820995e-11,
+      "air_volume_error_L": 3.7192471324942744e-14,
+      "LV_RV_CO_L_min": [
+        8.080161836721139,
+        7.986758949644383
+      ],
+      "MAP_mmhg": 151.29054226373455,
+      "mean_RAP_mmhg": -0.00406124620258914,
+      "min_cardiac_volume_ml": 19.769989979079266,
+      "max_C": 2.230395714471982
+    },
+    "circadapt_module_loaded": false,
+    "dll_required": false,
+    "matlab_required": false,
+    "formal_steady_reference": false,
+    "clinical_validation": false,
+    "description": "Munneke20Patch基础心脏直接参与联合积分；无冠脉供需耦合，未声称完整原始循环或2409逐点等价"
+  },
+  "fine_25us": {
+    "heart_backend": "Munneke2023_python_source",
+    "beats": 2,
+    "end_time_s": 1.7,
+    "dt_s": 2.4999999999999998e-05,
+    "physical_states": 74,
+    "patch_count": 20,
+    "coronary_network": false,
+    "coronary_supply_demand": false,
+    "max_blood_volume_error_ml": 3.9108272176235914e-11,
+    "max_air_volume_error_L": 2.7554347692415604e-14,
+    "last_beat": {
+      "beat": 2,
+      "blood_volume_error_ml": 3.456079866737127e-11,
+      "air_volume_error_L": 2.653433028854124e-14,
+      "LV_RV_CO_L_min": [
+        8.081224103475586,
+        7.985695671909342
+      ],
+      "MAP_mmhg": 151.3009955210682,
+      "mean_RAP_mmhg": -0.0035744737444775806,
+      "min_cardiac_volume_ml": 19.770192008784775,
+      "max_C": 2.230441145980967
+    },
+    "circadapt_module_loaded": false,
+    "dll_required": false,
+    "matlab_required": false,
+    "formal_steady_reference": false,
+    "clinical_validation": false,
+    "description": "Munneke20Patch基础心脏直接参与联合积分；无冠脉供需耦合，未声称完整原始循环或2409逐点等价"
+  },
+  "step_size_waveform_difference": {
+    "cardiac_pressure": {
+      "max_abs": 0.0787377559578033,
+      "rms": 0.010370194625831858
+    },
+    "cardiac_volume": {
+      "max_abs": 0.04519493670032659,
+      "rms": 0.0116989660829576
+    },
+    "flow": {
+      "max_abs": 0.9900553747224485,
+      "rms": 0.09167154300850384
+    },
+    "vascular_pressure": {
+      "max_abs": 0.02155750170555848,
+      "rms": 0.007096724444639466
+    },
+    "C": {
+      "max_abs": 0.0018527679435023092,
+      "rms": 0.00023495289721567897
+    },
+    "Lsi": {
+      "max_abs": 0.0006382967352305258,
+      "rms": 0.00013547589090297872
+    },
+    "ppl": {
+      "max_abs": 7.840785798407524e-10,
+      "rms": 5.874712269451148e-10
+    }
+  },
+  "step_size_metric_max_abs_difference": {
+    "LV_RV_CO_L_min": 0.0010632777350405576,
+    "MAP_mmhg": 0.010453257333637112,
+    "mean_RAP_mmhg": 0.00048677245811155944
+  },
+  "signature_covers_entire_cpmodel_tree": true,
+  "external_runtime_used": false,
+  "circadapt_module_loaded": false,
+  "coronary_network": false,
+  "coronary_supply_demand": false,
+  "PFC": false,
+  "independent_review": "1项P2签名覆盖问题已修复并复核，无待处理P1/P2",
+  "steady_state_verified": false,
+  "clinical_validation": false,
+  "scientific_scope": "独立点值参考、守恒、短程、续算和一次步长敏感性，不作健康标定或临床等价声明"
+}

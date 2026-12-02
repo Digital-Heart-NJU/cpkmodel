@@ -1,0 +1,752 @@
+[
+  {
+    "field": "component_case_1:SarcSf.Sf",
+    "max_absolute_error": 4.547473508864641e-13,
+    "max_relative_nonzero_error": 2.8766339569009686e-16
+  },
+  {
+    "field": "component_case_1:SarcSf.DSfDEf",
+    "max_absolute_error": 7.275957614183426e-12,
+    "max_relative_nonzero_error": 1.7572662813871552e-16
+  },
+  {
+    "field": "component_case_1:Wall.Aw0",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_1:Wall.DADT",
+    "max_absolute_error": 5.421010862427522e-20,
+    "max_relative_nonzero_error": 2.213759440367719e-16
+  },
+  {
+    "field": "component_case_1:Patch.Ap0",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_1:Chamber.A",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_1:Chamber.Z",
+    "max_absolute_error": 2.9103830456733704e-11,
+    "max_relative_nonzero_error": 1.1490009934676717e-16
+  },
+  {
+    "field": "component_case_1:Chamber.pTrans",
+    "max_absolute_error": 7.958078640513122e-13,
+    "max_relative_nonzero_error": 1.8370238103953875e-15
+  },
+  {
+    "field": "component_case_1:TriSeg.VDot",
+    "max_absolute_error": 1.3183898417423734e-16,
+    "max_relative_nonzero_error": 2.953988662487786e-15
+  },
+  {
+    "field": "component_case_1:TriSeg.YDot",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_1:TriSeg.VS",
+    "max_absolute_error": 6.776263578034403e-21,
+    "max_relative_nonzero_error": 1.999283619921709e-16
+  },
+  {
+    "field": "component_case_1:TriSeg.YS",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_1:TriSeg.AL",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_1:TriSeg.AR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_1:TriSeg.ZL",
+    "max_absolute_error": 2.9103830456733704e-11,
+    "max_relative_nonzero_error": 1.261936040648135e-16
+  },
+  {
+    "field": "component_case_1:TriSeg.ZR",
+    "max_absolute_error": 2.9103830456733704e-11,
+    "max_relative_nonzero_error": 2.1201590252305487e-16
+  },
+  {
+    "field": "component_case_1:TriSeg.pTransL",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_1:TriSeg.pTransR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_1:Wall.T",
+    "max_absolute_error": 2.9753977059954195e-14,
+    "max_relative_nonzero_error": 1.074719213045229e-14
+  },
+  {
+    "field": "component_case_1:Wall.Aw",
+    "max_absolute_error": 5.204170427930421e-18,
+    "max_relative_nonzero_error": 5.867960071840917e-16
+  },
+  {
+    "field": "component_case_1:Wall.Cm",
+    "max_absolute_error": 7.105427357601002e-15,
+    "max_relative_nonzero_error": 2.49721963063853e-16
+  },
+  {
+    "field": "component_case_1:SarcDot.XbDot",
+    "max_absolute_error": 2.000888343900442e-11,
+    "max_relative_nonzero_error": 5.736806291605423e-14
+  },
+  {
+    "field": "component_case_1:SarcDot.LsiDot",
+    "max_absolute_error": 1.4210854715202004e-13,
+    "max_relative_nonzero_error": 1.7207335388003412e-15
+  },
+  {
+    "field": "component_case_1:SarcDot.Ca",
+    "max_absolute_error": 4.5075054799781356e-14,
+    "max_relative_nonzero_error": 5.1360822800897375e-14
+  },
+  {
+    "field": "component_case_1:SarcDot.Ls",
+    "max_absolute_error": 4.440892098500626e-16,
+    "max_relative_nonzero_error": 2.128861895444027e-16
+  },
+  {
+    "field": "component_case_1:SarcDot.Sf",
+    "max_absolute_error": 1.2732925824820995e-11,
+    "max_relative_nonzero_error": 1.3625355699147003e-14
+  },
+  {
+    "field": "component_case_1:SarcDot.Ef",
+    "max_absolute_error": 2.7755575615628914e-16,
+    "max_relative_nonzero_error": 4.7774248992979605e-15
+  },
+  {
+    "field": "component_case_1:SarcDot.Ap",
+    "max_absolute_error": 2.6020852139652106e-18,
+    "max_relative_nonzero_error": 6.278384050404363e-16
+  },
+  {
+    "field": "component_case_1:Pericardium",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_1:ValveqDot",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:SarcSf.Sf",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:SarcSf.DSfDEf",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:Wall.Aw0",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:Wall.DADT",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:Patch.Ap0",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:Chamber.A",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:Chamber.Z",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:Chamber.pTrans",
+    "max_absolute_error": 3.637978807091713e-12,
+    "max_relative_nonzero_error": 5.859155624653826e-16
+  },
+  {
+    "field": "component_case_2:TriSeg.VDot",
+    "max_absolute_error": 9.43689570931383e-16,
+    "max_relative_nonzero_error": 6.040411231524543e-15
+  },
+  {
+    "field": "component_case_2:TriSeg.YDot",
+    "max_absolute_error": 1.3855583347321954e-13,
+    "max_relative_nonzero_error": 5.371392808829468e-15
+  },
+  {
+    "field": "component_case_2:TriSeg.VS",
+    "max_absolute_error": 4.743384504624082e-20,
+    "max_relative_nonzero_error": 1.0796007802623135e-15
+  },
+  {
+    "field": "component_case_2:TriSeg.YS",
+    "max_absolute_error": 6.938893903907228e-18,
+    "max_relative_nonzero_error": 2.0049059107786609e-16
+  },
+  {
+    "field": "component_case_2:TriSeg.AL",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:TriSeg.AR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:TriSeg.ZL",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:TriSeg.ZR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:TriSeg.pTransL",
+    "max_absolute_error": 5.820766091346741e-11,
+    "max_relative_nonzero_error": 1.3912255029198647e-15
+  },
+  {
+    "field": "component_case_2:TriSeg.pTransR",
+    "max_absolute_error": 1.8189894035458565e-12,
+    "max_relative_nonzero_error": 2.0793393769273007e-16
+  },
+  {
+    "field": "component_case_2:Wall.T",
+    "max_absolute_error": 2.8421709430404007e-12,
+    "max_relative_nonzero_error": 4.470234704914073e-15
+  },
+  {
+    "field": "component_case_2:Wall.Aw",
+    "max_absolute_error": 3.469446951953614e-18,
+    "max_relative_nonzero_error": 6.767304824780549e-16
+  },
+  {
+    "field": "component_case_2:Wall.Cm",
+    "max_absolute_error": 7.105427357601002e-15,
+    "max_relative_nonzero_error": 2.782717994057446e-16
+  },
+  {
+    "field": "component_case_2:SarcDot.XbDot",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_2:SarcDot.LsiDot",
+    "max_absolute_error": 2.8421709430404007e-13,
+    "max_relative_nonzero_error": 8.396837427543248e-15
+  },
+  {
+    "field": "component_case_2:SarcDot.Ca",
+    "max_absolute_error": 1.1102230246251565e-16,
+    "max_relative_nonzero_error": 5.3106177446648e-16
+  },
+  {
+    "field": "component_case_2:SarcDot.Ls",
+    "max_absolute_error": 1.3322676295501878e-15,
+    "max_relative_nonzero_error": 5.837348268850315e-16
+  },
+  {
+    "field": "component_case_2:SarcDot.Sf",
+    "max_absolute_error": 6.402842700481415e-10,
+    "max_relative_nonzero_error": 4.836203884951162e-15
+  },
+  {
+    "field": "component_case_2:SarcDot.Ef",
+    "max_absolute_error": 4.163336342344337e-16,
+    "max_relative_nonzero_error": 3.1529974819682867e-15
+  },
+  {
+    "field": "component_case_2:SarcDot.Ap",
+    "max_absolute_error": 4.336808689942018e-18,
+    "max_relative_nonzero_error": 8.459131030975688e-16
+  },
+  {
+    "field": "component_case_2:Pericardium",
+    "max_absolute_error": 8.526512829121202e-13,
+    "max_relative_nonzero_error": 2.5024268690102565e-15
+  },
+  {
+    "field": "component_case_2:ValveqDot",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:SarcSf.Sf",
+    "max_absolute_error": 5.684341886080802e-14,
+    "max_relative_nonzero_error": 2.615295279358513e-16
+  },
+  {
+    "field": "component_case_3:SarcSf.DSfDEf",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:Wall.Aw0",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:Wall.DADT",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:Patch.Ap0",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:Chamber.A",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:Chamber.Z",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:Chamber.pTrans",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:TriSeg.VDot",
+    "max_absolute_error": 1.249000902703301e-16,
+    "max_relative_nonzero_error": 1.1190094817282013e-15
+  },
+  {
+    "field": "component_case_3:TriSeg.YDot",
+    "max_absolute_error": 7.105427357601002e-14,
+    "max_relative_nonzero_error": 9.755502859232228e-16
+  },
+  {
+    "field": "component_case_3:TriSeg.VS",
+    "max_absolute_error": 6.776263578034403e-21,
+    "max_relative_nonzero_error": 2.2185131036875991e-16
+  },
+  {
+    "field": "component_case_3:TriSeg.YS",
+    "max_absolute_error": 3.469446951953614e-18,
+    "max_relative_nonzero_error": 1.16902741426661e-16
+  },
+  {
+    "field": "component_case_3:TriSeg.AL",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:TriSeg.AR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:TriSeg.ZL",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:TriSeg.ZR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:TriSeg.pTransL",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:TriSeg.pTransR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:Wall.T",
+    "max_absolute_error": 1.7053025658242404e-13,
+    "max_relative_nonzero_error": 4.0821811097387206e-16
+  },
+  {
+    "field": "component_case_3:Wall.Aw",
+    "max_absolute_error": 7.806255641895632e-18,
+    "max_relative_nonzero_error": 1.0026709711918894e-15
+  },
+  {
+    "field": "component_case_3:Wall.Cm",
+    "max_absolute_error": 1.4210854715202004e-14,
+    "max_relative_nonzero_error": 4.610215333900846e-16
+  },
+  {
+    "field": "component_case_3:SarcDot.XbDot",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:SarcDot.LsiDot",
+    "max_absolute_error": 1.4210854715202004e-13,
+    "max_relative_nonzero_error": 7.01182974398624e-16
+  },
+  {
+    "field": "component_case_3:SarcDot.Ca",
+    "max_absolute_error": 1.1102230246251565e-16,
+    "max_relative_nonzero_error": 4.485839172530862e-16
+  },
+  {
+    "field": "component_case_3:SarcDot.Ls",
+    "max_absolute_error": 4.440892098500626e-16,
+    "max_relative_nonzero_error": 1.6849863093683408e-16
+  },
+  {
+    "field": "component_case_3:SarcDot.Sf",
+    "max_absolute_error": 2.9103830456733704e-11,
+    "max_relative_nonzero_error": 1.755072207590681e-16
+  },
+  {
+    "field": "component_case_3:SarcDot.Ef",
+    "max_absolute_error": 5.551115123125783e-17,
+    "max_relative_nonzero_error": 2.0116332110672375e-16
+  },
+  {
+    "field": "component_case_3:SarcDot.Ap",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:Pericardium",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_3:ValveqDot",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:SarcSf.Sf",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:SarcSf.DSfDEf",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:Wall.Aw0",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:Wall.DADT",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:Patch.Ap0",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:Chamber.A",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:Chamber.Z",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:Chamber.pTrans",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:TriSeg.VDot",
+    "max_absolute_error": 2.7755575615628914e-16,
+    "max_relative_nonzero_error": 2.1894695378417816e-15
+  },
+  {
+    "field": "component_case_4:TriSeg.YDot",
+    "max_absolute_error": 6.394884621840902e-14,
+    "max_relative_nonzero_error": 1.2528501648806331e-15
+  },
+  {
+    "field": "component_case_4:TriSeg.VS",
+    "max_absolute_error": 1.3552527156068805e-20,
+    "max_relative_nonzero_error": 4.549877594687164e-16
+  },
+  {
+    "field": "component_case_4:TriSeg.YS",
+    "max_absolute_error": 3.469446951953614e-18,
+    "max_relative_nonzero_error": 1.127627014939235e-16
+  },
+  {
+    "field": "component_case_4:TriSeg.AL",
+    "max_absolute_error": 2.168404344971009e-19,
+    "max_relative_nonzero_error": 1.6043750587425397e-16
+  },
+  {
+    "field": "component_case_4:TriSeg.AR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:TriSeg.ZL",
+    "max_absolute_error": 2.3283064365386963e-10,
+    "max_relative_nonzero_error": 2.303708899207516e-16
+  },
+  {
+    "field": "component_case_4:TriSeg.ZR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:TriSeg.pTransL",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:TriSeg.pTransR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_4:Wall.T",
+    "max_absolute_error": 5.453415496958769e-13,
+    "max_relative_nonzero_error": 6.773375980337358e-14
+  },
+  {
+    "field": "component_case_4:Wall.Aw",
+    "max_absolute_error": 8.673617379884035e-19,
+    "max_relative_nonzero_error": 2.1738398141911567e-16
+  },
+  {
+    "field": "component_case_4:Wall.Cm",
+    "max_absolute_error": 1.0658141036401503e-14,
+    "max_relative_nonzero_error": 3.403243644812755e-16
+  },
+  {
+    "field": "component_case_4:SarcDot.XbDot",
+    "max_absolute_error": 1.0913936421275139e-11,
+    "max_relative_nonzero_error": 2.5921170786249055e-14
+  },
+  {
+    "field": "component_case_4:SarcDot.LsiDot",
+    "max_absolute_error": 5.417888360170764e-14,
+    "max_relative_nonzero_error": 8.322990877056047e-15
+  },
+  {
+    "field": "component_case_4:SarcDot.Ca",
+    "max_absolute_error": 7.605027718682322e-15,
+    "max_relative_nonzero_error": 2.230146512278588e-14
+  },
+  {
+    "field": "component_case_4:SarcDot.Ls",
+    "max_absolute_error": 4.440892098500626e-16,
+    "max_relative_nonzero_error": 2.2056177376308358e-16
+  },
+  {
+    "field": "component_case_4:SarcDot.Sf",
+    "max_absolute_error": 1.5143086784519255e-10,
+    "max_relative_nonzero_error": 8.92892064934691e-14
+  },
+  {
+    "field": "component_case_4:SarcDot.Ef",
+    "max_absolute_error": 2.185751579730777e-16,
+    "max_relative_nonzero_error": 3.26208403478104e-14
+  },
+  {
+    "field": "component_case_4:SarcDot.Ap",
+    "max_absolute_error": 1.734723475976807e-18,
+    "max_relative_nonzero_error": 4.3476796283823135e-16
+  },
+  {
+    "field": "component_case_4:Pericardium",
+    "max_absolute_error": 2.2551405187698492e-17,
+    "max_relative_nonzero_error": 1.6932550479637265e-15
+  },
+  {
+    "field": "component_case_4:ValveqDot",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:SarcSf.Sf",
+    "max_absolute_error": 2.2737367544323206e-13,
+    "max_relative_nonzero_error": 2.8766339569009686e-16
+  },
+  {
+    "field": "component_case_5:SarcSf.DSfDEf",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:Wall.Aw0",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:Wall.DADT",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:Patch.Ap0",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:Chamber.A",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:Chamber.Z",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:Chamber.pTrans",
+    "max_absolute_error": 3.751665644813329e-12,
+    "max_relative_nonzero_error": 3.714128998313393e-15
+  },
+  {
+    "field": "component_case_5:TriSeg.VDot",
+    "max_absolute_error": 1.1102230246251565e-15,
+    "max_relative_nonzero_error": 1.8397912269092604e-15
+  },
+  {
+    "field": "component_case_5:TriSeg.YDot",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:TriSeg.VS",
+    "max_absolute_error": 5.421010862427522e-20,
+    "max_relative_nonzero_error": 8.176791916413051e-16
+  },
+  {
+    "field": "component_case_5:TriSeg.YS",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:TriSeg.AL",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:TriSeg.AR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:TriSeg.ZL",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:TriSeg.ZR",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:TriSeg.pTransL",
+    "max_absolute_error": 7.275957614183426e-11,
+    "max_relative_nonzero_error": 1.0163556640985055e-15
+  },
+  {
+    "field": "component_case_5:TriSeg.pTransR",
+    "max_absolute_error": 4.3655745685100555e-11,
+    "max_relative_nonzero_error": 1.7159571823310178e-15
+  },
+  {
+    "field": "component_case_5:Wall.T",
+    "max_absolute_error": 5.4569682106375694e-12,
+    "max_relative_nonzero_error": 3.872498206832475e-15
+  },
+  {
+    "field": "component_case_5:Wall.Aw",
+    "max_absolute_error": 6.938893903907228e-18,
+    "max_relative_nonzero_error": 8.223917926807575e-16
+  },
+  {
+    "field": "component_case_5:Wall.Cm",
+    "max_absolute_error": 7.105427357601002e-15,
+    "max_relative_nonzero_error": 1.4391348348504255e-16
+  },
+  {
+    "field": "component_case_5:SarcDot.XbDot",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:SarcDot.LsiDot",
+    "max_absolute_error": 2.7711166694643907e-13,
+    "max_relative_nonzero_error": 8.18509813471482e-15
+  },
+  {
+    "field": "component_case_5:SarcDot.Ca",
+    "max_absolute_error": 1.942890293094024e-16,
+    "max_relative_nonzero_error": 3.600776382074293e-15
+  },
+  {
+    "field": "component_case_5:SarcDot.Ls",
+    "max_absolute_error": 1.3322676295501878e-15,
+    "max_relative_nonzero_error": 5.254138173178486e-16
+  },
+  {
+    "field": "component_case_5:SarcDot.Sf",
+    "max_absolute_error": 8.731149137020111e-10,
+    "max_relative_nonzero_error": 4.6916413743940424e-15
+  },
+  {
+    "field": "component_case_5:SarcDot.Ef",
+    "max_absolute_error": 5.551115123125783e-16,
+    "max_relative_nonzero_error": 2.914281186871431e-15
+  },
+  {
+    "field": "component_case_5:SarcDot.Ap",
+    "max_absolute_error": 6.938893903907228e-18,
+    "max_relative_nonzero_error": 1.0965223902410101e-15
+  },
+  {
+    "field": "component_case_5:Pericardium",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  },
+  {
+    "field": "component_case_5:ValveqDot",
+    "max_absolute_error": 0.0,
+    "max_relative_nonzero_error": 0.0
+  }
+]

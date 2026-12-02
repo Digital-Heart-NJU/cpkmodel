@@ -1,6 +1,6 @@
 param(
     [int]$Beats = 2,
-    [ValidateSet(250,500)][int]$DtUs = 500,
+    [ValidateSet(15.625,31.25)][double]$DtUs = 31.25,
     [string]$Out = '',
     [switch]$Resume,
     [switch]$Check

@@ -1,0 +1,19 @@
+Deviation of Ca Br Ce Fe Pu :
+vFlow     : +114  +447  +105  +466  +072  +418  +108  +393  -035  +413
+WallStress: +212 -1541  +143 -1821  +238 -1728  +149 -1786 -1062 -1359
+Deviation of AoBrAr BrArCaAr BrArCeAr CeArFeAr VcBrVe BrVeCaVe BrVeCeVe CeVeFeVe :
+vFlow     : -085  +061  -056  +296  +477  +421  +316  +202
+WallStress: -236  -141  -110  -044 -1105  -817  -942  -774
+Deviation of Ca Br Ce Fe Pu :
+vFlow     : -272 +1208  -703 +1445  -583 +1003  -402  -319  -646  +100
+WallStress: -267 -3432  +541 -3782  +344 -3359  -077 -1628 -1162 -1983
+Deviation of AoBrAr BrArCaAr BrArCeAr CeArFeAr VcBrVe BrVeCaVe BrVeCeVe CeVeFeVe :
+vFlow     : -1059 -1039 -1064  -364  -254  -285  -436  -587
+WallStress: -236  -141  -110  -044 -1105  -817  -942  -774
+Deviation of Ca Br Ce Fe Pu :
+vFlow     : +156 +1140  +510 +1341  +159  +824  +028 +1006  +098  +647
+WallStress: +517 -2354  -333 -2835  +446 -2087  +725 -2450  -967 -1452
+Deviation of AoBrAr BrArCaAr BrArCeAr CeArFeAr VcBrVe BrVeCaVe BrVeCeVe CeVeFeVe :
+vFlow     : -356  -197  -315  +007  +217  +156  +046  -067
+WallStress: -131  +075  +203  +364  -591  -286  -399  -212
+独立MATLAB参考已生成：D:\data\OneDrive\Desktop\CardioPINN-Research-Agent\runs\cpmodel_artven_tube_20261112\package\verification\vascular_adaptation\matlab_reference.json

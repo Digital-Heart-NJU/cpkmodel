@@ -1,0 +1,84 @@
+{
+  "heart_backend": "Arts2024_python_source",
+  "tests_passed": 9,
+  "subtests_passed": 5,
+  "test_duration_s": 48.73,
+  "matlab_cases": 5,
+  "matlab_comparison_fields": 150,
+  "max_component_relative_error": 8.92892064934691e-14,
+  "coarse": {
+    "heart_backend": "Arts2024_python_source",
+    "beats": 2,
+    "end_time_s": 1.7,
+    "dt_s": 4.9999999999999996e-05,
+    "physical_states": 44,
+    "max_blood_volume_error_ml": 1.7280399333685637e-11,
+    "max_air_volume_error_L": 3.7192471324942744e-14,
+    "last_beat": {
+      "beat": 2,
+      "blood_volume_error_ml": 1.7280399333685637e-11,
+      "air_volume_error_L": 3.7192471324942744e-14,
+      "LV_RV_CO_L_min": [
+        5.5412963059073705,
+        6.49175561364883
+      ],
+      "MAP_mmhg": 145.64847456094867,
+      "mean_RAP_mmhg": 0.8802795976294665,
+      "min_cardiac_volume_ml": 24.840933495056234,
+      "max_Xb": 21.236655595307848
+    },
+    "circadapt_module_loaded": false,
+    "dll_required": false,
+    "matlab_required": false,
+    "formal_steady_reference": false,
+    "clinical_validation": false,
+    "description": "Arts2024源码心脏直接参与联合积分；未声称完整MATLAB循环或2409逐点等价"
+  },
+  "fine": {
+    "heart_backend": "Arts2024_python_source",
+    "beats": 2,
+    "end_time_s": 1.7,
+    "dt_s": 2.4999999999999998e-05,
+    "physical_states": 44,
+    "max_blood_volume_error_ml": 2.9103830456733704e-11,
+    "max_air_volume_error_L": 2.7554347692415604e-14,
+    "last_beat": {
+      "beat": 2,
+      "blood_volume_error_ml": 2.9103830456733704e-11,
+      "air_volume_error_L": 2.653433028854124e-14,
+      "LV_RV_CO_L_min": [
+        5.541417196571949,
+        6.491869306695419
+      ],
+      "MAP_mmhg": 145.65021153025623,
+      "mean_RAP_mmhg": 0.880225574871017,
+      "min_cardiac_volume_ml": 24.839119855912408,
+      "max_Xb": 21.23685280445239
+    },
+    "circadapt_module_loaded": false,
+    "dll_required": false,
+    "matlab_required": false,
+    "formal_steady_reference": false,
+    "clinical_validation": false,
+    "description": "Arts2024源码心脏直接参与联合积分；未声称完整MATLAB循环或2409逐点等价"
+  },
+  "half_step_max_abs_differences": {
+    "cardiac_pressure": 0.03295282817792611,
+    "cardiac_volume": 0.00768712790060988,
+    "flow": 0.29590464637018954,
+    "vessels": 0.004312737141329848,
+    "Xb": 0.004821196544523065,
+    "Lsi": 0.00015239807514344506,
+    "gas": 9.998883977735407e-10
+  },
+  "CO_half_step_change_percent": [
+    0.0021815838853139996,
+    0.0017513144707265802
+  ],
+  "circadapt_module_imported": false,
+  "dll_required": false,
+  "matlab_runtime_required": false,
+  "inherited_Ca_nan_fallback_cases": 12,
+  "total_Ca_reference_values": 25,
+  "scope": "组件离线对照、源码联合短程、两步长及续算；非完整MATLAB循环/稳态/临床验证"
+}

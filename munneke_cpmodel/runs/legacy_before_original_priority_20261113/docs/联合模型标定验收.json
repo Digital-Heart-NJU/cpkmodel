@@ -1,0 +1,114 @@
+{
+  "accepted": true,
+  "dt_s": 0.0005,
+  "half_step_dt_s": 0.00025,
+  "coarse": {
+    "LV_RV_CO_L_min": [
+      5.099740739880725,
+      5.09973371719569
+    ],
+    "MAP_mmhg": 91.54127711877452,
+    "baroreceptor_pressure_mmhg": 91.49905767716353,
+    "mean_PAP_mmhg": 6.535401414243872,
+    "mean_RAP_mmhg": -2.6119781888894047,
+    "artven_flow_m3_s": [
+      1.2747772693544023e-05,
+      1.020011805426009e-05,
+      4.845048964184354e-05,
+      1.3597232241595777e-05,
+      8.499485718512427e-05
+    ],
+    "min_cardiac_volume_ml": 17.524278532419842,
+    "blood_volume_ml": 1037.6552763766276,
+    "max_C": 1.8199285209366738,
+    "max_blood_volume_error_ml": 3.0357660829594124e-12,
+    "max_air_volume_error_L": 0.0,
+    "max_chest_invariant_error_L": 1.2251089032133677e-11,
+    "minimum_blood_compartment_volume_ml": 8.854002340136873,
+    "relative_LV_RV_output_difference": 1.376997065739985e-06,
+    "pressure_target_relative_error": 9.253776327677876e-05,
+    "flow_target_relative_error": 5.1523816037568615e-05,
+    "block": 3,
+    "trajectory_difference": {
+      "pressure": 1.8376096122227487e-11,
+      "flow": 3.34238403283872e-11,
+      "volume": 1.3531654530383655e-11,
+      "heart_states": 3.342384060221599e-11,
+      "wave_history": 1.0515798119183948e-11
+    },
+    "consecutive_passes": 2,
+    "elapsed_wall_s": 6.592913300002692
+  },
+  "fine": {
+    "LV_RV_CO_L_min": [
+      5.100983446795069,
+      5.100999341746291
+    ],
+    "MAP_mmhg": 91.46048846430051,
+    "baroreceptor_pressure_mmhg": 91.41898687775537,
+    "mean_PAP_mmhg": 6.532095662443421,
+    "mean_RAP_mmhg": -2.605899441822085,
+    "artven_flow_m3_s": [
+      1.2727341251656365e-05,
+      1.0214016581217684e-05,
+      4.850414832794357e-05,
+      1.3570999464294498e-05,
+      8.501631768160304e-05
+    ],
+    "min_cardiac_volume_ml": 17.651935638915305,
+    "blood_volume_ml": 1037.6552763766417,
+    "max_C": 1.81395715075848,
+    "max_blood_volume_error_ml": 7.155734338404329e-12,
+    "max_air_volume_error_L": 0.0,
+    "max_chest_invariant_error_L": 5.343281372915953e-12,
+    "minimum_blood_compartment_volume_ml": 8.858006263201595,
+    "relative_LV_RV_output_difference": 3.116657102332417e-06,
+    "pressure_target_relative_error": 0.00096755649973157,
+    "flow_target_relative_error": 0.00019439103346674536,
+    "block": 4,
+    "trajectory_difference": {
+      "pressure": 9.734426031584272e-12,
+      "flow": 4.94837373950465e-11,
+      "volume": 6.957463563885627e-12,
+      "heart_states": 4.9483737397313536e-11,
+      "wave_history": 1.157220024748337e-11
+    },
+    "consecutive_passes": 2,
+    "elapsed_wall_s": 9.012452499999199
+  },
+  "half_step_mean_relative_differences": {
+    "baroreceptor_pressure_mmhg": 0.0008758661864764691,
+    "MAP_mmhg": 0.0008833175487089129,
+    "mean_PAP_mmhg": 0.0005060782896150632,
+    "LV_RV_CO_L_min": [
+      0.00024366802242028866,
+      0.00024816167658836107
+    ],
+    "artven_flow_m3_s": [
+      0.001602466030404566,
+      0.0013626006821170114,
+      0.001107506421053229,
+      0.0019288806839175816,
+      0.00025247642916208593
+    ]
+  },
+  "maximum_half_step_mean_relative_difference": 0.0019288806839175816,
+  "half_step_waveform_difference": {
+    "pressure": 0.005683466371371302,
+    "flow": 0.008568211696606294,
+    "volume": 0.00435073581114253,
+    "heart_states": 0.008568211696606294
+  },
+  "pressure_target_BrAr_mmhg": 91.5075255789036,
+  "cardiac_output_target_L_min": 5.1,
+  "artven_target_flow_m3_s": [
+    1.274999999999999e-05,
+    1.0200000000000024e-05,
+    4.845e-05,
+    1.359999999999999e-05,
+    8.5e-05
+  ],
+  "common_period_s": 85,
+  "source_feedback_frozen": true,
+  "clinical_validation": false
+}

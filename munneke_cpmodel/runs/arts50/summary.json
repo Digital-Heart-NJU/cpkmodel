@@ -1,0 +1,28 @@
+{
+  "heart_backend": "Arts2024_python_source",
+  "beats": 2,
+  "end_time_s": 1.7,
+  "dt_s": 4.9999999999999996e-05,
+  "physical_states": 44,
+  "max_blood_volume_error_ml": 1.7280399333685637e-11,
+  "max_air_volume_error_L": 3.7192471324942744e-14,
+  "last_beat": {
+    "beat": 2,
+    "blood_volume_error_ml": 1.7280399333685637e-11,
+    "air_volume_error_L": 3.7192471324942744e-14,
+    "LV_RV_CO_L_min": [
+      5.5412963059073705,
+      6.49175561364883
+    ],
+    "MAP_mmhg": 145.64847456094867,
+    "mean_RAP_mmhg": 0.8802795976294665,
+    "min_cardiac_volume_ml": 24.840933495056234,
+    "max_Xb": 21.236655595307848
+  },
+  "circadapt_module_loaded": false,
+  "dll_required": false,
+  "matlab_required": false,
+  "formal_steady_reference": false,
+  "clinical_validation": false,
+  "description": "Arts2024源码心脏直接参与联合积分；未声称完整MATLAB循环或2409逐点等价"
+}

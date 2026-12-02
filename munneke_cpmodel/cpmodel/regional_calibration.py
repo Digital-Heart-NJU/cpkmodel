@@ -18,7 +18,7 @@ import numpy as np
 
 from .calibration import alter_total_blood, load_checkpoint, odeca_beat, settle
 from .model import CardiorespiratoryModel, save_json
-from .settings import PA
+from .settings import PA, DEFAULT_DT
 
 
 TARGET_PRESSURE_PA = 12200.
@@ -97,7 +97,7 @@ def _candidate_worker(job):
     started = time.perf_counter()
     with (folder/'trial.log').open('w', encoding='utf-8', buffering=1) as log, redirect_stdout(log), redirect_stderr(log):
         # 检查点/模型装载错误不属于候选不可行，直接传播给主进程。
-        model = CardiorespiratoryModel(.0005, use_calibrated=False)
+        model = CardiorespiratoryModel(DEFAULT_DT, use_calibrated=False)
         state = load_checkpoint(job.base_path, model)
         if not np.allclose(model.vascular.q0av[:4], TARGET_SYSTEMIC_FLOW, rtol=0., atol=1e-16):
             raise ValueError('模型系统q0AV与预先固定的原区域目标不符')

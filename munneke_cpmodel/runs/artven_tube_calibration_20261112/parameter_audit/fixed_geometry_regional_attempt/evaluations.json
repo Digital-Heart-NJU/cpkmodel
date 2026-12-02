@@ -1,0 +1,2843 @@
+[
+  {
+    "id": 1,
+    "log_parameters": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_001",
+    "blood_target_ml": 727.3529956326031,
+    "p0av_target_pa": [
+      2611.1145096485493,
+      224.1041053316877,
+      217.66655605079288,
+      3167.2657832073783,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        1.909209857093922,
+        1.9092357624259675
+      ],
+      "MAP_mmhg": 92.45561859607638,
+      "baroreceptor_pressure_mmhg": 92.44459545921134,
+      "mean_PAP_mmhg": 10.119068454054663,
+      "mean_RAP_mmhg": -3.412478063083737,
+      "artven_flow_m3_s": [
+        1.3182294841451562e-05,
+        7.814039016587505e-07,
+        3.834491119810608e-06,
+        1.402200087464718e-05,
+        3.182018980687022e-05
+      ],
+      "min_cardiac_volume_ml": 18.555578150118514,
+      "blood_volume_ml": 727.352995632597,
+      "max_C": 1.3317818778779391,
+      "max_blood_volume_error_ml": 5.963111948670274e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2419398842666851e-11,
+      "minimum_blood_compartment_volume_ml": 0.31167569066956563,
+      "relative_LV_RV_output_difference": 5.0794768716656754e-06,
+      "pressure_target_relative_error": 0.010240358641320002,
+      "flow_target_relative_error": 0.6256425863215795,
+      "block": 3,
+      "trajectory_difference": {
+        "pressure": 4.1772592064806536e-11,
+        "flow": 5.857728981693471e-11,
+        "volume": 1.6333234782846523e-11,
+        "heart_states": 5.857731279598521e-11,
+        "wave_history": 4.02568001261668e-12
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.35497430000396
+    },
+    "residual": [
+      0.010188281393484733,
+      0.033343357749978354,
+      -2.569050823499345,
+      -2.5364956059829966,
+      0.03055779441954549
+    ],
+    "accepted_periods": 3,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_001\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 23.39064669999061
+  },
+  {
+    "id": 2,
+    "log_parameters": [
+      0.002,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_002",
+    "blood_target_ml": 728.8091573001486,
+    "p0av_target_pa": [
+      2611.1145096485493,
+      224.1041053316877,
+      217.66655605079288,
+      3167.2657832073783,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        1.9360535339855887,
+        1.9360688951110616
+      ],
+      "MAP_mmhg": 93.08989031235396,
+      "baroreceptor_pressure_mmhg": 93.07873911357076,
+      "mean_PAP_mmhg": 10.051952861112172,
+      "mean_RAP_mmhg": -3.4071136060567744,
+      "artven_flow_m3_s": [
+        1.3359843176119352e-05,
+        7.890204897420825e-07,
+        3.870963122002178e-06,
+        1.4247866660593291e-05,
+        3.226769259006822e-05
+      ],
+      "min_cardiac_volume_ml": 18.564633808470823,
+      "blood_volume_ml": 728.8091573001205,
+      "max_C": 1.3417685310850214,
+      "max_blood_volume_error_ml": 9.97465998686664e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3118474848836666,
+      "relative_LV_RV_output_difference": 3.011985386854289e-06,
+      "pressure_target_relative_error": 0.017170320416022733,
+      "flow_target_relative_error": 0.6203801540101324,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 8.720330938154282e-11,
+        "flow": 1.6338207621656906e-10,
+        "volume": 1.619623584512851e-11,
+        "heart_states": 1.6338207661135184e-10,
+        "wave_history": 1.6250432870635439e-12
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.417671499992139
+    },
+    "residual": [
+      0.017024576413077724,
+      0.04672215812075026,
+      -2.559350709508826,
+      -2.5270289935233583,
+      0.046537394736746625
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_002\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.61297370000102
+  },
+  {
+    "id": 3,
+    "log_parameters": [
+      0.0,
+      0.01,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_003",
+    "blood_target_ml": 727.3529956326031,
+    "p0av_target_pa": [
+      2637.3566467464125,
+      224.1041053316877,
+      217.66655605079288,
+      3167.2657832073783,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        1.901300031327996,
+        1.9013235830829793
+      ],
+      "MAP_mmhg": 92.59875938071751,
+      "baroreceptor_pressure_mmhg": 92.58780989954602,
+      "mean_PAP_mmhg": 10.104962622815249,
+      "mean_RAP_mmhg": -3.4148371222025014,
+      "artven_flow_m3_s": [
+        1.2997384155293735e-05,
+        7.815386751252788e-07,
+        3.836078459845085e-06,
+        1.407331939535384e-05,
+        3.168831982170136e-05
+      ],
+      "min_cardiac_volume_ml": 18.555505564936446,
+      "blood_volume_ml": 727.3529956326029,
+      "max_C": 1.3322888114878368,
+      "max_blood_volume_error_ml": 5.095750210681871e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2419398842666851e-11,
+      "minimum_blood_compartment_volume_ml": 0.3115795477480934,
+      "relative_LV_RV_output_difference": 4.617991173208657e-06,
+      "pressure_target_relative_error": 0.011805415060763824,
+      "flow_target_relative_error": 0.6271937632930416,
+      "block": 3,
+      "trajectory_difference": {
+        "pressure": 4.163065163671278e-11,
+        "flow": 5.992264520761209e-11,
+        "volume": 1.4933263273759912e-11,
+        "heart_states": 5.992269961230187e-11,
+        "wave_history": 1.0218501187313145e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.383671599993249
+    },
+    "residual": [
+      0.011736274769623772,
+      0.019216846786319006,
+      -2.568878362311245,
+      -2.5360817279676415,
+      0.03421097062732077
+    ],
+    "accepted_periods": 3,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_003\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 23.386212199999136
+  },
+  {
+    "id": 4,
+    "log_parameters": [
+      0.0,
+      0.0,
+      0.01,
+      0.0,
+      0.0
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_004",
+    "blood_target_ml": 727.3529956326031,
+    "p0av_target_pa": [
+      2611.1145096485493,
+      226.35638903451914,
+      217.66655605079288,
+      3167.2657832073783,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        1.908918532059948,
+        1.9089430563832985
+      ],
+      "MAP_mmhg": 92.46017221922504,
+      "baroreceptor_pressure_mmhg": 92.44915029864953,
+      "mean_PAP_mmhg": 10.118625383083367,
+      "mean_RAP_mmhg": -3.4125611471456097,
+      "artven_flow_m3_s": [
+        1.3183546793950616e-05,
+        7.736270300311195e-07,
+        3.8345101764029284e-06,
+        1.4023628280302439e-05,
+        3.181531134959564e-05
+      ],
+      "min_cardiac_volume_ml": 18.555588421916582,
+      "blood_volume_ml": 727.3529956326023,
+      "max_C": 1.3317766914463984,
+      "max_blood_volume_error_ml": 4.336808689942018e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2419398842666851e-11,
+      "minimum_blood_compartment_volume_ml": 0.3116741188459965,
+      "relative_LV_RV_output_difference": 4.80869085304682e-06,
+      "pressure_target_relative_error": 0.01029013421343139,
+      "flow_target_relative_error": 0.6256998442702699,
+      "block": 3,
+      "trajectory_difference": {
+        "pressure": 2.7957711685454074e-11,
+        "flow": 8.06471720821929e-11,
+        "volume": 1.52608656408866e-11,
+        "heart_states": 8.064717207687946e-11,
+        "wave_history": 4.533934405963603e-12
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.381644499997492
+    },
+    "residual": [
+      0.010237551198912051,
+      0.033438325512988275,
+      -2.5790531151657135,
+      -2.536490636211423,
+      0.030673848557471503
+    ],
+    "accepted_periods": 3,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_004\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 23.441280799990636
+  },
+  {
+    "id": 5,
+    "log_parameters": [
+      0.0,
+      0.0,
+      0.0,
+      0.01,
+      0.0
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_005",
+    "blood_target_ml": 727.3529956326031,
+    "p0av_target_pa": [
+      2611.1145096485493,
+      224.1041053316877,
+      219.85414130773876,
+      3167.2657832073783,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        1.9078085823851547,
+        1.907835849510719
+      ],
+      "MAP_mmhg": 92.47971444264454,
+      "baroreceptor_pressure_mmhg": 92.46871094249866,
+      "mean_PAP_mmhg": 10.116625728897947,
+      "mean_RAP_mmhg": -3.413012808207535,
+      "artven_flow_m3_s": [
+        1.3188923717770732e-05,
+        7.813477385974609e-07,
+        3.7959644390985455e-06,
+        1.4030622893603358e-05,
+        3.179685786222667e-05
+      ],
+      "min_cardiac_volume_ml": 18.555650886842002,
+      "blood_volume_ml": 727.3529956326049,
+      "max_C": 1.331767923929148,
+      "max_blood_volume_error_ml": 8.131516293641283e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2419398842666851e-11,
+      "minimum_blood_compartment_volume_ml": 0.31166747975502723,
+      "relative_LV_RV_output_difference": 5.34649520869298e-06,
+      "pressure_target_relative_error": 0.010503894160773353,
+      "flow_target_relative_error": 0.625917212559228,
+      "block": 3,
+      "trajectory_difference": {
+        "pressure": 1.707959377141657e-11,
+        "flow": 5.940197318489921e-11,
+        "volume": 1.2898198277257474e-11,
+        "heart_states": 5.94019729464539e-11,
+        "wave_history": 2.263715275926172e-12
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.46309819999442
+    },
+    "residual": [
+      0.0104491115510685,
+      0.033846093446009855,
+      -2.56912270064203,
+      -2.5465938256259806,
+      0.031172497650081177
+    ],
+    "accepted_periods": 3,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_005\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 23.698360599999432
+  },
+  {
+    "id": 6,
+    "log_parameters": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.01
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_006",
+    "blood_target_ml": 727.3529956326031,
+    "p0av_target_pa": [
+      2611.1145096485493,
+      224.1041053316877,
+      217.66655605079288,
+      3199.0973335285803,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        1.9009715080770644,
+        1.9009935426727071
+      ],
+      "MAP_mmhg": 92.67300616560325,
+      "baroreceptor_pressure_mmhg": 92.66206014351006,
+      "mean_PAP_mmhg": 10.09735840311023,
+      "mean_RAP_mmhg": -3.415083161955554,
+      "artven_flow_m3_s": [
+        1.3242579447636274e-05,
+        7.820550401714175e-07,
+        3.837566395690959e-06,
+        1.3820619362702422e-05,
+        3.1682819413883954e-05
+      ],
+      "min_cardiac_volume_ml": 18.556080801189417,
+      "blood_volume_ml": 727.3529956326063,
+      "max_C": 1.3330035260547135,
+      "max_blood_volume_error_ml": 6.830473686658678e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2419398842666851e-11,
+      "minimum_blood_compartment_volume_ml": 0.31157627450988984,
+      "relative_LV_RV_output_difference": 4.320508949561068e-06,
+      "pressure_target_relative_error": 0.012616826400916548,
+      "flow_target_relative_error": 0.6272583283578654,
+      "block": 3,
+      "trajectory_difference": {
+        "pressure": 2.6242383883996932e-11,
+        "flow": 3.541972842531072e-11,
+        "volume": 1.380234202075215e-11,
+        "heart_states": 3.54197891213459e-11,
+        "wave_history": 4.108818997725194e-12
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.317171600006986
+    },
+    "residual": [
+      0.0125378974419946,
+      0.0379060822580452,
+      -2.5682178773529607,
+      -2.5356939237644154,
+      0.01609184099723035
+    ],
+    "accepted_periods": 3,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_006\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 23.179928900004597
+  },
+  {
+    "id": 7,
+    "log_parameters": [
+      0.018481274328211734,
+      0.009107449872856303,
+      -1.0,
+      -1.0,
+      0.0026746299890547695
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_007",
+    "blood_target_ml": 740.9203910887326,
+    "p0av_target_pa": [
+      2635.0037239430135,
+      82.44329303364732,
+      80.07505100167812,
+      3175.748386109712,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        2.480700103534923,
+        2.480664617148962
+      ],
+      "MAP_mmhg": 92.93741326252584,
+      "baroreceptor_pressure_mmhg": 92.92102401776103,
+      "mean_PAP_mmhg": 9.96388167667763,
+      "mean_RAP_mmhg": -3.2313061998917334,
+      "artven_flow_m3_s": [
+        1.3137143500401955e-05,
+        2.3775654547656824e-06,
+        1.1716790272306846e-05,
+        1.4113389923629948e-05,
+        4.134488250224275e-05
+      ],
+      "min_cardiac_volume_ml": 18.62818604303651,
+      "blood_volume_ml": 740.920391088732,
+      "max_C": 1.4465268370573598,
+      "max_blood_volume_error_ml": 6.071532165918825e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3121574362322465,
+      "relative_LV_RV_output_difference": 6.958114894283894e-06,
+      "pressure_target_relative_error": 0.01544679992071929,
+      "flow_target_relative_error": 0.5135916940505993,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 4.930929751431969e-11,
+        "flow": 8.847948285166215e-11,
+        "volume": 3.059610383661215e-11,
+        "heart_states": 8.847948251344605e-11,
+        "wave_history": 1.4357408250865964e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.378748699993594
+    },
+    "residual": [
+      0.015328712601715451,
+      0.029912328200147213,
+      -1.4563106743103633,
+      -1.4195094592470852,
+      0.03705419399309528
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_007\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.616099099992425
+  },
+  {
+    "id": 8,
+    "log_parameters": [
+      0.020481274328211736,
+      0.009107449872856303,
+      -1.0,
+      -1.0,
+      0.0026746299890547695
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_008",
+    "blood_target_ml": 742.4037147000802,
+    "p0av_target_pa": [
+      2635.0037239430135,
+      82.44329303364732,
+      80.07505100167812,
+      3175.748386109712,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        2.5097946655049657,
+        2.5097615626344294
+      ],
+      "MAP_mmhg": 93.47433673938907,
+      "baroreceptor_pressure_mmhg": 93.45777521858008,
+      "mean_PAP_mmhg": 9.911285067907702,
+      "mean_RAP_mmhg": -3.2243466624422195,
+      "artven_flow_m3_s": [
+        1.3284342678246754e-05,
+        2.4003361793700964e-06,
+        1.1834241993446202e-05,
+        1.4310909099676845e-05,
+        4.182982275702026e-05
+      ],
+      "min_cardiac_volume_ml": 18.63636685123976,
+      "blood_volume_ml": 742.4037147000877,
+      "max_C": 1.456629231629036,
+      "max_blood_volume_error_ml": 8.239936510889834e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.31202514486161964,
+      "relative_LV_RV_output_difference": 6.49075892867868e-06,
+      "pressure_target_relative_error": 0.021312450832198016,
+      "flow_target_relative_error": 0.5078866443000593,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 8.636697906129166e-11,
+        "flow": 9.323870692023058e-11,
+        "volume": 3.296374013726919e-11,
+        "heart_states": 9.323870678631789e-11,
+        "wave_history": 2.6341094602006105e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.504432400004589
+    },
+    "residual": [
+      0.021088516688084417,
+      0.04105482789221736,
+      -1.4467789180083355,
+      -1.4095351452930238,
+      0.050952327786589535
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_008\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 31.024458400002914
+  },
+  {
+    "id": 9,
+    "log_parameters": [
+      0.018481274328211734,
+      0.019107449872856303,
+      -1.0,
+      -1.0,
+      0.0026746299890547695
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_009",
+    "blood_target_ml": 740.9203910887326,
+    "p0av_target_pa": [
+      2661.4859516360457,
+      82.44329303364732,
+      80.07505100167812,
+      3175.748386109712,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        2.472383764860131,
+        2.472352770011946
+      ],
+      "MAP_mmhg": 93.0704294996993,
+      "baroreceptor_pressure_mmhg": 93.05415407729708,
+      "mean_PAP_mmhg": 9.95574551725267,
+      "mean_RAP_mmhg": -3.23365832194227,
+      "artven_flow_m3_s": [
+        1.2950142498068146e-05,
+        2.3778495995852464e-06,
+        1.1718024505611851e-05,
+        1.4160343041935263e-05,
+        4.120635319814617e-05
+      ],
+      "min_cardiac_volume_ml": 18.628079318978315,
+      "blood_volume_ml": 740.9203910887192,
+      "max_C": 1.4459902112853402,
+      "max_blood_volume_error_ml": 5.854691731421724e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.31216377084905905,
+      "relative_LV_RV_output_difference": 6.077421212728942e-06,
+      "pressure_target_relative_error": 0.016901653591975707,
+      "flow_target_relative_error": 0.5152219083458748,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.2059861165205002e-10,
+        "flow": 1.0792780704606484e-10,
+        "volume": 3.6500571252410684e-11,
+        "heart_states": 1.0792779467248956e-10,
+        "wave_history": 2.8509353742527367e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.385120500010089
+    },
+    "residual": [
+      0.016760409924337385,
+      0.015575520192397262,
+      -1.4561911706217665,
+      -1.4194041259369785,
+      0.04037552135549121
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_009\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.575740899992525
+  },
+  {
+    "id": 10,
+    "log_parameters": [
+      0.018481274328211734,
+      0.009107449872856303,
+      -0.99,
+      -1.0,
+      0.0026746299890547695
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_010",
+    "blood_target_ml": 740.9203910887326,
+    "p0av_target_pa": [
+      2635.0037239430135,
+      83.2718619036045,
+      80.07505100167812,
+      3175.748386109712,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        2.479751498967442,
+        2.479710886384194
+      ],
+      "MAP_mmhg": 92.95066325178544,
+      "baroreceptor_pressure_mmhg": 92.93426939741687,
+      "mean_PAP_mmhg": 9.963166252466195,
+      "mean_RAP_mmhg": -3.231574708526626,
+      "artven_flow_m3_s": [
+        1.3140784385201336e-05,
+        2.353865371643036e-06,
+        1.1716430736208085e-05,
+        1.4117913012345808e-05,
+        4.1328986898774414e-05
+      ],
+      "min_cardiac_volume_ml": 18.628166086741192,
+      "blood_volume_ml": 740.9203910887527,
+      "max_C": 1.4464019877594287,
+      "max_blood_volume_error_ml": 9.86623976961809e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.31216782369874896,
+      "relative_LV_RV_output_difference": 7.96325161724419e-06,
+      "pressure_target_relative_error": 0.015591546263405975,
+      "flow_target_relative_error": 0.5137781975145455,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 6.382141263110883e-11,
+        "flow": 5.932438053189974e-11,
+        "volume": 2.925944167022322e-11,
+        "heart_states": 5.932432118523333e-11,
+        "wave_history": 1.0508521057121764e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.402362900000298
+    },
+    "residual": [
+      0.015471246929738816,
+      0.03018943413015271,
+      -1.4663289044032437,
+      -1.4195401452632037,
+      0.03737462474082373
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_010\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.458928499996546
+  },
+  {
+    "id": 11,
+    "log_parameters": [
+      0.018481274328211734,
+      0.009107449872856303,
+      -1.0,
+      -0.99,
+      0.0026746299890547695
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_011",
+    "blood_target_ml": 740.9203910887326,
+    "p0av_target_pa": [
+      2635.0037239430135,
+      82.44329303364732,
+      80.87981864351826,
+      3175.748386109712,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        2.475907262495768,
+        2.475867998375781
+      ],
+      "MAP_mmhg": 93.01514052065465,
+      "baroreceptor_pressure_mmhg": 92.99879833710648,
+      "mean_PAP_mmhg": 9.959428737914257,
+      "mean_RAP_mmhg": -3.233441713639615,
+      "artven_flow_m3_s": [
+        1.3158578776204263e-05,
+        2.3763375871314092e-06,
+        1.1590526583675941e-05,
+        1.4139525543976894e-05,
+        4.126496197491354e-05
+      ],
+      "min_cardiac_volume_ml": 18.628271547632703,
+      "blood_volume_ml": 740.9203910887301,
+      "max_C": 1.445557376189125,
+      "max_blood_volume_error_ml": 8.456776945386935e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3122329911491363,
+      "relative_LV_RV_output_difference": 7.698847056253454e-06,
+      "pressure_target_relative_error": 0.01629672257848358,
+      "flow_target_relative_error": 0.5145318371694558,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 9.246466574142381e-11,
+        "flow": 1.2153958911999825e-10,
+        "volume": 2.8723514856171714e-11,
+        "heart_states": 1.2153958913966522e-10,
+        "wave_history": 3.0078755238976175e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.419344199995976
+    },
+    "residual": [
+      0.01616535630002606,
+      0.03154265273161801,
+      -1.4568272467565224,
+      -1.430344247705234,
+      0.03890431298927234
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_011\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.567866999990656
+  },
+  {
+    "id": 12,
+    "log_parameters": [
+      0.018481274328211734,
+      0.009107449872856303,
+      -1.0,
+      -1.0,
+      0.01267462998905477
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_012",
+    "blood_target_ml": 740.9203910887326,
+    "p0av_target_pa": [
+      2635.0037239430135,
+      82.44329303364732,
+      80.07505100167812,
+      3207.6651880073914,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        2.4718692240954327,
+        2.4718344008256503
+      ],
+      "MAP_mmhg": 93.14214792234033,
+      "baroreceptor_pressure_mmhg": 93.12586653495585,
+      "mean_PAP_mmhg": 9.950261340844152,
+      "mean_RAP_mmhg": -3.2340783371026136,
+      "artven_flow_m3_s": [
+        1.3194205577455911e-05,
+        2.3790861127932686e-06,
+        1.1720804687300476e-05,
+        1.390362285177962e-05,
+        4.119771284546691e-05
+      ],
+      "min_cardiac_volume_ml": 18.628561766240885,
+      "blood_volume_ml": 740.9203910887477,
+      "max_C": 1.446475605742838,
+      "max_blood_volume_error_ml": 4.119968255444917e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.31217883195844387,
+      "relative_LV_RV_output_difference": 6.828092114203093e-06,
+      "pressure_target_relative_error": 0.01768533184362875,
+      "flow_target_relative_error": 0.5153231740273447,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.3596911298586087e-10,
+        "flow": 1.3672489768236757e-10,
+        "volume": 4.7130358138817233e-11,
+        "heart_states": 1.3672490891986572e-10,
+        "wave_history": 2.1410021143679482e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.358561399989412
+    },
+    "residual": [
+      0.017530766066413385,
+      0.034246490206882314,
+      -1.4556712925697448,
+      -1.4191668972188731,
+      0.02207965025344254
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_012\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.547069499996724
+  },
+  {
+    "id": 13,
+    "log_parameters": [
+      0.05193415472878889,
+      0.00841186369287541,
+      -2.0,
+      -2.0,
+      0.013721523763798017
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_013",
+    "blood_target_ml": 766.1255544380563,
+    "p0av_target_pa": [
+      2633.1714890809403,
+      30.32919256955164,
+      29.457965014272087,
+      3211.0250311167324,
+      750.0
+    ],
+    "rejected": true,
+    "reason": "预设共同周期轨迹收敛标准未达到，未输出正式标定初态",
+    "error_type": "RuntimeError",
+    "elapsed_wall_s": 60.047495099992375
+  },
+  {
+    "id": 14,
+    "log_parameters": [
+      0.035207714528500314,
+      0.008759656782865857,
+      -1.5,
+      -1.5,
+      0.008198076876426394
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_014",
+    "blood_target_ml": 753.4175770562541,
+    "p0av_target_pa": [
+      2634.0874472023224,
+      50.00438491258006,
+      48.56797351057059,
+      3193.3379965683007,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.1628330985934117,
+        3.162812767351322
+      ],
+      "MAP_mmhg": 90.56817487379182,
+      "baroreceptor_pressure_mmhg": 90.54358903172385,
+      "mean_PAP_mmhg": 9.84477190860283,
+      "mean_RAP_mmhg": -3.062022774451749,
+      "artven_flow_m3_s": [
+        1.2525009666860182e-05,
+        4.296875368737006e-06,
+        2.1889857862212995e-05,
+        1.4002083848148252e-05,
+        5.2713805260431654e-05
+      ],
+      "min_cardiac_volume_ml": 18.706903678711747,
+      "blood_volume_ml": 753.4175770562381,
+      "max_C": 1.5655378135735836,
+      "max_blood_volume_error_ml": 8.565197162635485e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3095512695014123,
+      "relative_LV_RV_output_difference": 3.9865180567537544e-06,
+      "pressure_target_relative_error": 0.010533959268176019,
+      "flow_target_relative_error": 0.37983864059365346,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 3.868952800968466e-11,
+        "flow": 3.757620360748597e-11,
+        "volume": 3.924040256294901e-11,
+        "heart_states": 3.757624006209316e-11,
+        "wave_history": 6.844096253647498e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.409454499997082
+    },
+    "residual": [
+      -0.010589834152678963,
+      -0.01780385282860035,
+      -0.864499620168172,
+      -0.7945089200979596,
+      0.029136372093045128
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_014\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.597392800002126
+  },
+  {
+    "id": 15,
+    "log_parameters": [
+      0.037207714528500316,
+      0.008759656782865857,
+      -1.5,
+      -1.5,
+      0.008198076876426394
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_015",
+    "blood_target_ml": 754.9259200505801,
+    "p0av_target_pa": [
+      2634.0874472023224,
+      50.00438491258006,
+      48.56797351057059,
+      3193.3379965683007,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.196598145062234,
+        3.1965774269032075
+      ],
+      "MAP_mmhg": 90.9633882492817,
+      "baroreceptor_pressure_mmhg": 90.93851545308105,
+      "mean_PAP_mmhg": 9.805999203506422,
+      "mean_RAP_mmhg": -3.054498943942681,
+      "artven_flow_m3_s": [
+        1.2633638074525799e-05,
+        4.338472721539205e-06,
+        2.2119326020413722e-05,
+        1.4185162521861909e-05,
+        5.3276576636061935e-05
+      ],
+      "min_cardiac_volume_ml": 18.715526098499613,
+      "blood_volume_ml": 754.9259200505722,
+      "max_C": 1.5763047306008666,
+      "max_blood_volume_error_ml": 2.8189256484623115e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3098526478382089,
+      "relative_LV_RV_output_difference": 4.062384122862813e-06,
+      "pressure_target_relative_error": 0.006218178474642566,
+      "flow_target_relative_error": 0.37321808117985866,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 3.2418042059027476e-11,
+        "flow": 3.261228303909886e-11,
+        "volume": 3.494951914750748e-11,
+        "heart_states": 3.261229286036344e-11,
+        "wave_history": 7.909455131686541e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.481685899998411
+    },
+    "residual": [
+      -0.006237591865540901,
+      -0.009168326480968212,
+      -0.8548653415913254,
+      -0.7840806313867238,
+      0.04212673275750311
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_015\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.84706109999388
+  },
+  {
+    "id": 16,
+    "log_parameters": [
+      0.035207714528500314,
+      0.018759656782865855,
+      -1.5,
+      -1.5,
+      0.008198076876426394
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_016",
+    "blood_target_ml": 753.4175770562541,
+    "p0av_target_pa": [
+      2660.5604661610155,
+      50.00438491258006,
+      48.56797351057059,
+      3193.3379965683007,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.1551937696424326,
+        3.155173586679683
+      ],
+      "MAP_mmhg": 90.68599274299943,
+      "baroreceptor_pressure_mmhg": 90.6615403769951,
+      "mean_PAP_mmhg": 9.83990591620048,
+      "mean_RAP_mmhg": -3.063484754150707,
+      "artven_flow_m3_s": [
+        1.2344586078236934e-05,
+        4.2988724249138515e-06,
+        2.1901992915882814e-05,
+        1.404106417717498e-05,
+        5.258649441611181e-05
+      ],
+      "min_cardiac_volume_ml": 18.706875430433936,
+      "blood_volume_ml": 753.4175770562424,
+      "max_C": 1.5658631468780713,
+      "max_blood_volume_error_ml": 7.26415455565288e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.30943799626669843,
+      "relative_LV_RV_output_difference": 3.957443676377739e-06,
+      "pressure_target_relative_error": 0.00924497954191783,
+      "flow_target_relative_error": 0.3813365336939102,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 3.491326985324258e-11,
+        "flow": 3.411471564254186e-11,
+        "volume": 3.444707563836537e-11,
+        "heart_states": 3.411471529983589e-11,
+        "wave_history": 7.28130481034931e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.346051500004251
+    },
+    "residual": [
+      -0.009287979593538722,
+      -0.03231367887635006,
+      -0.8640349587423788,
+      -0.7939547049293922,
+      0.03191639907836377
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_016\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.434107299995958
+  },
+  {
+    "id": 17,
+    "log_parameters": [
+      0.035207714528500314,
+      0.008759656782865857,
+      -1.49,
+      -1.5,
+      0.008198076876426394
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_017",
+    "blood_target_ml": 753.4175770562541,
+    "p0av_target_pa": [
+      2634.0874472023224,
+      50.506937335892545,
+      48.56797351057059,
+      3193.3379965683007,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.161024573288174,
+        3.1609979324942628
+      ],
+      "MAP_mmhg": 90.59314542027515,
+      "baroreceptor_pressure_mmhg": 90.56856324255313,
+      "mean_PAP_mmhg": 9.844171379817006,
+      "mean_RAP_mmhg": -3.0624461475376,
+      "artven_flow_m3_s": [
+        1.253121801028887e-05,
+        4.2541107981375735e-06,
+        2.188974857740778e-05,
+        1.4008499258142905e-05,
+        5.2683555202652885e-05
+      ],
+      "min_cardiac_volume_ml": 18.70696530452998,
+      "blood_volume_ml": 753.4175770562416,
+      "max_C": 1.5652974979138714,
+      "max_blood_volume_error_ml": 5.204170427930421e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3095455826213063,
+      "relative_LV_RV_output_difference": 5.223685080656426e-06,
+      "pressure_target_relative_error": 0.010261039520086612,
+      "flow_target_relative_error": 0.38019387198211396,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 4.1915166709352725e-11,
+        "flow": 4.606477594248139e-11,
+        "volume": 3.909955924156273e-11,
+        "heart_states": 4.606478003681062e-11,
+        "wave_history": 8.943344368299728e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.345654400007334
+    },
+    "residual": [
+      -0.010314046905120331,
+      -0.017308299895754033,
+      -0.8745019582148845,
+      -0.7945139125962529,
+      0.029594442536097755
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_017\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.438442500002566
+  },
+  {
+    "id": 18,
+    "log_parameters": [
+      0.035207714528500314,
+      0.008759656782865857,
+      -1.5,
+      -1.49,
+      0.008198076876426394
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_018",
+    "blood_target_ml": 753.4175770562541,
+    "p0av_target_pa": [
+      2634.0874472023224,
+      50.00438491258006,
+      49.056089759291275,
+      3193.3379965683007,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.1518581231219205,
+        3.151839698647818
+      ],
+      "MAP_mmhg": 90.74401149893966,
+      "baroreceptor_pressure_mmhg": 90.71961405604081,
+      "mean_PAP_mmhg": 9.839595108368496,
+      "mean_RAP_mmhg": -3.0664532530548407,
+      "artven_flow_m3_s": [
+        1.2567822889598833e-05,
+        4.2912289064737355e-06,
+        2.1634043906024066e-05,
+        1.4037762794433921e-05,
+        5.25308371699605e-05
+      ],
+      "min_cardiac_volume_ml": 18.70764518858609,
+      "blood_volume_ml": 753.417577056255,
+      "max_C": 1.5633732489017587,
+      "max_blood_volume_error_ml": 3.903127820947816e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.30946635815222023,
+      "relative_LV_RV_output_difference": 3.612641980859872e-06,
+      "pressure_target_relative_error": 0.008610346721520723,
+      "flow_target_relative_error": 0.38199040963041775,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 5.228579836456647e-11,
+        "flow": 5.304572864822257e-11,
+        "volume": 3.518219257030654e-11,
+        "heart_states": 5.30457164749125e-11,
+        "wave_history": 7.139633838976093e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.347230499988655
+    },
+    "residual": [
+      -0.008647629925331541,
+      -0.014391462921095477,
+      -0.8658145699861833,
+      -0.8062641576390078,
+      0.03168124803308638
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_018\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.389443899999605
+  },
+  {
+    "id": 19,
+    "log_parameters": [
+      0.035207714528500314,
+      0.008759656782865857,
+      -1.5,
+      -1.5,
+      0.018198076876426394
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_019",
+    "blood_target_ml": 753.4175770562541,
+    "p0av_target_pa": [
+      2634.0874472023224,
+      50.00438491258006,
+      48.56797351057059,
+      3225.4315769900345,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.1543158840123713,
+        3.154299593746712
+      ],
+      "MAP_mmhg": 90.75580206240473,
+      "baroreceptor_pressure_mmhg": 90.73140537672093,
+      "mean_PAP_mmhg": 9.836321848826644,
+      "mean_RAP_mmhg": -3.064247449107416,
+      "artven_flow_m3_s": [
+        1.2575324614285404e-05,
+        4.300049465450797e-06,
+        2.1904480218523616e-05,
+        1.3792093562666992e-05,
+        5.257192668624072e-05
+      ],
+      "min_cardiac_volume_ml": 18.707539148253705,
+      "blood_volume_ml": 753.4175770562329,
+      "max_C": 1.5660862980996793,
+      "max_blood_volume_error_ml": 4.553649124439119e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3093882934562684,
+      "relative_LV_RV_output_difference": 3.1941697370745504e-06,
+      "pressure_target_relative_error": 0.008481490426855087,
+      "flow_target_relative_error": 0.3815082864942074,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 4.531655678186296e-11,
+        "flow": 6.317364030095606e-11,
+        "volume": 3.908294438471857e-11,
+        "heart_states": 6.317364030115446e-11,
+        "wave_history": 1.0385641317703868e-10
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.34810099999595
+    },
+    "residual": [
+      -0.008517662943238111,
+      -0.013794741694525874,
+      -0.8637611940636659,
+      -0.793841146248882,
+      0.014025704992384572
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_019\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.442022400005953
+  },
+  {
+    "id": 20,
+    "log_parameters": [
+      0.0785559203029596,
+      0.024036366495001092,
+      -2.0840414894004553,
+      -1.976356726787682,
+      0.11868801052411777
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_020",
+    "blood_target_ml": 786.7950782322732,
+    "p0av_target_pa": [
+      2674.6365765258056,
+      27.884450687432672,
+      30.162746569794738,
+      3566.40004855669,
+      750.0
+    ],
+    "rejected": true,
+    "reason": "预设共同周期轨迹收敛标准未达到，未输出正式标定初态",
+    "error_type": "RuntimeError",
+    "elapsed_wall_s": 59.66815530000895
+  },
+  {
+    "id": 21,
+    "log_parameters": [
+      0.056881817415729966,
+      0.016398011638933473,
+      -1.7920207447002277,
+      -1.738178363393841,
+      0.06344304370027208
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_021",
+    "blood_target_ml": 769.9254778753236,
+    "p0av_target_pa": [
+      2654.2845800808204,
+      37.34092667905071,
+      38.27458002915048,
+      3374.7178824338953,
+      750.0
+    ],
+    "rejected": true,
+    "reason": "预设共同周期轨迹收敛标准未达到，未输出正式标定初态",
+    "error_type": "RuntimeError",
+    "elapsed_wall_s": 59.81592619999719
+  },
+  {
+    "id": 22,
+    "log_parameters": [
+      0.04604476597211514,
+      0.012578834210899665,
+      -1.6460103723501138,
+      -1.6190891816969204,
+      0.03582056028834924
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_022",
+    "blood_target_ml": 761.6268036608906,
+    "p0av_target_pa": [
+      2644.1667295565117,
+      43.21122621092442,
+      43.11518049346419,
+      3282.775478413758,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.534432090937731,
+        3.53444991053374
+      ],
+      "MAP_mmhg": 89.68915963830321,
+      "baroreceptor_pressure_mmhg": 89.65910194318008,
+      "mean_PAP_mmhg": 9.706302208163581,
+      "mean_RAP_mmhg": -2.929230336455797,
+      "artven_flow_m3_s": [
+        1.2368570985358088e-05,
+        5.4376707250366766e-06,
+        2.7353043584700404e-05,
+        1.3748040550982502e-05,
+        5.890728934495022e-05
+      ],
+      "min_cardiac_volume_ml": 17.9548671009798,
+      "blood_volume_ml": 761.6268036608955,
+      "max_C": 1.6616147245652506,
+      "max_blood_volume_error_ml": 3.686287386450715e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3109804666551182,
+      "relative_LV_RV_output_difference": 3.4940384331361587e-06,
+      "pressure_target_relative_error": 0.02019968985096965,
+      "flow_target_relative_error": 0.3069723527969146,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 8.096655976803194e-11,
+        "flow": 7.611468628906124e-11,
+        "volume": 5.974164114581428e-11,
+        "heart_states": 7.61147310094808e-11,
+        "wave_history": 7.576680245568438e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.486886799990316
+    },
+    "residual": [
+      -0.02040649323450967,
+      -0.030372614479748976,
+      -0.6290369266604262,
+      -0.5717045328558547,
+      0.01082651583262625
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_022\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.966029499992146
+  },
+  {
+    "id": 23,
+    "log_parameters": [
+      0.04804476597211514,
+      0.012578834210899665,
+      -1.6460103723501138,
+      -1.6190891816969204,
+      0.03582056028834924
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_023",
+    "blood_target_ml": 763.1515815378301,
+    "p0av_target_pa": [
+      2644.1667295565117,
+      43.21122621092442,
+      43.11518049346419,
+      3282.775478413758,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.5743938486126274,
+        3.5744177665001153
+      ],
+      "MAP_mmhg": 89.9203592374861,
+      "baroreceptor_pressure_mmhg": 89.88978312293024,
+      "mean_PAP_mmhg": 9.67756892248238,
+      "mean_RAP_mmhg": -2.9170257922734977,
+      "artven_flow_m3_s": [
+        1.2445699945793881e-05,
+        5.505087020400365e-06,
+        2.7723254444621902e-05,
+        1.3899459513888952e-05,
+        5.957346216162219e-05
+      ],
+      "min_cardiac_volume_ml": 17.893322971315634,
+      "blood_volume_ml": 763.1515815378009,
+      "max_C": 1.6705568259043913,
+      "max_blood_volume_error_ml": 1.1709383462843448e-11,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3113283651938615,
+      "relative_LV_RV_output_difference": 4.689781860372729e-06,
+      "pressure_target_relative_error": 0.0176787913970905,
+      "flow_target_relative_error": 0.29913611616541724,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 7.96416276741853e-11,
+        "flow": 7.578217908606211e-11,
+        "volume": 5.910783414767302e-11,
+        "heart_states": 7.578219973783513e-11,
+        "wave_history": 8.587686345671348e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.469070599996485
+    },
+    "residual": [
+      -0.01783692777504024,
+      -0.024156094233168578,
+      -0.6167151427200173,
+      -0.5582607666992679,
+      0.021780162745760494
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_023\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.619466399992234
+  },
+  {
+    "id": 24,
+    "log_parameters": [
+      0.04604476597211514,
+      0.022578834210899665,
+      -1.6460103723501138,
+      -1.6190891816969204,
+      0.03582056028834924
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_024",
+    "blood_target_ml": 761.6268036608906,
+    "p0av_target_pa": [
+      2670.7410469869524,
+      43.21122621092442,
+      43.11518049346419,
+      3282.775478413758,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.527717749973027,
+        3.527734872569028
+      ],
+      "MAP_mmhg": 89.79223601356084,
+      "baroreceptor_pressure_mmhg": 89.76227646250004,
+      "mean_PAP_mmhg": 9.70230660421566,
+      "mean_RAP_mmhg": -2.9303231206274023,
+      "artven_flow_m3_s": [
+        1.2187677160111198e-05,
+        5.4417413340731796e-06,
+        2.738046462348006e-05,
+        1.3785515485963445e-05,
+        5.879536242481802e-05
+      ],
+      "min_cardiac_volume_ml": 17.957696454812474,
+      "blood_volume_ml": 761.6268036608951,
+      "max_C": 1.6622110769435259,
+      "max_blood_volume_error_ml": 5.7462715141731735e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.31081924471953043,
+      "relative_LV_RV_output_difference": 3.357371764914189e-06,
+      "pressure_target_relative_error": 0.019072192208920424,
+      "flow_target_relative_error": 0.3082889585743084,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.394494650907293e-10,
+        "flow": 1.3451917203363058e-10,
+        "volume": 1.0847671786900983e-10,
+        "heart_states": 1.3451917658383458e-10,
+        "wave_history": 6.230837581800929e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.452636699992581
+    },
+    "residual": [
+      -0.019256412551716368,
+      -0.04510589917186718,
+      -0.628288612467648,
+      -0.5707025491726776,
+      0.013548645736326468
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_024\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.575711199999205
+  },
+  {
+    "id": 25,
+    "log_parameters": [
+      0.04604476597211514,
+      0.012578834210899665,
+      -1.6360103723501138,
+      -1.6190891816969204,
+      0.03582056028834924
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_025",
+    "blood_target_ml": 761.6268036608906,
+    "p0av_target_pa": [
+      2644.1667295565117,
+      43.64550625425599,
+      43.11518049346419,
+      3282.775478413758,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.531876617372677,
+        3.5318961813719345
+      ],
+      "MAP_mmhg": 89.72734984136447,
+      "baroreceptor_pressure_mmhg": 89.69731961067154,
+      "mean_PAP_mmhg": 9.705680974827105,
+      "mean_RAP_mmhg": -2.9300128520419455,
+      "artven_flow_m3_s": [
+        1.2377189665223113e-05,
+        5.382747636138273e-06,
+        2.7348280297359684e-05,
+        1.3756530405779839e-05,
+        5.886471159219793e-05
+      ],
+      "min_cardiac_volume_ml": 17.96302983373843,
+      "blood_volume_ml": 761.6268036608861,
+      "max_C": 1.6613202771786113,
+      "max_blood_volume_error_ml": 4.0115480381963664e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.31097514278069355,
+      "relative_LV_RV_output_difference": 3.8360782857863315e-06,
+      "pressure_target_relative_error": 0.019782044774789398,
+      "flow_target_relative_error": 0.307473255025038,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.077396530744706e-10,
+        "flow": 1.0693903785800036e-10,
+        "volume": 7.444366552139918e-11,
+        "heart_states": 1.0693909846661206e-10,
+        "wave_history": 6.07750633983323e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.439814299999853
+    },
+    "residual": [
+      -0.019980328754433837,
+      -0.029676036157892483,
+      -0.639188763449196,
+      -0.5718786890559141,
+      0.01144385722510357
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_025\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.627619200007757
+  },
+  {
+    "id": 26,
+    "log_parameters": [
+      0.04604476597211514,
+      0.012578834210899665,
+      -1.6460103723501138,
+      -1.6090891816969204,
+      0.03582056028834924
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_026",
+    "blood_target_ml": 761.6268036608906,
+    "p0av_target_pa": [
+      2644.1667295565117,
+      43.21122621092442,
+      43.54849526128757,
+      3282.775478413758,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.5159160828744307,
+        3.5159409001314517
+      ],
+      "MAP_mmhg": 90.00218108826368,
+      "baroreceptor_pressure_mmhg": 89.97248889401106,
+      "mean_PAP_mmhg": 9.700160547314058,
+      "mean_RAP_mmhg": -2.938044082775675,
+      "artven_flow_m3_s": [
+        1.2436162404335842e-05,
+        5.416438106150988e-06,
+        2.694854661694681e-05,
+        1.37975794896854e-05,
+        5.859869051436439e-05
+      ],
+      "min_cardiac_volume_ml": 18.017967066340866,
+      "blood_volume_ml": 761.6268036608884,
+      "max_C": 1.6593680161826263,
+      "max_blood_volume_error_ml": 4.87890977618477e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3108646078799889,
+      "relative_LV_RV_output_difference": 4.86612882764125e-06,
+      "pressure_target_relative_error": 0.01677497752432311,
+      "flow_target_relative_error": 0.31060225656805074,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.0778666088430569e-10,
+        "flow": 1.0168872330189558e-10,
+        "volume": 7.8787268201156e-11,
+        "heart_states": 1.0168876377860773e-10,
+        "wave_history": 6.932173804659235e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.558164499991108
+    },
+    "residual": [
+      -0.016917271017872274,
+      -0.024922720283175888,
+      -0.6329492968603658,
+      -0.5866029713062312,
+      0.014423384738737513
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_026\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 31.00674949999666
+  },
+  {
+    "id": 27,
+    "log_parameters": [
+      0.04604476597211514,
+      0.012578834210899665,
+      -1.6460103723501138,
+      -1.6190891816969204,
+      0.045820560288349244
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_027",
+    "blood_target_ml": 761.6268036608906,
+    "p0av_target_pa": [
+      2644.1667295565117,
+      43.21122621092442,
+      43.11518049346419,
+      3315.7679204716255,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.52651904774943,
+        3.526526918845992
+      ],
+      "MAP_mmhg": 89.86325390563675,
+      "baroreceptor_pressure_mmhg": 89.83330266192011,
+      "mean_PAP_mmhg": 9.699777227430669,
+      "mean_RAP_mmhg": -2.931446780577535,
+      "artven_flow_m3_s": [
+        1.2414344791907197e-05,
+        5.441100556773202e-06,
+        2.7373144587711582e-05,
+        1.3546700298806075e-05,
+        5.877525414218287e-05
+      ],
+      "min_cardiac_volume_ml": 17.962749527627825,
+      "blood_volume_ml": 761.6268036609115,
+      "max_C": 1.6624671007107328,
+      "max_blood_volume_error_ml": 1.1600963245594897e-11,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.31078536425088304,
+      "relative_LV_RV_output_difference": 1.5433522669882748e-06,
+      "pressure_target_relative_error": 0.01829601343050047,
+      "flow_target_relative_error": 0.30852490523574294,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 7.95525085300022e-11,
+        "flow": 7.666676991548922e-11,
+        "volume": 6.019084583193897e-11,
+        "heart_states": 7.666675460836551e-11,
+        "wave_history": 6.684097867774265e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.402156099997228
+    },
+    "residual": [
+      -0.018465455408236,
+      -0.02667862955794881,
+      -0.6284063716535566,
+      -0.5709699301149587,
+      -0.003926795455515093
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_027\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.536532199999783
+  },
+  {
+    "id": 28,
+    "log_parameters": [
+      0.09198662675837393,
+      0.04894718226824728,
+      -1.9125391544634998,
+      -1.783404700158768,
+      0.1692047522830104
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_028",
+    "blood_target_ml": 797.4335733035233,
+    "p0av_target_pa": [
+      2742.1007607781503,
+      33.10126652913203,
+      36.58212131000463,
+      3751.1911855537455,
+      750.0
+    ],
+    "rejected": true,
+    "reason": "预设共同周期轨迹收敛标准未达到，未输出正式标定初态",
+    "error_type": "RuntimeError",
+    "elapsed_wall_s": 60.315940399988904
+  },
+  {
+    "id": 29,
+    "log_parameters": [
+      0.06901569636524453,
+      0.030763008239573474,
+      -1.7792747634068067,
+      -1.7012469409278443,
+      0.10251265628567982
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_029",
+    "blood_target_ml": 779.3245688203633,
+    "p0av_target_pa": [
+      2692.688545068141,
+      37.81991956440978,
+      39.714540953089866,
+      3509.1763191349714,
+      750.0
+    ],
+    "rejected": true,
+    "reason": "预设共同周期轨迹收敛标准未达到，未输出正式标定初态",
+    "error_type": "RuntimeError",
+    "elapsed_wall_s": 60.356692100001965
+  },
+  {
+    "id": 30,
+    "log_parameters": [
+      0.057530231168679835,
+      0.021670921225236568,
+      -1.7126425678784603,
+      -1.6601680613123824,
+      0.06916660828701454
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_030",
+    "blood_target_ml": 770.4248700327988,
+    "p0av_target_pa": [
+      2668.3173469299163,
+      40.42579745133888,
+      41.37994201793358,
+      3394.088680321499,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.8822641353697622,
+        3.8822783575870368
+      ],
+      "MAP_mmhg": 88.89900142066816,
+      "baroreceptor_pressure_mmhg": 88.86295595441317,
+      "mean_PAP_mmhg": 9.579010795569681,
+      "mean_RAP_mmhg": -2.7973090911599896,
+      "artven_flow_m3_s": [
+        1.2218742896003036e-05,
+        6.480139598508259e-06,
+        3.245090970925914e-05,
+        1.3554629441753191e-05,
+        6.470436532307234e-05
+      ],
+      "min_cardiac_volume_ml": 17.470178504220907,
+      "blood_volume_ml": 770.4248700328051,
+      "max_C": 1.7256203866430386,
+      "max_blood_volume_error_ml": 6.505213034913027e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3147479354537583,
+      "relative_LV_RV_output_difference": 2.7886700538313478e-06,
+      "pressure_target_relative_error": 0.028900023334257008,
+      "flow_target_relative_error": 0.23877034382776474,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.4990228378195537e-10,
+        "flow": 1.4590359997944993e-10,
+        "volume": 1.0028391892459898e-10,
+        "heart_states": 1.459035960506398e-10,
+        "wave_history": 1.2632895400584405e-10
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.413902300002519
+    },
+    "residual": [
+      -0.029325853410515017,
+      -0.04256019582025097,
+      -0.4536456671784192,
+      -0.4008038613959859,
+      -0.00334164754954402
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_030\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.92106409999542
+  },
+  {
+    "id": 31,
+    "log_parameters": [
+      0.05953023116867984,
+      0.021670921225236568,
+      -1.7126425678784603,
+      -1.6601680613123824,
+      0.06916660828701454
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_031",
+    "blood_target_ml": 771.9672616503515,
+    "p0av_target_pa": [
+      2668.3173469299163,
+      40.42579745133888,
+      41.37994201793358,
+      3394.088680321499,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.933673320739123,
+        3.9336877110785298
+      ],
+      "MAP_mmhg": 88.86609892674302,
+      "baroreceptor_pressure_mmhg": 88.82928522802986,
+      "mean_PAP_mmhg": 9.561053264915865,
+      "mean_RAP_mmhg": -2.780053891360964,
+      "artven_flow_m3_s": [
+        1.2242692388117944e-05,
+        6.581316018951072e-06,
+        3.307063019157659e-05,
+        1.3666690452206256e-05,
+        6.556126900254004e-05
+      ],
+      "min_cardiac_volume_ml": 17.45175283093581,
+      "blood_volume_ml": 771.967261650361,
+      "max_C": 1.7339709157855407,
+      "max_blood_volume_error_ml": 4.228388472693467e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3161607130423203,
+      "relative_LV_RV_output_difference": 2.8216351777952384e-06,
+      "pressure_target_relative_error": 0.029267979151773593,
+      "flow_target_relative_error": 0.22869009491983783,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.7864403032338598e-10,
+        "flow": 1.6445939311252432e-10,
+        "volume": 1.1014783775881831e-10,
+        "heart_states": 1.6445940239491854e-10,
+        "wave_history": 1.4232921277536054e-10
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.386021500002244
+    },
+    "residual": [
+      -0.029704831429614106,
+      -0.040602052359800196,
+      -0.4381529920708071,
+      -0.38188675523263804,
+      0.004891725698013109
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_031\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.522414200007915
+  },
+  {
+    "id": 32,
+    "log_parameters": [
+      0.057530231168679835,
+      0.03167092122523657,
+      -1.7126425678784603,
+      -1.6601680613123824,
+      0.06916660828701454
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_032",
+    "blood_target_ml": 770.4248700327988,
+    "p0av_target_pa": [
+      2695.1343821001465,
+      40.42579745133888,
+      41.37994201793358,
+      3394.088680321499,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.8774232980856,
+        3.877432092536915
+      ],
+      "MAP_mmhg": 88.96932737140699,
+      "baroreceptor_pressure_mmhg": 88.93330081998766,
+      "mean_PAP_mmhg": 9.575511647221564,
+      "mean_RAP_mmhg": -2.7977371079115994,
+      "artven_flow_m3_s": [
+        1.2034917265208298e-05,
+        6.4879444457223035e-06,
+        3.251187418661022e-05,
+        1.3588900208175827e-05,
+        6.462358018747602e-05
+      ],
+      "min_cardiac_volume_ml": 17.453085649684223,
+      "blood_volume_ml": 770.4248700327922,
+      "max_C": 1.7265062524723331,
+      "max_blood_volume_error_ml": 3.7947076036992655e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3146502849804521,
+      "relative_LV_RV_output_difference": 1.7244022185768612e-06,
+      "pressure_target_relative_error": 0.028131290214991944,
+      "flow_target_relative_error": 0.23972005974289068,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.554548165218828e-10,
+        "flow": 1.4842214998336525e-10,
+        "volume": 9.420730220701336e-11,
+        "heart_states": 1.4842209930029608e-10,
+        "wave_history": 1.566779341255448e-10
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.424625300001935
+    },
+    "residual": [
+      -0.02853455588242034,
+      -0.057719074908335034,
+      -0.45244196613363996,
+      -0.3989269561406384,
+      -0.0008164944043957095
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_032\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.639534499990987
+  },
+  {
+    "id": 33,
+    "log_parameters": [
+      0.057530231168679835,
+      0.021670921225236568,
+      -1.7026425678784602,
+      -1.6601680613123824,
+      0.06916660828701454
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_033",
+    "blood_target_ml": 770.4248700327988,
+    "p0av_target_pa": [
+      2668.3173469299163,
+      40.83208347023557,
+      41.37994201793358,
+      3394.088680321499,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.878942838339568,
+        3.8789561636108782
+      ],
+      "MAP_mmhg": 88.95224236921305,
+      "baroreceptor_pressure_mmhg": 88.91626122306153,
+      "mean_PAP_mmhg": 9.57829111596706,
+      "mean_RAP_mmhg": -2.7983237338650175,
+      "artven_flow_m3_s": [
+        1.2230259001751456e-05,
+        6.41401403777129e-06,
+        3.243950111173205e-05,
+        1.3565274906679595e-05,
+        6.464899302171928e-05
+      ],
+      "min_cardiac_volume_ml": 17.473356114731395,
+      "blood_volume_ml": 770.4248700327969,
+      "max_C": 1.725472410538571,
+      "max_blood_volume_error_ml": 8.565197162635485e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3147001382864887,
+      "relative_LV_RV_output_difference": 2.6127982961512813e-06,
+      "pressure_target_relative_error": 0.028317500002857376,
+      "flow_target_relative_error": 0.23942166647544638,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.5589164402556493e-10,
+        "flow": 1.5278839312909673e-10,
+        "volume": 9.299203669915314e-11,
+        "heart_states": 1.5278835100147223e-10,
+        "wave_history": 1.458396823962831e-10
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.390853499993682
+    },
+    "residual": [
+      -0.028726173975628256,
+      -0.04161814455384312,
+      -0.4639024304074867,
+      -0.40115548800769313,
+      -0.0025565809551791234
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_033\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.628444600006333
+  },
+  {
+    "id": 34,
+    "log_parameters": [
+      0.057530231168679835,
+      0.021670921225236568,
+      -1.7126425678784603,
+      -1.6501680613123824,
+      0.06916660828701454
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_034",
+    "blood_target_ml": 770.4248700327988,
+    "p0av_target_pa": [
+      2668.3173469299163,
+      40.42579745133888,
+      41.795817349147,
+      3394.088680321499,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.8521936345145735,
+        3.852203082792632
+      ],
+      "MAP_mmhg": 89.43916701443645,
+      "baroreceptor_pressure_mmhg": 89.40391362044993,
+      "mean_PAP_mmhg": 9.57105449558215,
+      "mean_RAP_mmhg": -2.8110826736976895,
+      "artven_flow_m3_s": [
+        1.2329716283837156e-05,
+        6.434557178760942e-06,
+        3.1810455970884336e-05,
+        1.362857182349227e-05,
+        6.420324670508145e-05
+      ],
+      "min_cardiac_volume_ml": 17.534498422245115,
+      "blood_volume_ml": 770.42487003281,
+      "max_C": 1.723482038172177,
+      "max_blood_volume_error_ml": 4.553649124439119e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3142061553608662,
+      "relative_LV_RV_output_difference": 1.8526035409017957e-06,
+      "pressure_target_relative_error": 0.022988403906078703,
+      "flow_target_relative_error": 0.24466698849929347,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.403544789632537e-10,
+        "flow": 1.3792759648583757e-10,
+        "volume": 8.979786761315174e-11,
+        "heart_states": 1.3792759851107574e-10,
+        "wave_history": 1.208795788530516e-10
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.522976099993684
+    },
+    "residual": [
+      -0.02325675792696513,
+      -0.03351896492510691,
+      -0.4607046960993252,
+      -0.42073729847901137,
+      0.0020986656343409526
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_034\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 31.059238700006972
+  },
+  {
+    "id": 35,
+    "log_parameters": [
+      0.057530231168679835,
+      0.021670921225236568,
+      -1.7126425678784603,
+      -1.6601680613123824,
+      0.07916660828701454
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_035",
+    "blood_target_ml": 770.4248700327988,
+    "p0av_target_pa": [
+      2668.3173469299163,
+      40.42579745133888,
+      41.37994201793358,
+      3428.199838657213,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.8749265649262585,
+        3.874933781700061
+      ],
+      "MAP_mmhg": 89.06257433237882,
+      "baroreceptor_pressure_mmhg": 89.02664628234234,
+      "mean_PAP_mmhg": 9.573609031075458,
+      "mean_RAP_mmhg": -2.79951147871383,
+      "artven_flow_m3_s": [
+        1.2261793160609032e-05,
+        6.483289683881157e-06,
+        3.2475192945868494e-05,
+        1.3361739131891547e-05,
+        6.458195913753328e-05
+      ],
+      "min_cardiac_volume_ml": 17.463087334011888,
+      "blood_volume_ml": 770.4248700328131,
+      "max_C": 1.72658227281231,
+      "max_blood_volume_error_ml": 8.565197162635485e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.31456540348841355,
+      "relative_LV_RV_output_difference": 1.4150536867753224e-06,
+      "pressure_target_relative_error": 0.027111205126206683,
+      "flow_target_relative_error": 0.2402097699385961,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.5046576346282013e-10,
+        "flow": 1.453139173870665e-10,
+        "volume": 9.542667312638193e-11,
+        "heart_states": 1.4531391204415792e-10,
+        "wave_history": 1.4807501158536482e-10
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.305958699987968
+    },
+    "residual": [
+      -0.02748549431058472,
+      -0.03904309073038035,
+      -0.45315967147986147,
+      -0.40005583443152637,
+      -0.017674458562696733
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_035\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.332277899986366
+  },
+  {
+    "id": 36,
+    "log_parameters": [
+      0.10289612106920776,
+      0.06367692941726136,
+      -1.8181512399417552,
+      -1.6349360676648432,
+      0.20833437248290068
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_036",
+    "blood_target_ml": 806.1807974753407,
+    "p0av_target_pa": [
+      2782.7901481554427,
+      36.37782769874219,
+      42.437324285141734,
+      3900.8834737943203,
+      750.0
+    ],
+    "rejected": true,
+    "reason": "预设共同周期轨迹收敛标准未达到，未输出正式标定初态",
+    "error_type": "RuntimeError",
+    "elapsed_wall_s": 59.83845250000013
+  },
+  {
+    "id": 37,
+    "log_parameters": [
+      0.0802131761189438,
+      0.04267392532124896,
+      -1.7653969039101078,
+      -1.6475520644886128,
+      0.13875049038495763
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_037",
+    "blood_target_ml": 788.1000800138759,
+    "p0av_target_pa": [
+      2724.9527014590253,
+      38.34843796387353,
+      41.90529821293973,
+      3638.67344531747,
+      750.0
+    ],
+    "rejected": true,
+    "reason": "预设共同周期轨迹收敛标准未达到，未输出正式标定初态",
+    "error_type": "RuntimeError",
+    "elapsed_wall_s": 59.7226370999997
+  },
+  {
+    "id": 38,
+    "log_parameters": [
+      0.06887170364381182,
+      0.03217242327324277,
+      -1.739019735894284,
+      -1.6538600629004976,
+      0.10395854933598608
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_038",
+    "blood_target_ml": 779.2123598336519,
+    "p0av_target_pa": [
+      2696.4863364880334,
+      39.3734197867392,
+      41.641791631672874,
+      3514.2538827094513,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        4.294390992410449,
+        4.294370158344805
+      ],
+      "MAP_mmhg": 86.16610887089682,
+      "baroreceptor_pressure_mmhg": 86.11700992017818,
+      "mean_PAP_mmhg": 9.511443592573904,
+      "mean_RAP_mmhg": -2.6519731321162228,
+      "artven_flow_m3_s": [
+        1.1751486601760762e-05,
+        7.654449224906726e-06,
+        3.892419846077825e-05,
+        1.3242796005440998e-05,
+        7.157278677921743e-05
+      ],
+      "min_cardiac_volume_ml": 13.335073682224706,
+      "blood_volume_ml": 779.2123598336541,
+      "max_C": 1.835513169831743,
+      "max_blood_volume_error_ml": 6.7220534694101275e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2276402117095131e-11,
+      "minimum_blood_compartment_volume_ml": 0.3142065902698064,
+      "relative_LV_RV_output_difference": 4.085110910634784e-06,
+      "pressure_target_relative_error": 0.05890789445593059,
+      "flow_target_relative_error": 0.15796459306321042,
+      "block": 5,
+      "trajectory_difference": {
+        "pressure": 1.1530637660299148e-08,
+        "flow": 2.5618928387690616e-08,
+        "volume": 2.043241916235149e-08,
+        "heart_states": 2.5618928393009192e-08,
+        "wave_history": 2.0738778815197503e-09
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.46072479999566
+    },
+    "residual": [
+      -0.060714263693574105,
+      -0.08155151971837045,
+      -0.2871006434873427,
+      -0.21891621271624986,
+      -0.02661608586953275
+    ],
+    "accepted_periods": 5,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_038\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 38.3971409000078
+  },
+  {
+    "id": 39,
+    "log_parameters": [
+      0.07087170364381182,
+      0.03217242327324277,
+      -1.739019735894284,
+      -1.6538600629004976,
+      0.10395854933598608
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_039",
+    "blood_target_ml": 780.7723440175084,
+    "p0av_target_pa": [
+      2696.4863364880334,
+      39.3734197867392,
+      41.641791631672874,
+      3514.2538827094513,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        4.447519840476245,
+        4.447500273731442
+      ],
+      "MAP_mmhg": 84.12241024676625,
+      "baroreceptor_pressure_mmhg": 84.0417947824629,
+      "mean_PAP_mmhg": 9.528580294082635,
+      "mean_RAP_mmhg": -2.6079157491743565,
+      "artven_flow_m3_s": [
+        1.1445219177345403e-05,
+        7.93587190274541e-06,
+        4.166294438265169e-05,
+        1.3081365703810032e-05,
+        7.412509181153216e-05
+      ],
+      "min_cardiac_volume_ml": 13.36137033186909,
+      "blood_volume_ml": 780.7723440175141,
+      "max_C": 1.9624649969633456,
+      "max_blood_volume_error_ml": 3.3610267347050637e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2426948359234302e-11,
+      "minimum_blood_compartment_volume_ml": 0.31367822089886654,
+      "relative_LV_RV_output_difference": 3.8366166280546984e-06,
+      "pressure_target_relative_error": 0.08158597611737706,
+      "flow_target_relative_error": 0.12793920448944252,
+      "block": 7,
+      "trajectory_difference": {
+        "pressure": 3.636110870989769e-05,
+        "flow": 2.9652964515633885e-05,
+        "volume": 4.99165118191726e-05,
+        "heart_states": 2.965296451562836e-05,
+        "wave_history": 1.8003726612273714e-07
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.38156570000865
+    },
+    "residual": [
+      -0.08510698362638175,
+      -0.10795916789437843,
+      -0.2509944917250465,
+      -0.1509202285095356,
+      -0.038881040557194456
+    ],
+    "accepted_periods": 7,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_039\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 52.4997938000015
+  },
+  {
+    "id": 40,
+    "log_parameters": [
+      0.06887170364381182,
+      0.04217242327324277,
+      -1.739019735894284,
+      -1.6538600629004976,
+      0.10395854933598608
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_040",
+    "blood_target_ml": 779.2123598336519,
+    "p0av_target_pa": [
+      2723.586474709914,
+      39.3734197867392,
+      41.641791631672874,
+      3514.2538827094513,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        4.283603491274494,
+        4.283581298415705
+      ],
+      "MAP_mmhg": 86.3707266790427,
+      "baroreceptor_pressure_mmhg": 86.3174161644769,
+      "mean_PAP_mmhg": 9.504995014013375,
+      "mean_RAP_mmhg": -2.658448802618563,
+      "artven_flow_m3_s": [
+        1.1604585883772959e-05,
+        7.61704551506105e-06,
+        3.887062014530835e-05,
+        1.3300877667447282e-05,
+        7.139298280741771e-05
+      ],
+      "min_cardiac_volume_ml": 13.753504585282926,
+      "blood_volume_ml": 779.2123598336606,
+      "max_C": 1.8544862810034952,
+      "max_blood_volume_error_ml": 3.469446951953614e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.31413040772696105,
+      "relative_LV_RV_output_difference": 4.351540939001042e-06,
+      "pressure_target_relative_error": 0.056717842402496776,
+      "flow_target_relative_error": 0.1600799225793922,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.2919619157681738e-08,
+        "flow": 2.173404889819619e-08,
+        "volume": 3.002892599460191e-08,
+        "heart_states": 2.1734048930317465e-08,
+        "wave_history": 9.930090670870434e-10
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.386352299989085
+    },
+    "residual": [
+      -0.05838982838118211,
+      -0.09413091680831821,
+      -0.29199915345976035,
+      -0.22029363925701712,
+      -0.022239769657914462
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_040\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.536792699989746
+  },
+  {
+    "id": 41,
+    "log_parameters": [
+      0.06887170364381182,
+      0.03217242327324277,
+      -1.729019735894284,
+      -1.6538600629004976,
+      0.10395854933598608
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_041",
+    "blood_target_ml": 779.2123598336519,
+    "p0av_target_pa": [
+      2696.4863364880334,
+      39.76912923427101,
+      41.641791631672874,
+      3514.2538827094513,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        4.283898775620534,
+        4.283874730462161
+      ],
+      "MAP_mmhg": 86.3965482963164,
+      "baroreceptor_pressure_mmhg": 86.34125665994125,
+      "mean_PAP_mmhg": 9.506209909803228,
+      "mean_RAP_mmhg": -2.660940704412857,
+      "artven_flow_m3_s": [
+        1.1798375124913733e-05,
+        7.518701305537216e-06,
+        3.878992555556622e-05,
+        1.3291014417295473e-05,
+        7.139786391747993e-05
+      ],
+      "min_cardiac_volume_ml": 14.106040466796856,
+      "blood_volume_ml": 779.2123598336532,
+      "max_C": 1.8904438321483485,
+      "max_blood_volume_error_ml": 7.914675859144182e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3141982740521036,
+      "relative_LV_RV_output_difference": 4.714736935851556e-06,
+      "pressure_target_relative_error": 0.05645731196728365,
+      "flow_target_relative_error": 0.1600222052860103,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.6399574805198918e-08,
+        "flow": 1.6673871812172896e-08,
+        "volume": 2.2946124408246368e-08,
+        "heart_states": 1.6673871786227257e-08,
+        "wave_history": 3.2239444912237795e-10
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.34421320000547
+    },
+    "residual": [
+      -0.058113670859224274,
+      -0.07756945089300481,
+      -0.3049942959743732,
+      -0.222371776052345,
+      -0.02298159356218512
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_041\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.483189300008235
+  },
+  {
+    "id": 42,
+    "log_parameters": [
+      0.06887170364381182,
+      0.03217242327324277,
+      -1.739019735894284,
+      -1.6438600629004976,
+      0.10395854933598608
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_042",
+    "blood_target_ml": 779.2123598336519,
+    "p0av_target_pa": [
+      2696.4863364880334,
+      39.3734197867392,
+      42.060298595255304,
+      3514.2538827094513,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        4.283340029522072,
+        4.2833376810529185
+      ],
+      "MAP_mmhg": 86.34830891523644,
+      "baroreceptor_pressure_mmhg": 86.29910735998195,
+      "mean_PAP_mmhg": 9.510350459654733,
+      "mean_RAP_mmhg": -2.652040492932693,
+      "artven_flow_m3_s": [
+        1.180529979215412e-05,
+        7.72573194818924e-06,
+        3.866661486702861e-05,
+        1.31911524112134e-05,
+        7.138866671529732e-05
+      ],
+      "min_cardiac_volume_ml": 15.475912956840308,
+      "blood_volume_ml": 779.2123598336539,
+      "max_C": 1.8566096437969524,
+      "max_blood_volume_error_ml": 6.830473686658678e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2276402117095131e-11,
+      "minimum_blood_compartment_volume_ml": 0.31438920240410473,
+      "relative_LV_RV_output_difference": 4.604841477192493e-07,
+      "pressure_target_relative_error": 0.0569179221705719,
+      "flow_target_relative_error": 0.16012963621813825,
+      "block": 5,
+      "trajectory_difference": {
+        "pressure": 5.296991453630747e-07,
+        "flow": 9.331838411067824e-07,
+        "volume": 8.98110662632511e-07,
+        "heart_states": 9.331838411002206e-07,
+        "wave_history": 4.619919459967699e-09
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.519170600004145
+    },
+    "residual": [
+      -0.05860196108076136,
+      -0.07698270603540273,
+      -0.27783115142030956,
+      -0.22555577554522946,
+      -0.030523459760075866
+    ],
+    "accepted_periods": 5,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_042\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 38.40427700000873
+  },
+  {
+    "id": 43,
+    "log_parameters": [
+      0.06887170364381182,
+      0.03217242327324277,
+      -1.739019735894284,
+      -1.6538600629004976,
+      0.11395854933598608
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_043",
+    "blood_target_ml": 779.2123598336519,
+    "p0av_target_pa": [
+      2696.4863364880334,
+      39.3734197867392,
+      41.641791631672874,
+      3549.572721406868,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        4.280311284759158,
+        4.280300746103719
+      ],
+      "MAP_mmhg": 86.4739420192117,
+      "baroreceptor_pressure_mmhg": 86.42618739534721,
+      "mean_PAP_mmhg": 9.502577088456247,
+      "mean_RAP_mmhg": -2.657356039774446,
+      "artven_flow_m3_s": [
+        1.1811880483795073e-05,
+        7.692596418480189e-06,
+        3.87572891539429e-05,
+        1.3076690816393867e-05,
+        7.133832210400943e-05
+      ],
+      "min_cardiac_volume_ml": 14.348100594726427,
+      "blood_volume_ml": 779.2123598336567,
+      "max_C": 1.871263418964704,
+      "max_blood_volume_error_ml": 4.228388472693467e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.31401686021326863,
+      "relative_LV_RV_output_difference": 2.066403027252009e-06,
+      "pressure_target_relative_error": 0.0555291835443078,
+      "flow_target_relative_error": 0.16072431069971782,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 3.177121831710674e-07,
+        "flow": 4.885258430583491e-07,
+        "volume": 3.426475343408999e-07,
+        "heart_states": 4.88525843029329e-07,
+        "wave_history": 5.7070974399658995e-09
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.407955999995465
+    },
+    "residual": [
+      -0.05713049092376995,
+      -0.07642542597619395,
+      -0.2821293580656443,
+      -0.22321349302883345,
+      -0.03923847441030401
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_043\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.587833000012324
+  },
+  {
+    "id": 44,
+    "log_parameters": [
+      0.14389749123783657,
+      0.5429985281326704,
+      -0.739019735894284,
+      -0.6538600629004976,
+      -0.4781008391066702
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_044",
+    "blood_target_ml": 839.9223121344316,
+    "p0av_target_pa": [
+      4494.146056250374,
+      107.02805153058297,
+      113.19412549685433,
+      1963.5770739884383,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        4.968618707097608,
+        4.968643885731873
+      ],
+      "MAP_mmhg": 103.43212224929727,
+      "baroreceptor_pressure_mmhg": 103.38780267191548,
+      "mean_PAP_mmhg": 9.473062789906276,
+      "mean_RAP_mmhg": -2.7495769738765516,
+      "artven_flow_m3_s": [
+        6.8271892891005335e-06,
+        2.786911556295414e-06,
+        1.3316035249363742e-05,
+        5.988040327354132e-05,
+        8.281026110099208e-05
+      ],
+      "min_cardiac_volume_ml": 19.56387310882706,
+      "blood_volume_ml": 839.9223121344401,
+      "max_C": 1.8373255406887288,
+      "max_blood_volume_error_ml": 4.87890977618477e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3386761374361581,
+      "relative_LV_RV_output_difference": 4.936987110716743e-06,
+      "pressure_target_relative_error": 0.1298284159456149,
+      "flow_target_relative_error": 0.02575856933044307,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.2585758405032069e-11,
+        "flow": 4.010998057118574e-11,
+        "volume": 2.4092069759020067e-11,
+        "heart_states": 4.010998116534015e-11,
+        "wave_history": 9.520435194183822e-12
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.393802699996741
+    },
+    "residual": [
+      0.12206577689882074,
+      -0.6246182070109144,
+      -1.2974537066694845,
+      -1.2915633714839332,
+      1.4822795014818222
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_044\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.61457390000578
+  },
+  {
+    "id": 45,
+    "log_parameters": [
+      0.10638459744082421,
+      0.28758547570295656,
+      -1.239019735894284,
+      -1.1538600629004976,
+      -0.18707114488534204
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_045",
+    "blood_target_ml": 808.9980512431459,
+    "p0av_target_pa": [
+      3481.1497288770433,
+      64.91579470260221,
+      68.65570761320167,
+      2626.881869491495,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        4.059496032732213,
+        4.0595226057919245
+      ],
+      "MAP_mmhg": 105.93276104130904,
+      "baroreceptor_pressure_mmhg": 105.90133537148941,
+      "mean_PAP_mmhg": 9.139671857519325,
+      "mean_RAP_mmhg": -2.9234791887184564,
+      "artven_flow_m3_s": [
+        1.0519168049997727e-05,
+        4.238000212082185e-06,
+        2.007751039525131e-05,
+        3.282390652196148e-05,
+        6.765847242577092e-05
+      ],
+      "min_cardiac_volume_ml": 19.107567727428897,
+      "blood_volume_ml": 808.9980512431398,
+      "max_C": 1.803061626863396,
+      "max_blood_volume_error_ml": 3.5778671692021646e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.32200715080408776,
+      "relative_LV_RV_output_difference": 5.210403865052014e-06,
+      "pressure_target_relative_error": 0.15729645951550242,
+      "flow_target_relative_error": 0.20401778053684927,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 2.6652473954675436e-11,
+        "flow": 7.32000252504906e-11,
+        "volume": 3.529303752684635e-11,
+        "heart_states": 7.320002523622961e-11,
+        "wave_history": 2.3918117985723915e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.514022000003024
+    },
+    "residual": [
+      0.14608664660471,
+      -0.19233215012190877,
+      -0.8782962104011309,
+      -0.8809320355001691,
+      0.8810873145374221
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_045\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 31.104258799998206
+  },
+  {
+    "id": 46,
+    "log_parameters": [
+      0.08762815054231801,
+      0.15987894948809966,
+      -1.489019735894284,
+      -1.4038600629004976,
+      -0.04155629777467798
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_046",
+    "blood_target_ml": 793.9655411981034,
+    "p0av_target_pa": [
+      3063.800365426241,
+      50.55647174808916,
+      53.469118851482875,
+      3038.3432671901223,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.9019772471142495,
+        3.9019509231244163
+      ],
+      "MAP_mmhg": 101.32974329058747,
+      "baroreceptor_pressure_mmhg": 101.2984324812733,
+      "mean_PAP_mmhg": 9.208176012762484,
+      "mean_RAP_mmhg": -2.885157307073659,
+      "artven_flow_m3_s": [
+        1.2118924122154601e-05,
+        5.419726910264016e-06,
+        2.58037275727854e-05,
+        2.169022466535435e-05,
+        6.503252385687918e-05
+      ],
+      "min_cardiac_volume_ml": 18.311592388884762,
+      "blood_volume_ml": 793.9655411981071,
+      "max_C": 1.7874441876750873,
+      "max_blood_volume_error_ml": 5.095750210681871e-12,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.31646578358533634,
+      "relative_LV_RV_output_difference": 5.161566633973661e-06,
+      "pressure_target_relative_error": 0.10699564697471087,
+      "flow_target_relative_error": 0.23490900291777783,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 6.644951240629842e-11,
+        "flow": 6.0647309835862e-11,
+        "volume": 5.449188994601908e-11,
+        "heart_states": 6.064733355644134e-11,
+        "wave_history": 5.7393251115907104e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.354440600000089
+    },
+    "residual": [
+      0.10164972144660119,
+      -0.050763063702575065,
+      -0.6323422916682102,
+      -0.630013377280045,
+      0.4667918900585478
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_046\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.444387099996675
+  },
+  {
+    "id": 47,
+    "log_parameters": [
+      0.07824992709306491,
+      0.09602568638067122,
+      -1.614019735894284,
+      -1.5288600629004976,
+      0.03120112578065405
+    ],
+    "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_047",
+    "blood_target_ml": 786.5543611115362,
+    "p0av_target_pa": [
+      2874.2817925699114,
+      44.61592972329429,
+      47.186331770361235,
+      3267.6458840772525,
+      750.0
+    ],
+    "rejected": false,
+    "metrics": {
+      "LV_RV_CO_L_min": [
+        3.964576117439678,
+        3.9645717091134736
+      ],
+      "MAP_mmhg": 96.3424080861819,
+      "baroreceptor_pressure_mmhg": 96.30823765496918,
+      "mean_PAP_mmhg": 9.320948565772506,
+      "mean_RAP_mmhg": -2.8115585451512297,
+      "artven_flow_m3_s": [
+        1.2455941955580588e-05,
+        6.257358618733419e-06,
+        3.015655033540915e-05,
+        1.720636685067446e-05,
+        6.607614317099986e-05
+      ],
+      "min_cardiac_volume_ml": 17.747847278267752,
+      "blood_volume_ml": 786.5543611115355,
+      "max_C": 1.7817253300188154,
+      "max_blood_volume_error_ml": 1.20346441145891e-11,
+      "max_air_volume_error_L": 0.0,
+      "max_chest_invariant_error_L": 1.2542411553795318e-11,
+      "minimum_blood_compartment_volume_ml": 0.3164513167770737,
+      "relative_LV_RV_output_difference": 8.643776871606161e-07,
+      "pressure_target_relative_error": 0.05246248377600482,
+      "flow_target_relative_error": 0.22263256602420078,
+      "block": 4,
+      "trajectory_difference": {
+        "pressure": 1.2571161729426565e-10,
+        "flow": 1.4861409059058577e-10,
+        "volume": 9.169329357641906e-11,
+        "heart_states": 1.4861409221170734e-10,
+        "wave_history": 9.431177033146273e-11
+      },
+      "consecutive_passes": 2,
+      "elapsed_wall_s": 6.385035600003903
+    },
+    "residual": [
+      0.05113264107070204,
+      -0.023333497040195814,
+      -0.488629570111664,
+      -0.474130180538205,
+      0.23520968831985412
+    ],
+    "accepted_periods": 4,
+    "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_047\\candidate_checkpoint.npz",
+    "elapsed_wall_s": 30.650233199994545
+  }
+]

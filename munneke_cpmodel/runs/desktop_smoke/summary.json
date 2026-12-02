@@ -1,0 +1,26 @@
+{
+  "beats": 1,
+  "start_time_s": 84.99999999999993,
+  "end_time_s": 85.84999999999992,
+  "native_dt_s": 4.9999999999999996e-05,
+  "max_blood_volume_error_ml": 1.9099388737231493e-11,
+  "max_air_volume_error_L": 4.274358644806853e-15,
+  "max_boundary_pressure_error_mmhg": 4.9089555176351496e-05,
+  "last_beat": {
+    "beat": 1,
+    "boundary_pressure_error_mmhg": 4.9089555176351496e-05,
+    "blood_volume_error_ml": 1.9099388737231493e-11,
+    "air_volume_error_L": 4.274358644806853e-15,
+    "native_evaluations": 34,
+    "LV_RV_CO_L_min": [
+      7.626923695632582,
+      7.515376900998694
+    ],
+    "MAP_mmhg": 146.2793328181649,
+    "mean_RAP_mmhg": 0.9242751802334686
+  },
+  "initial_total_blood_volume_ml": 5344.489696834733,
+  "formal_steady_reference": false,
+  "clinical_validation": false,
+  "description": "切除肾脏与慢体液过程后的独立心肺短程；未重新校准或验收稳态"
+}

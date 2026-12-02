@@ -4,7 +4,7 @@ import hashlib
 from pathlib import Path
 import numpy as np
 from .model import CardiorespiratoryModel, physical_signature, save_json, odeca_beat
-from .settings import DATA
+from .settings import DATA, DEFAULT_DT, FINE_DT
 from .calibration import (TARGET_P,TARGET_Q,checkpoint,load_checkpoint,
                           alter_total_blood,settle,trajectory_difference)
 
@@ -21,7 +21,7 @@ class TrialInfeasible(RuntimeError):
 def match(folder,base_path):
     """固定同相位初态，预先固定差分步幅，只调整血量和系统p0AV共同倍率。"""
     folder=Path(folder);folder.mkdir(exist_ok=False)
-    base_model=CardiorespiratoryModel(.0005,use_calibrated=False)
+    base_model=CardiorespiratoryModel(DEFAULT_DT,use_calibrated=False)
     base_state=load_checkpoint(base_path,base_model)
     base_aux=base_model.auxiliary();blood=float(base_state[:22].sum())
     evaluations=[];cache={}
@@ -29,7 +29,7 @@ def match(folder,base_path):
         key=tuple(float(v) for v in x)
         if key in cache:return cache[key]
         ident=len(evaluations)+1;sub=folder/f'trial_{ident:03d}';sub.mkdir()
-        model=CardiorespiratoryModel(.0005,use_calibrated=False);model.restore_auxiliary(base_aux)
+        model=CardiorespiratoryModel(DEFAULT_DT,use_calibrated=False);model.restore_auxiliary(base_aux)
         model.facp_control=1.;model.pleural_fraction=1.
         record=dict(id=ident,log_parameters=list(key),blood_target_ml=float(blood*np.exp(x[0])*1e6),
                     systemic_p0av_multiplier=float(np.exp(x[1])))
@@ -89,7 +89,11 @@ def _assert_periods(records,artven_targets):
         if max(abs(np.asarray(row['LV_RV_CO_L_min'])/TARGET_Q-1))>.01:
             raise ValueError('左/右心输出量未匹配')
         if row['relative_LV_RV_output_difference']>.002:raise ValueError('左/右排量尚未平衡')
-        if row['max_blood_volume_error_ml']>1e-6:raise ValueError('冻结总血量不守恒')
+        limit=1e-6
+        if row.get('integration_coordinates')=='munneke_log_asinh':
+            limit=float(row['initial_blood_volume_ml'])*1e-4
+            if not np.isfinite(limit) or limit<=0:raise ValueError('原式血量漂移预算的基准血量无效')
+        if row['max_blood_volume_error_ml']>limit:raise ValueError('冻结总血量数值漂移超差')
         if row['max_air_volume_error_L']>1e-8 or row['max_chest_invariant_error_L']>1e-8:
             raise ValueError('气量或胸壁不变量不守恒')
         if row['minimum_blood_compartment_volume_ml']<=0:raise ValueError('存在非正血液容积')
@@ -97,16 +101,17 @@ def _assert_periods(records,artven_targets):
             raise ValueError('ArtVen各支路平均流量未匹配原参考目标')
 
 
-def validate(folder,base_path,publish=True):
+def validate(folder,base_path,publish=False):
+    """历史原MAP/CO基准验收；默认仅写结果，不能覆盖健康压力冻结参考。"""
     folder=Path(folder);folder.mkdir(exist_ok=False)
-    coarse=CardiorespiratoryModel(.0005,use_calibrated=False)
+    coarse=CardiorespiratoryModel(DEFAULT_DT,use_calibrated=False)
     state=load_checkpoint(base_path,coarse);coarse.facp_control=1.;coarse.pleural_fraction=1.
-    state,coarse_data,coarse_metric,coarse_records=settle(coarse,state,folder,'formal_500us')
+    state,coarse_data,coarse_metric,coarse_records=settle(coarse,state,folder,'formal_coarse')
     _assert_periods(coarse_records,coarse.vascular.q0av)
     checkpoint(folder/'verified_coarse.npz',coarse,state)
-    fine=CardiorespiratoryModel(.00025,use_calibrated=False)
+    fine=CardiorespiratoryModel(FINE_DT,use_calibrated=False)
     fine.restore_auxiliary(coarse.auxiliary());fine_state=state.copy()
-    fine_state,fine_data,fine_metric,fine_records=settle(fine,fine_state,folder,'formal_250us')
+    fine_state,fine_data,fine_metric,fine_records=settle(fine,fine_state,folder,'formal_fine')
     _assert_periods(fine_records,fine.vascular.q0av)
     differences={}
     for key in ('baroreceptor_pressure_mmhg','MAP_mmhg','mean_PAP_mmhg'):
@@ -116,18 +121,24 @@ def validate(folder,base_path,publish=True):
     differences['artven_flow_m3_s']=list(abs(np.array(fine_metric['artven_flow_m3_s'])-
         coarse_metric['artven_flow_m3_s'])/coarse.vascular.q0av)
     maximum=max(max(v) if isinstance(v,list) else v for v in differences.values())
-    report=dict(accepted=False,dt_s=.0005,half_step_dt_s=.00025,
+    drift_ratio=fine_metric['max_blood_volume_error_ml']/max(coarse_metric['max_blood_volume_error_ml'],1e-12)
+    report=dict(accepted=False,dt_s=DEFAULT_DT,half_step_dt_s=FINE_DT,
         coarse=coarse_metric,fine=fine_metric,half_step_mean_relative_differences=differences,
         maximum_half_step_mean_relative_difference=float(maximum),
         half_step_waveform_difference=trajectory_difference(fine_data,coarse_data),
         pressure_target_BrAr_mmhg=TARGET_P,cardiac_output_target_L_min=TARGET_Q,
         artven_target_flow_m3_s=coarse.vascular.q0av.tolist(),
         common_period_s=85,source_feedback_frozen=True,clinical_validation=False)
+    report.update(integration_coordinates=coarse.integration_coordinates,
+        blood_drift_half_step_ratio=float(drift_ratio),
+        blood_drift_policy='原log/asinh离散法：每85s漂移<0.01%模型血量，细步对主步漂移比<0.4；无血量归一化',
+        exact_discrete_blood_conservation=False)
     save_json(folder/'verification.json',report)
     if maximum>.005:raise ValueError('主要均值半步长差超过0.5%，未发布正式参考')
+    if drift_ratio>.4:raise ValueError('原式积分血量数值漂移未按半步长显著减小，未发布正式参考')
     report['accepted']=True;save_json(folder/'verification.json',report)
     if publish:
-        for suffix,model,reference_state,metric in (('',coarse,state,coarse_metric),('_250us',fine,fine_state,fine_metric)):
+        for suffix,model,reference_state,metric in (('',coarse,state,coarse_metric),('_125us',fine,fine_state,fine_metric)):
             reference_state=reference_state.copy();reference_state[76]=0.
             if abs(reference_state[75]-round(reference_state[75]))<1e-8:reference_state[75]=0.
             reference=DATA/('calibrated_reference'+suffix+'.npz')
@@ -141,7 +152,8 @@ def validate(folder,base_path,publish=True):
                 total_blood_volume_ml=float(reference_state[:22].sum()*1e6),
                 p0av_pa=model.vascular.p0av.tolist(),verification_result_folder=folder.name,
                 reference_geometry={k:v.tolist() for k,v in model.vascular.export_reference_geometry().items()},
-                numerical_method='心血管OdeCA物理状态、守恒节点流；呼吸分段矩阵指数；跨壁波缓存',
+                numerical_method='原Munneke log/asinh坐标OdeCA；呼吸分段矩阵指数；跨壁波缓存',
+                integration_coordinates=model.integration_coordinates,
                 caveat='仅原基准均值负荷及数值周期稳态验收，不构成临床外部验证')
             save_json(reference.with_suffix('.json'),metadata)
     return report

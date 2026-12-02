@@ -1,0 +1,7 @@
+{
+  "first_regional_input": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\load_match_fast\\matched_checkpoint.npz",
+  "sha256": "386086507dd4b70cacf1d3c35657befc420b2786aac6931b1eb8b6d819a9af98",
+  "io_restart": "Windows/OneDrive短暂占用evaluations.json导致第一次批次中断；从trial_013完成的冻结检查点继续",
+  "aggregate_only_reference": "总量匹配通过但区域失配，未作为最终参考",
+  "accepted_final": true
+}

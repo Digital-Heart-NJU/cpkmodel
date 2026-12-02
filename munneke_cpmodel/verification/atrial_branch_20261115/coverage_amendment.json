@@ -1,0 +1,57 @@
+{
+  "accepted": true,
+  "all_original_ranges_retained": true,
+  "original_initial_screen_omission_disclosed": true,
+  "original_policy_failure_preserved": true,
+  "records": [
+    {
+      "dt_us": 31.25,
+      "passed": true,
+      "values": {
+        "Ao_Pmax": {
+          "full": 110.06487548936163,
+          "display": 110.06415318104641,
+          "source": 110.06487548936163,
+          "range": [
+            100.0,
+            140.0
+          ]
+        },
+        "Ao_Pmin": {
+          "full": 64.2896576123068,
+          "display": 64.30480628310993,
+          "source": 64.2896576123068,
+          "range": [
+            60.0,
+            90.0
+          ]
+        }
+      }
+    },
+    {
+      "dt_us": 15.625,
+      "passed": true,
+      "values": {
+        "Ao_Pmax": {
+          "full": 110.05346207329494,
+          "display": 110.05269203490718,
+          "source": 110.05346207329494,
+          "range": [
+            100.0,
+            140.0
+          ]
+        },
+        "Ao_Pmin": {
+          "full": 64.26937037285789,
+          "display": 64.28447053767661,
+          "source": 64.26937037285789,
+          "range": [
+            60.0,
+            90.0
+          ]
+        }
+      }
+    }
+  ],
+  "source_unchanged": true
+}

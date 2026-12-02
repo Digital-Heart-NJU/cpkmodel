@@ -1,0 +1,67 @@
+{
+  "id": 2,
+  "log_parameters": [
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_adapted\\trial_002",
+  "blood_target_ml": 1034.6177301548264,
+  "p0av_target_pa": [
+    6479.735193832793,
+    5734.06631610935,
+    5894.334666703574,
+    6732.907673338951,
+    750.0000000000086
+  ],
+  "rejected": false,
+  "metrics": {
+    "LV_RV_CO_L_min": [
+      5.061470431785599,
+      5.061480778677365
+    ],
+    "MAP_mmhg": 91.51370185033714,
+    "baroreceptor_pressure_mmhg": 91.47191831703094,
+    "mean_PAP_mmhg": 6.500625599468237,
+    "mean_RAP_mmhg": -2.6322335291086705,
+    "artven_flow_m3_s": [
+      1.2684655676727728e-05,
+      1.0135583173887977e-05,
+      4.8011621340612836e-05,
+      1.3526129519964331e-05,
+      8.435725339557356e-05
+    ],
+    "min_cardiac_volume_ml": 17.635696160375357,
+    "blood_volume_ml": 1034.6177301548498,
+    "max_C": 1.8159427011104314,
+    "max_blood_volume_error_ml": 1.1058862159352145e-11,
+    "max_air_volume_error_L": 0.0,
+    "max_chest_invariant_error_L": 1.2640999358382032e-11,
+    "minimum_blood_compartment_volume_ml": 8.855562232645335,
+    "relative_LV_RV_output_difference": 2.028802306980435e-06,
+    "pressure_target_relative_error": 0.0003891183992507097,
+    "flow_target_relative_error": 0.007553802895787665,
+    "block": 3,
+    "trajectory_difference": {
+      "pressure": 2.033904203586117e-09,
+      "flow": 2.896849464517725e-09,
+      "volume": 2.274041849297703e-08,
+      "heart_states": 2.896849419910546e-09,
+      "wave_history": 1.1793503314512104e-11
+    },
+    "consecutive_passes": 2,
+    "elapsed_wall_s": 6.620365599999786
+  },
+  "residual": [
+    -0.0003891941254600831,
+    -0.005138223050275871,
+    -0.006335401450836777,
+    -0.009089245470318811,
+    -0.005446458005625332
+  ],
+  "accepted_periods": 3,
+  "checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_adapted\\trial_002\\candidate_checkpoint.npz",
+  "elapsed_wall_s": 24.755623300006846
+}

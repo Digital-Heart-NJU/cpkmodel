@@ -1,0 +1,23 @@
+{
+  "id": 29,
+  "log_parameters": [
+    0.06901569636524453,
+    0.030763008239573474,
+    -1.7792747634068067,
+    -1.7012469409278443,
+    0.10251265628567982
+  ],
+  "directory": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\trial_029",
+  "blood_target_ml": 779.3245688203633,
+  "p0av_target_pa": [
+    2692.688545068141,
+    37.81991956440978,
+    39.714540953089866,
+    3509.1763191349714,
+    750.0
+  ],
+  "rejected": true,
+  "reason": "预设共同周期轨迹收敛标准未达到，未输出正式标定初态",
+  "error_type": "RuntimeError",
+  "elapsed_wall_s": 60.356692100001965
+}

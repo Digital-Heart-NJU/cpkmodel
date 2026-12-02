@@ -12,10 +12,21 @@ from .original_circulation import OriginalCirculation
 from .respiratory.boundary import RespiratoryBoundary
 from .respiratory.propagator import RespiratoryPropagator, evaluate_respiration_fast
 from .respiratory.parameters import RespiratoryParameters
-from .settings import DATA, ROOT, PA, load_parameters, read_json
+from .settings import DATA, ROOT, PA, DEFAULT_DT, FINE_DT, load_parameters, read_json
+from .state_coordinates import encode, decode, derivative as scaled_derivative
 BACKEND='Munneke2023_python_source'
 NETWORK='Munneke_original_ArtVen_Tube_no_coronary'
 HEART_NODES=np.array([10,11,12,13,15,9,14,8])
+
+
+#计算血量数值漂移上限
+def blood_error_limit_ml(model, initial_blood_m3, duration_s):
+    """原log离散法显式漂移预算：每85s不超过初始血量0.01%；不修正状态。
+
+    这是原式积分的数值误差界，不是物理收支允许漏血。历史物理积分仍按原严格界。
+    """
+    if model.integration_coordinates=='legacy_physical':return 1e-6
+    return float(initial_blood_m3*1e6*1e-4*max(1.,duration_s/85.))
 
 
 def save_json(path,value):
@@ -39,7 +50,7 @@ class CardiorespiratoryModel:
     state_size=77
     physical_states=76
 
-    def __init__(self,dt,use_calibrated=True,fast=True):
+    def __init__(self,dt,use_calibrated=True,fast=True,integration_coordinates='munneke_log_asinh'):
         self.config=load_parameters();self.period=float(self.config['period_s'])
         if self.config['heart_backend']!=BACKEND:raise ValueError('配置必须明确使用Munneke2023源码心脏')
         if not np.isfinite(dt) or dt<=0 or not np.isclose(round(self.period/dt)*dt,self.period,atol=1e-12,rtol=0):
@@ -47,10 +58,15 @@ class CardiorespiratoryModel:
         if not np.isclose(round(self.config['output_interval_s']/dt)*dt,self.config['output_interval_s'],atol=1e-12,rtol=0):
             raise ValueError('输出间隔须为积分步长的整数倍')
         self.dt=float(dt)
+        if integration_coordinates not in ('munneke_log_asinh', 'legacy_physical'):
+            raise ValueError('积分坐标须明确标识为原log/asinh或历史物理坐标')
+        self.integration_coordinates=integration_coordinates
         if fast:
             from .heart_fast import FastMunnekeHeart
             self.heart=FastMunnekeHeart()
         else:self.heart=MunnekeHeart()
+        self._native_bag_vref=float(self.heart.parameters['bag']['VRef'])
+        self.qref=float(self.heart.parameters['general']['q_ref_m3_s'])
         self.vascular=OriginalCirculation(dt=self.dt,wave_pressure_mode='transmural')
         self._native_geometry=self.vascular.export_reference_geometry()
         self.respiratory=RespiratoryParameters(**read_json(DATA/'respiratory_parameters.json')['mechanics'])
@@ -59,13 +75,14 @@ class CardiorespiratoryModel:
         self.respiratory_propagator=RespiratoryPropagator(self.respiratory,self.respiratory_boundary,self.dt)
         self.facp_control=1.;self.pleural_fraction=1.;self.use_calibrated=bool(use_calibrated)
         self.calibrated_reference_loaded=False
+        self.reference_assessment={}
         if 'circadapt' in sys.modules:raise RuntimeError('直接源码运行不应加载circadapt模块')
 
     def initial_state(self):
-        suffix='_250us' if np.isclose(self.dt,.00025,rtol=0,atol=1e-14) else ''
+        suffix=('_'+format(FINE_DT*1e6,'g').replace('.','p')+'us') if np.isclose(self.dt,FINE_DT,rtol=0,atol=1e-14) else ''
         path=DATA/('calibrated_reference'+suffix+'.npz')
         if self.use_calibrated and (DATA/'calibrated_reference.npz').exists():
-            if not any(np.isclose(self.dt,x,rtol=0,atol=1e-14) for x in (.0005,.00025)) or not path.is_file():
+            if not any(np.isclose(self.dt,x,rtol=0,atol=1e-14) for x in (DEFAULT_DT,FINE_DT)) or not path.is_file():
                 raise ValueError('当前步长没有独立验收的冻结参考；可显式使用未标定原初猜')
         if self.use_calibrated and path.is_file():
             metadata=read_json(path.with_suffix('.json'))
@@ -82,6 +99,10 @@ class CardiorespiratoryModel:
                 if self.facp_control!=1. or self.pleural_fraction!=1.:
                     raise ValueError('正式初态必须冻结校正并使用完整自主呼吸')
                 self.calibrated_reference_loaded=True
+                self.reference_assessment={k:metadata[k] for k in ('reference_kind','pressure_research_accepted',
+                    'all_health_screens_accepted','health_checks','measurement_policy',
+                    'legacy_all_observables_half_step_accepted','ventricular_PatVmax_proxy_is_not_EDP',
+                    'pressure_convention','legacy_source_health_checks') if k in metadata}
                 return z['state'].copy()
         respiration=np.array(read_json(DATA/'initial_state.json')['respiratory_state'],dtype=float)
         respiration[5]=0.
@@ -115,6 +136,7 @@ class CardiorespiratoryModel:
         d,c,r,n=self.evaluate_full(time,state)
         return d,c,r,n['node_pressure']/PA
 
+    #用于积分推进，同时更新传播缓存。
     def rhs(self,time,state):
         d,_,_,n=self.evaluate_full(time,state)
         self.vascular.update_delay(time,n)
@@ -122,19 +144,29 @@ class CardiorespiratoryModel:
 
     def auxiliary(self):
         result={'p0av':np.asarray(self.vascular.p0av).copy(),'facp_control':np.array(self.facp_control),
-                'pleural_fraction':np.array(self.pleural_fraction)}
+                'bag_VRef':np.array(self.heart.parameters['bag']['VRef']),
+                'pleural_fraction':np.array(self.pleural_fraction),
+                'integration_coordinates':np.array(self.integration_coordinates)}
         result.update({'delay__'+k:np.asarray(v) for k,v in self.vascular.export_delay_state().items()})
         result.update({'geometry__'+k:v for k,v in self.vascular.export_reference_geometry().items()})
         return result
 
-    def restore_auxiliary(self,values):
+    def restore_auxiliary(self,values,*,allow_coordinate_migration=False):
+        bag_vref=float(values['bag_VRef']) if 'bag_VRef' in values else self._native_bag_vref
+        if not np.isfinite(bag_vref) or bag_vref<=0:
+            raise ValueError('冻结心包VRef须为有限正值')
+        saved_mode=str(values['integration_coordinates']) if 'integration_coordinates' in values else 'legacy_physical'
+        if saved_mode!=self.integration_coordinates and not allow_coordinate_migration:
+            raise ValueError('检查点积分坐标不同；须显式迁移初猜，不能作为同一数值模型续算')
         geometry={k[10:]:values[k].copy() for k in values.keys() if k.startswith('geometry__')}
         self.vascular.set_reference_geometry(**(geometry or self._native_geometry))
         self.vascular.p0av[:]=values['p0av'];self.facp_control=float(values['facp_control'])
         self.pleural_fraction=float(values['pleural_fraction']) if 'pleural_fraction' in values else 1.
+        self.heart.parameters['bag']['VRef']=bag_vref
         self.vascular.restore_delay_state({k[7:]:values[k].copy() for k in values.keys() if k.startswith('delay__')})
 
 
+#推进一个心搏
 def _odeca_beat_python(model,start):
     """原OdeCA二阶更新；只有推进RHS更新波历史。"""
     model.vascular.start_beat()
@@ -144,18 +176,28 @@ def _odeca_beat_python(model,start):
     def set_resp(x,i):
         x[70:76]=respiratory[i];x[76]=ledger[i]
         return x
+    original_coordinates=model.integration_coordinates=='munneke_log_asinh'
+    def physical(x):
+        result=x.copy()
+        if original_coordinates:result[:70]=decode(x[:70],model.qref,model.period)
+        return result
+    def rhs(t,x):
+        state=physical(x);result=model.rhs(t,state)
+        if original_coordinates:result[:70]=scaled_derivative(state[:70],result[:70],model.qref,model.period)
+        return result
     samples=[(0.,np.array(start,copy=True))];h=np.array(start,copy=True)
     observations=[model.evaluate_full(0.,h)]
-    first=model.rhs(0.,h);derivative=model.rhs(dt,set_resp(h+first*dt,1))
+    if original_coordinates:h[:70]=encode(h[:70],model.qref,model.period)
+    first=rhs(0.,h);derivative=rhs(dt,set_resp(h+first*dt,1))
     g=.5*(derivative+first);h=h+g*dt
     set_resp(h,1)
     if stride==1:
-        samples.append((dt,h.copy()));observations.append(model.evaluate_full(dt,h))
+        sample=physical(h);samples.append((dt,sample));observations.append(model.evaluate_full(dt,sample))
     for step in range(2,count+1):
-        t=step*dt;derivative=model.rhs(t,set_resp(h+g*dt,step));g=(g+2*derivative)/3;h=h+g*dt
+        t=step*dt;derivative=rhs(t,set_resp(h+g*dt,step));g=(g+2*derivative)/3;h=h+g*dt
         set_resp(h,step)
         if step%stride==0 or step==count:
-            samples.append((t,h.copy()));observations.append(model.evaluate_full(t,h))
+            sample=physical(h);samples.append((t,sample));observations.append(model.evaluate_full(t,sample))
     time=np.array([x[0] for x in samples]);states=np.array([x[1] for x in samples])
     model._last_beat_samples=(time,states,observations)
     return time,states
@@ -218,7 +260,7 @@ def physical_signature(include_reference=True):
     return {str(p.relative_to(ROOT)).replace('\\','/'):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
 
 
-def simulate(out,*,beats=2,dt_us=500,resume=False):
+def simulate(out,*,beats=2,dt_us=DEFAULT_DT*1e6,resume=False):
     if isinstance(beats,bool) or not isinstance(beats,int) or beats<1:raise ValueError('本次心搏数须为正整数')
     out=Path(out);model=CardiorespiratoryModel(float(dt_us)*1e-6);signature=physical_signature()
     if resume:
@@ -239,8 +281,11 @@ def simulate(out,*,beats=2,dt_us=500,resume=False):
             initial_total_blood_volume_ml=float(state[:22].sum()*1e6),initial_air_volume_L=float(state[70:74].sum()),
             initial_mouth_ledger_L=float(state[76]),
             formal_steady_reference=model.calibrated_reference_loaded,
+            reference_assessment=model.reference_assessment,
             initialization='已冻结标定参考' if model.calibrated_reference_loaded else '原PRef去冠脉初态，尚未标定',
-            numerical_method='心血管OdeCA二阶物理状态更新；呼吸分段线性系统精确矩阵传播；Tube保留波历史',
+            numerical_method='原Munneke log/asinh坐标OdeCA；呼吸精确矩阵传播；Tube跨壁波缓存',
+            integration_coordinates=model.integration_coordinates,
+            blood_conservation='物理导数守恒；原log/asinh离散积分允许并报告每85s至多0.01%数值漂移，不修正血量',
             scientific_scope='20Patch、5ArtVen/8Tube、自主呼吸，无冠脉网络/供需/肾脏')
         save_json(out/'protocol.json',protocol)
     for beat in range(completed+1,completed+beats+1):
@@ -248,7 +293,8 @@ def simulate(out,*,beats=2,dt_us=500,resume=False):
         blood_error=float(np.max(abs(data['blood_volume']-protocol['initial_total_blood_volume_ml'])))
         air_error=float(np.max(abs(states[:,70:74].sum(axis=1)-protocol['initial_air_volume_L']
                                   -(states[:,76]-protocol['initial_mouth_ledger_L']))))
-        if blood_error>1e-6 or air_error>1e-8:raise ValueError(f'冻结期守恒超差：血量{blood_error:g}mL，气量{air_error:g}L')
+        blood_limit=blood_error_limit_ml(model,protocol['initial_total_blood_volume_ml']*1e-6,beat*model.period)
+        if blood_error>blood_limit or air_error>1e-8:raise ValueError(f'冻结期数值收支超差：血量{blood_error:g}mL（上限{blood_limit:g}mL），气量{air_error:g}L')
         row.update(beat=beat,blood_volume_error_ml=blood_error,air_volume_error_L=air_error)
         data['time']=time+(beat-1)*model.period
         np.savez_compressed(out/f'beat_{beat:04d}.npz',**data)
@@ -265,6 +311,9 @@ def simulate(out,*,beats=2,dt_us=500,resume=False):
             max_air_volume_error_L=max(x['air_volume_error_L'] for x in history),last_beat=row,
             circadapt_module_loaded='circadapt' in sys.modules,dll_required=False,matlab_required=False,
             formal_steady_reference=protocol['formal_steady_reference'],clinical_validation=False)
+        summary['reference_assessment']=protocol.get('reference_assessment',{})
+        summary.update(integration_coordinates=model.integration_coordinates,
+            blood_volume_error_limit_ml=blood_limit,exact_discrete_blood_conservation=False)
         save_json(out/'summary.json',summary)
         print(f'原ArtVen/Tube第{beat}搏：MAP={row["MAP_mmhg"]:.3f} mmHg，血量误差{blood_error:.3g}mL',flush=True)
     export_csv(out);return summary

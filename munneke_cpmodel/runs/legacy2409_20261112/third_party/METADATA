@@ -1,0 +1,34 @@
+Metadata-Version: 2.1
+Name: CircAdapt
+Version: 2409
+Summary: The CircAdapt Framework
+Home-page: https://github.com/CircAdapt/CircAdapt
+Author: Nick van Osta
+Author-email: n.vanosta@maastrichtuniversity.nl
+Project-URL: Bug Tracker, https://github.com/CircAdapt/CircAdapt/issues
+Platform: Windows
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Operating System :: Microsoft :: Windows
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+License-File: license.md
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: matplotlib
+Requires-Dist: pywin32>=1.0; platform_system == "Windows"
+Requires-Dist: enum34; python_version > "3.9"
+
+# pyCircAdapt
+pyCircAdapt is part of the CircAdapt framework and is the python wrapper for the CircAdapt library.
+
+## Installation from pre-compiled source
+See [installation.rst](https://gitlab.maastrichtuniversity.nl/circadapt/pyCircAdapt/blob/master/docs/source/userguide/installation.rst)
+
+## Installation from scratch
+See [installation.rst](https://gitlab.maastrichtuniversity.nl/circadapt/pyCircAdapt/blob/master/docs/source/userguide/installation.rst)
+
+## Acknowledgements
+* [Matplotlib](https://www.matplotlib.org/)
+* [Numpy](https://numpy.org)

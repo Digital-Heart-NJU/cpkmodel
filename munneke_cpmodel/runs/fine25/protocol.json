@@ -1,0 +1,22 @@
+{
+  "config": {
+    "period_s": 0.85,
+    "native_dt_s": 4.9999999999999996e-05,
+    "native_reference_mmhg": -3.6778,
+    "pressure_interval_s": 0.0025,
+    "pressure_tolerance_mmhg": 0.005,
+    "respiratory_rate_min": 12.0,
+    "muscle_pressure_min_cmh2o": -5.0,
+    "initial_status": "来源85秒检查点，非独立心肺稳态",
+    "removed_processes": [
+      "肾滤过/排尿",
+      "水钠调节",
+      "跨毛细血管体液交换/淋巴",
+      "慢体液反馈"
+    ]
+  },
+  "native_dt_s": 2.4999999999999998e-05,
+  "source_time_s": 84.99999999999993,
+  "initial_total_blood_volume_ml": 5344.489696834733,
+  "scope": "原生Valve心脏+16闭合血管池+自主呼吸；无肾脏和慢体液反馈"
+}

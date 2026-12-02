@@ -5,6 +5,7 @@ import numpy as np
 from .model import CardiorespiratoryModel,odeca_beat,beat_data,beat_metrics,save_json
 from .calibration import TARGET_P,checkpoint,settle
 from .vascular_adaptation import adapt_diameter
+from .settings import DEFAULT_DT
 
 
 def _window(rows):
@@ -17,7 +18,7 @@ def _window(rows):
 
 def initialize(folder,*,max_beats=1000):
     folder=Path(folder);folder.mkdir(parents=True,exist_ok=False)
-    model=CardiorespiratoryModel(.0005,use_calibrated=False);state=model.initial_state()
+    model=CardiorespiratoryModel(DEFAULT_DT,use_calibrated=False);state=model.initial_state()
     rows=[];windows=[];previous=None;accepted=False
     save_json(folder/'protocol.json',dict(method='原Adapt压力/流量控制+原AdaptRest Diameter初始化',
         pressure_target_mmhg=TARGET_P,artven_target_flow_m3_s=model.vascular.q0av.tolist(),

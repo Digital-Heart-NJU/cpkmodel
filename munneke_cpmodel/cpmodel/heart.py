@@ -8,6 +8,7 @@ from pathlib import Path
 import json
 import numpy as np
 from .settings import PA
+from .timings import original_timings
 
 MMHG_PA = PA
 WALL_NAMES = ('La', 'Ra', 'Lv', 'Sv', 'Rv')
@@ -83,6 +84,17 @@ def chamber_geometry(volume, vwall, aw0, dadt, rho, p0):
             'A': area, 'Z': impedance, 'DADT_buckled': compliance}
 
 
+#求左右心室和室间隔的几何与压力
+"""
+| `vl_cavity`, `vr_cavity` | 左、右心室腔容积，m³ |
+| `vs0` | 当前室间隔球冠的有符号几何容积，m³ |
+| `ys0` | 当前三壁交界圆半径，m |
+| `vwall` | 三壁的心肌体积，顺序为左室壁、室间隔、右室壁 |
+| `aw0` | 三壁当前线性化得到的零张力面积，m² |
+| `dadt` | 三壁面积对张力的顺应性，m³/N |
+| `rho` | 血液密度，kg/m³ |
+| `p0` | 压力尺度，Pa |
+| `dt` | 时间步，s |"""
 def triseg_geometry(vl_cavity, vr_cavity, vs0, ys0, vwall, aw0, dadt, rho, p0, dt):
     """原 TriSegV2p 两次 DvDp 修正、源码限幅及 Tau=dt 低通。"""
     vwl = .5*(vwall[0]+vwall[1])
@@ -136,6 +148,7 @@ def triseg_geometry(vl_cavity, vr_cavity, vs0, ys0, vwall, aw0, dadt, rho, p0, d
             'VS': vs, 'YS': ys, 'VDot': (vs-vs0)/dt, 'YDot': (ys-ys0)/dt}
 
 
+#计算六条连接中的血流加速度
 def valve_derivative(q, node_pressure, node_area, aopen, aleak, length, rho, dt):
     """原 ValveqDot：逆流且逆压时关闭，保留 Bernoulli 与惯性公式。"""
     drop = node_pressure[PROX]-node_pressure[DIST]
@@ -170,6 +183,15 @@ class MunnekeHeart:
         self.period_s = float(general['period_s'])
         self.rho, self.p0 = float(general['rho_b']), float(general['p0'])
         self.activation_delay_s = np.asarray(self.parameters['timings']['activation_delay_s'], dtype=float)
+        self.refresh_timings()
+
+    #更新激活持续时间和时延
+    def refresh_timings(self):
+        general = self.parameters['general']
+        duration, delay = original_timings(self.period_s, general['reference_period_s'],
+            general['tau_av'], general['time_fac'], self.patch_to_wall, self.patch['dT'])
+        self.patch['TimeAct'][...] = duration
+        self.activation_delay_s = delay
 
     def initial_state(self, chamber_volumes_ml=None):
         initial = self.parameters['initial']
@@ -193,7 +215,9 @@ class MunnekeHeart:
                 'DADT': np.bincount(self.patch_to_wall, weights=material['DADT'], minlength=5),
                 'VWall': self.wall_volume}
 
+    #从当前状态计算完整心脏响应
     def evaluate(self, t, state, port_pressure_mmhg, pleural_mmhg, dt):
+        self.refresh_timings()
         state = np.asarray(state, dtype=float)
         self._validate_state(state)
         port_pressure = np.asarray(port_pressure_mmhg, dtype=float)*MMHG_PA

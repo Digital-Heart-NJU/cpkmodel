@@ -1,0 +1,58 @@
+{
+  "method": "五变量原区域负荷确定性Newton求根",
+  "base_checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match\\trial_013\\candidate_checkpoint.npz",
+  "frozen_base_checkpoint": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\cpmodel_artven_tube_20261112\\regional_match_resume\\base_checkpoint.npz",
+  "base_sha256": "c3e512f7f69e8d774e6e1f6307aca603f89fc7fde14c9a7ec6bfc0a6c1cc718c",
+  "adjusted_parameters": [
+    "log总血量倍率",
+    "logCa_p0AV倍率",
+    "logBr_p0AV倍率",
+    "logCe_p0AV倍率",
+    "logFe_p0AV倍率"
+  ],
+  "target_pressure_pa": 12200.0,
+  "target_systemic_flow_m3_s": [
+    1.275e-05,
+    1.02e-05,
+    4.845e-05,
+    1.36e-05
+  ],
+  "finite_difference_log_steps": [
+    0.002,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+  ],
+  "log_parameter_bounds": [
+    0.7,
+    8.0,
+    8.0,
+    8.0,
+    8.0
+  ],
+  "maximum_log_steps": [
+    0.1,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "backtracking_dampings": [
+    1.0,
+    0.5,
+    0.25,
+    0.125
+  ],
+  "target_max_relative_error": 0.0035,
+  "max_newton_iterations": 12,
+  "ramp_beats": 20,
+  "min_common_periods": 3,
+  "max_common_periods": 8,
+  "trajectory_tolerance": 0.002,
+  "required_consecutive_passes": 2,
+  "workers": 4,
+  "candidate_initialization": "各候选从同一77态/波缓存检查点起步；20搏对数负荷渐变",
+  "fixed_parameters": "肺p0AV=750Pa、全部q0AV、心肌、激活、血管壁及几何",
+  "controller": "FacpControl=1，自主呼吸胸膜压完整接入；无自动评分调参"
+}

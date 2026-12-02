@@ -1,0 +1,79 @@
+{
+  "scope": "相同初态、原PRef端口压力轨迹、自主呼吸胸膜压输入的去冠脉四腔整搏；独立MATLAB原函数+原坐标/OdeCA",
+  "full_unmodified_coronary_model_equivalence": false,
+  "cases": [
+    {
+      "dt_us": 500,
+      "samples": 1701,
+      "passed": true,
+      "max_absolute_errors": {
+        "pressure_mmhg": 1.41824330057716e-11,
+        "volume_ml": 4.743384504624082e-12,
+        "flow_ml_s": 1.1508636654344179e-10,
+        "C": 7.105427357601002e-15,
+        "Lsi_um": 8.08242361927114e-14,
+        "TriSeg_volume_m3": 2.846030702774449e-19,
+        "junction_radius_m": 1.1796119636642288e-16
+      },
+      "limits": {
+        "pressure_mmhg": 1e-06,
+        "volume_ml": 1e-06,
+        "flow_ml_s": 1e-05,
+        "C": 1e-07,
+        "Lsi_um": 1e-08,
+        "TriSeg_volume_m3": 1e-12,
+        "junction_radius_m": 1e-10
+      },
+      "matlab_sha256": "d4cb573c524ad4954768d0a0281b0a292f5fe6762616c81632c1e9bb5a0fd900"
+    },
+    {
+      "dt_us": 250,
+      "samples": 3401,
+      "passed": true,
+      "max_absolute_errors": {
+        "pressure_mmhg": 1.2363443602225743e-11,
+        "volume_ml": 7.928228386300251e-12,
+        "flow_ml_s": 2.0015473246913842e-10,
+        "C": 5.773159728050814e-15,
+        "Lsi_um": 1.354472090042691e-13,
+        "TriSeg_volume_m3": 8.538092108323347e-19,
+        "junction_radius_m": 3.0531133177191805e-16
+      },
+      "limits": {
+        "pressure_mmhg": 1e-06,
+        "volume_ml": 1e-06,
+        "flow_ml_s": 1e-05,
+        "C": 1e-07,
+        "Lsi_um": 1e-08,
+        "TriSeg_volume_m3": 1e-12,
+        "junction_radius_m": 1e-10
+      },
+      "matlab_sha256": "578a0dfde2e4bc3df71f026a90cb66d09c42aeacc63ba0de28956568e48df539"
+    },
+    {
+      "dt_us": 125,
+      "samples": 6801,
+      "passed": true,
+      "max_absolute_errors": {
+        "pressure_mmhg": 1.2860823517257813e-11,
+        "volume_ml": 9.039535613097893e-12,
+        "flow_ml_s": 5.660752950236011e-10,
+        "C": 3.552713678800501e-15,
+        "Lsi_um": 1.580957587066223e-13,
+        "TriSeg_volume_m3": 1.3823577699190182e-18,
+        "junction_radius_m": 5.065392549852277e-16
+      },
+      "limits": {
+        "pressure_mmhg": 1e-06,
+        "volume_ml": 1e-06,
+        "flow_ml_s": 1e-05,
+        "C": 1e-07,
+        "Lsi_um": 1e-08,
+        "TriSeg_volume_m3": 1e-12,
+        "junction_radius_m": 1e-10
+      },
+      "matlab_sha256": "0bb64763a95dc7660f42852bd4d050baa19935f22dd6d3da80e44bc028216533"
+    }
+  ],
+  "passed": true
+}

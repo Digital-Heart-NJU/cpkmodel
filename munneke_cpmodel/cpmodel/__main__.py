@@ -8,12 +8,13 @@ import hashlib
 import json
 from pathlib import Path
 import sys
+from .settings import DEFAULT_DT,FINE_DT
 
 
 def main():
     parser = argparse.ArgumentParser(description='Munneke20Patch+原ArtVen/Tube传播循环+自主呼吸直接联合积分')
     parser.add_argument('--beats', type=int, default=2)
-    parser.add_argument('--dt-us', type=int, choices=(250, 500), default=500)
+    parser.add_argument('--dt-us', type=float, choices=(FINE_DT*1e6,DEFAULT_DT*1e6), default=DEFAULT_DT*1e6)
     parser.add_argument('--out', type=Path)
     parser.add_argument('--resume', action='store_true')
     parser.add_argument('--check', action='store_true', help='核对清单和源码初态，不加载CircAdapt')
@@ -33,6 +34,7 @@ def main():
         print(json.dumps(dict(status='通过', heart_backend='Munneke2023_python_source',
             manifest_files=count, circadapt_module_loaded='circadapt' in sys.modules,
             dll_required=False, matlab_required=False, patch_count=model.heart.patch_count,
+            reference_assessment=model.reference_assessment,
             physical_states=model.physical_states,coronary_network=False,coronary_supply_demand=False,
             initial_cardiac_volumes_ml=cardiac['volume_ml'].tolist()),
             ensure_ascii=False, indent=2))
