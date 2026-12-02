@@ -1,6 +1,0 @@
-function c=original_trajectory_case(t,x,dt)
-global ORIGINAL_INPUT
-c=struct('t_s',t,'dt_s',dt,'state',x,...
-    'port_pressure_mmhg',interp1(ORIGINAL_INPUT.boundary_time,ORIGINAL_INPUT.boundary_ports,t,'linear','extrap'),...
-    'pleural_mmhg',interp1(ORIGINAL_INPUT.respiratory_time,ORIGINAL_INPUT.respiratory_ppl,t,'linear','extrap'));
-end

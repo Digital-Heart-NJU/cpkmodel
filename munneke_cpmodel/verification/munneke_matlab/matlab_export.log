@@ -1,7 +1,0 @@
-参考案例 1：PRef末态正常；导数52项；瓣开放=[1 1 0 0 1 1]
-参考案例 2：腔容积扰动；导数52项；瓣开放=[1 1 0 0 1 1]
-参考案例 3：心肌激活与逐Patch长度扰动；导数52项；瓣开放=[1 1 0 0 1 1]
-参考案例 4：逆流及瓣口关闭；导数52项；瓣开放=[1 1 0 0 0 0]
-参考案例 5：胸膜及四端口压力扰动；导数52项；瓣开放=[1 1 0 0 1 1]
-参考案例 6：25微秒步长；导数52项；瓣开放=[1 1 0 0 1 1]
-真实MATLAB参考已输出：D:\data\OneDrive\Desktop\CardioPINN-Research-Agent\runs\cpmodel_munneke_runtime_20261112\package\tests\fixtures\munneke_reference.json

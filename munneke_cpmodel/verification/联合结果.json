@@ -1,0 +1,756 @@
+{
+  "before": {
+    "CO_L_min": 7.5143604164165145,
+    "SV_ml": 106.45343923256729,
+    "MAP_mmhg": 128.91666495245377,
+    "systemic_effective_load_mmhg_s_ml": 1.0208308589691366,
+    "RAP_mmhg": 1.0684816442179432,
+    "LAP_mmhg": 6.204888932552253,
+    "mPAP_mmhg": 21.562050233770822,
+    "PV_mmhg": 6.48926518205084,
+    "end_expiratory": {
+      "RAP": 1.3528002207156877,
+      "LAP": 6.726283513587891,
+      "RVP": 11.393787154755296,
+      "LVP": 58.11943131910986,
+      "MAP": 129.49425192686888,
+      "mPAP": 20.740674925340965,
+      "PV": 6.9934896729729275
+    },
+    "end_expiratory_operator": {
+      "operator": "晚呼气条件化、等权心动相位分箱；不等同已验证临床测量",
+      "end_expiratory_definition": "呼吸相位时钟跨整数、下一次吸气开始之前",
+      "window_s": 0.2,
+      "window_count": 16,
+      "events_s": [
+        90.0,
+        95.0,
+        100.0,
+        105.0,
+        110.0,
+        115.0,
+        120.0,
+        125.0,
+        130.0,
+        135.0,
+        140.0,
+        145.0,
+        150.0,
+        155.0,
+        160.0,
+        165.0
+      ],
+      "total_window_duration_s": 3.199999999999932,
+      "heart_phase_bins": 34,
+      "bin_weight_min_s": 0.07499999999996021,
+      "bin_weight_max_s": 0.10000000000002274,
+      "all_heart_phases_covered": true
+    },
+    "PV_forward_ml_per_beat": 114.24535609791285,
+    "PV_reverse_ml_per_beat": 7.7921108898570095,
+    "PV_reverse_forward_pct": 6.820505582020208,
+    "heart_volume_mean_ml": [
+      42.71857541639202,
+      58.117537480484415,
+      120.95391570642252,
+      97.34418990874572
+    ],
+    "regional_blood_mean_ml": {
+      "heart": 319.13421851204447,
+      "systemic": 4281.433171807965,
+      "pulmonary": 353.41920498801494
+    },
+    "vascular_zero_reference_total_ml": 3427.977407251232,
+    "vascular_excess_mean_ml": 1206.8749695447325,
+    "vascular_excess_range_ml": [
+      1106.437851732913,
+      1293.1258655383149
+    ],
+    "total_blood_ml": 4953.98659530801,
+    "blood_drift_ml": 2.6193447411060333e-10,
+    "negative_pool_volume": false,
+    "mean_max_volume_ml": [
+      58.15330242364978,
+      75.7771092918779,
+      173.23471687211978,
+      150.26120342898162
+    ],
+    "mean_min_volume_ml": [
+      23.07666221604105,
+      21.943331943014734,
+      66.18617721030085,
+      41.7766332714122
+    ],
+    "mean_EF_pct": [
+      61.78920210583705,
+      72.21228689761891
+    ],
+    "EF_range_pct": [
+      [
+        61.10069120382376,
+        62.685279713542386
+      ],
+      [
+        70.71505397788253,
+        73.78556111678154
+      ]
+    ],
+    "full_cycle_PAP_minmax_mmhg": [
+      10.380113591112046,
+      39.39839232993783
+    ],
+    "end_expiratory_phase_curve_PAP_minmax_mmhg": [
+      11.521130126533683,
+      34.7032983851383
+    ],
+    "volume_measurement": "心动周期固定0.85s内最大/最小容积；心室最大最小值代理EDV/ESV，未完成瓣膜事件与CMR分割映射"
+  },
+  "after": {
+    "CO_L_min": 7.4636267174544155,
+    "SV_ml": 105.73471183060423,
+    "MAP_mmhg": 114.23790782949303,
+    "systemic_effective_load_mmhg_s_ml": 0.911934571232846,
+    "RAP_mmhg": 0.7989206557628965,
+    "LAP_mmhg": 5.171401429242332,
+    "mPAP_mmhg": 20.358102714957536,
+    "PV_mmhg": 5.386344312250516,
+    "end_expiratory": {
+      "RAP": 1.093889822318367,
+      "LAP": 5.706657831991448,
+      "RVP": 10.765393848820983,
+      "LVP": 51.712707965728,
+      "MAP": 114.7364024373628,
+      "mPAP": 19.557618184201868,
+      "PV": 5.907185388684566
+    },
+    "end_expiratory_operator": {
+      "operator": "晚呼气条件化、等权心动相位分箱；不等同已验证临床测量",
+      "end_expiratory_definition": "呼吸相位时钟跨整数、下一次吸气开始之前",
+      "window_s": 0.2,
+      "window_count": 16,
+      "events_s": [
+        175.0,
+        180.0,
+        185.0,
+        190.0,
+        195.0,
+        200.0,
+        205.0,
+        210.0,
+        215.0,
+        220.0,
+        225.0,
+        230.0,
+        235.0,
+        240.0,
+        245.0,
+        250.0
+      ],
+      "total_window_duration_s": 3.199999999999818,
+      "heart_phase_bins": 34,
+      "bin_weight_min_s": 0.07499999999993179,
+      "bin_weight_max_s": 0.10000000000007958,
+      "all_heart_phases_covered": true
+    },
+    "PV_forward_ml_per_beat": 113.26495470751405,
+    "PV_reverse_ml_per_beat": 7.530361735059057,
+    "PV_reverse_forward_pct": 6.6484481051573585,
+    "heart_volume_mean_ml": [
+      42.25463270564279,
+      55.81491612343036,
+      111.16938392337886,
+      97.1747437098597
+    ],
+    "regional_blood_mean_ml": {
+      "heart": 306.41367646230873,
+      "systemic": 4309.944328183143,
+      "pulmonary": 337.6285906624261
+    },
+    "vascular_zero_reference_total_ml": 3539.4029990016293,
+    "vascular_excess_mean_ml": 1108.1699198439085,
+    "vascular_excess_range_ml": [
+      1008.3683095857656,
+      1194.2176424068455
+    ],
+    "total_blood_ml": 4953.986595307851,
+    "blood_drift_ml": 1.6279955161735415e-10,
+    "negative_pool_volume": false,
+    "mean_max_volume_ml": [
+      57.553874880836474,
+      73.11794311210645,
+      162.88013546729445,
+      149.85816399954055
+    ],
+    "mean_min_volume_ml": [
+      22.995225063119506,
+      22.11999530011418,
+      56.4251921635449,
+      42.22239242113175
+    ],
+    "mean_EF_pct": [
+      65.35406798602493,
+      71.83680352279426
+    ],
+    "EF_range_pct": [
+      [
+        64.6782341593746,
+        66.18580635043341
+      ],
+      [
+        70.52578027143674,
+        73.33038107399568
+      ]
+    ],
+    "full_cycle_PAP_minmax_mmhg": [
+      9.164043744147067,
+      38.1544162921677
+    ],
+    "end_expiratory_phase_curve_PAP_minmax_mmhg": [
+      10.320152343956691,
+      33.47526954867575
+    ],
+    "volume_measurement": "心动周期固定0.85s内最大/最小容积；心室最大最小值代理EDV/ESV，未完成瓣膜事件与CMR分割映射"
+  },
+  "state_before": [
+    0.6831361736465327,
+    0.7477371579463133
+  ],
+  "state_after": [
+    0.41988888471160196,
+    0.4677029992370958
+  ],
+  "verification": [
+    {
+      "applied_state": [
+        0.41988888471160196,
+        0.4677029992370958
+      ],
+      "native_measured_state": [
+        0.4199394359369755,
+        0.46752366062429906
+      ],
+      "native_closure_residual": [
+        5.0551225373562936e-05,
+        -0.00017933861279673113
+      ],
+      "closure_passed": true,
+      "sampled_minus_native_state": [
+        4.7147164117244955e-07,
+        -5.535738120676648e-07
+      ],
+      "native_sensor_step_s": 6.25e-05,
+      "native_sensor_duration_s": 85.0,
+      "extra_common_phase_error": {
+        "pressure_mmhg": 2.9367583920247853e-09,
+        "volume_ml": 1.0431676855660044e-08,
+        "flow_ml_s": 1.4257182101573562e-08,
+        "muscle_state": 3.345412835642492e-11,
+        "geometry_volume_ml": 1.3361029947353553e-09,
+        "radius_m": 2.0979745718463505e-13
+      },
+      "extra_periodic_passed": true,
+      "extra_conservation": [
+        3.092281986027956e-11,
+        3.0963231978375916e-11,
+        4.547473508864641e-13,
+        3.552713678800501e-15
+      ],
+      "initial_total_blood_ml": 4953.986595308164,
+      "final_total_blood_ml": 4953.986595308114,
+      "base_parameters_changed": false,
+      "conditional_inputs": {
+        "mean_drives": [
+          0.4199394359369755,
+          0.46752366062429906
+        ],
+        "filter_periodic_residual_mmhg": 0.0,
+        "mean_baroreceptor_frequency": 31.07973398495363,
+        "fixed_chemo_input": 3.7,
+        "fixed_stretch_tidal_input_l": 0.583,
+        "interpretation": "条件周期平均冻结自洽，不是逐时动态神经反射"
+      },
+      "healthy_baseline": false
+    },
+    {
+      "applied_state": [
+        0.41988888471160196,
+        0.4677029992370958
+      ],
+      "native_measured_state": [
+        0.4200177477832859,
+        0.46760489677566114
+      ],
+      "native_closure_residual": [
+        0.00012886307168391564,
+        -9.810246143465706e-05
+      ],
+      "closure_passed": true,
+      "sampled_minus_native_state": [
+        4.853745137478604e-07,
+        -5.621340920525242e-07
+      ],
+      "native_sensor_step_s": 3.125e-05,
+      "native_sensor_duration_s": 85.0,
+      "extra_common_phase_error": {
+        "pressure_mmhg": 3.25218572072572e-08,
+        "volume_ml": 5.832589522469789e-09,
+        "flow_ml_s": 1.555982720446991e-08,
+        "muscle_state": 2.5603584791989036e-10,
+        "geometry_volume_ml": 1.998218485208675e-09,
+        "radius_m": 2.8956004261004864e-13
+      },
+      "extra_periodic_passed": true,
+      "extra_conservation": [
+        4.547473508864641e-11,
+        4.3874237576346786e-11,
+        4.547473508864641e-13,
+        3.552713678800501e-15
+      ],
+      "initial_total_blood_ml": 4953.986595307938,
+      "final_total_blood_ml": 4953.986595307804,
+      "base_parameters_changed": false,
+      "conditional_inputs": {
+        "mean_drives": [
+          0.4200177477832859,
+          0.46760489677566114
+        ],
+        "filter_periodic_residual_mmhg": 0.0,
+        "mean_baroreceptor_frequency": 31.077810225781068,
+        "fixed_chemo_input": 3.7,
+        "fixed_stretch_tidal_input_l": 0.583,
+        "interpretation": "条件周期平均冻结自洽，不是逐时动态神经反射"
+      },
+      "healthy_baseline": false
+    }
+  ],
+  "step_convergence": {
+    "pressure_RMSE_mmhg": 0.007237173310809236,
+    "pressure_max_mmhg": 0.08991214802294678,
+    "volume_RMSE_ml": 0.01452470557379447,
+    "volume_max_ml": 0.0531756301197625,
+    "flow_RMSE_ml_s": 0.055167455582055845,
+    "flow_max_ml_s": 0.8708272069597411,
+    "CO_difference_L_min": 4.949838331536081e-05,
+    "readable_rhs_max_abs_error": 2.7284841053187847e-12,
+    "passed": true
+  },
+  "historical_step_checks": [
+    {
+      "revision": 0,
+      "step_pair_us": [
+        125.0,
+        62.5
+      ],
+      "errors": {
+        "pressure_RMSE_mmhg": 0.014451429550157905,
+        "pressure_max_mmhg": 0.18049063682578037,
+        "volume_RMSE_ml": 0.029367446434102915,
+        "volume_max_ml": 0.10637167925416222,
+        "flow_RMSE_ml_s": 0.10908084059689295,
+        "flow_max_ml_s": 1.7224745355462687,
+        "CO_difference_L_min": 9.268781594977543e-05
+      },
+      "passed": false
+    },
+    {
+      "revision": 1,
+      "step_pair_us": [
+        125.0,
+        62.5
+      ],
+      "errors": {
+        "pressure_RMSE_mmhg": 0.01445480171699483,
+        "pressure_max_mmhg": 0.18034369014002039,
+        "volume_RMSE_ml": 0.02937246576725483,
+        "volume_max_ml": 0.10637533100367859,
+        "flow_RMSE_ml_s": 0.10909258643495084,
+        "flow_max_ml_s": 1.7223616825563708,
+        "CO_difference_L_min": 9.171652709068154e-05
+      },
+      "passed": false
+    },
+    {
+      "revision": 2,
+      "step_pair_us": [
+        125.0,
+        62.5
+      ],
+      "errors": {
+        "pressure_RMSE_mmhg": 0.014453225921822868,
+        "pressure_max_mmhg": 0.1802381914263549,
+        "volume_RMSE_ml": 0.02937043368253428,
+        "volume_max_ml": 0.10637163557209037,
+        "flow_RMSE_ml_s": 0.10908900620360695,
+        "flow_max_ml_s": 1.722344443720628,
+        "CO_difference_L_min": 9.154623110567184e-05
+      },
+      "passed": false
+    }
+  ],
+  "historical_closure_checks": {
+    "verification_r0_125us": {
+      "applied_state": [
+        0.41974757226214726,
+        0.4673254504628775
+      ],
+      "native_measured_state": [
+        0.42003772784450993,
+        0.4676265057044926
+      ],
+      "native_closure_residual": [
+        0.00029015558236267225,
+        0.0003010552416151113
+      ],
+      "closure_passed": false,
+      "sampled_minus_native_state": [
+        4.777255750432197e-07,
+        -5.403674818715842e-07
+      ],
+      "native_sensor_step_s": 0.000125,
+      "native_sensor_duration_s": 85.0,
+      "extra_common_phase_error": {
+        "pressure_mmhg": 1.321516602814654e-07,
+        "volume_ml": 1.4965735317673534e-08,
+        "flow_ml_s": 2.3011850203147333e-08,
+        "muscle_state": 1.0247357599134009e-09,
+        "geometry_volume_ml": 1.9704290282751558e-09,
+        "radius_m": 3.030561912531482e-13
+      },
+      "extra_periodic_passed": true,
+      "extra_conservation": [
+        2.2737367544323206e-11,
+        2.334132886971929e-11,
+        4.547473508864641e-13,
+        3.552713678800501e-15
+      ],
+      "initial_total_blood_ml": 4953.986595307936,
+      "final_total_blood_ml": 4953.986595307986,
+      "base_parameters_changed": false,
+      "conditional_inputs": {
+        "mean_drives": [
+          0.42003772784450993,
+          0.4676265057044926
+        ],
+        "filter_periodic_residual_mmhg": 0.0,
+        "mean_baroreceptor_frequency": 31.07752537624448,
+        "fixed_chemo_input": 3.7,
+        "fixed_stretch_tidal_input_l": 0.583,
+        "interpretation": "条件周期平均冻结自洽，不是逐时动态神经反射"
+      },
+      "healthy_baseline": false
+    },
+    "verification_r0_62p5us": {
+      "applied_state": [
+        0.41974757226214726,
+        0.4673254504628775
+      ],
+      "native_measured_state": [
+        0.4201906575539423,
+        0.4677851477543149
+      ],
+      "native_closure_residual": [
+        0.0004430852917950423,
+        0.0004596972914374109
+      ],
+      "closure_passed": false,
+      "sampled_minus_native_state": [
+        4.910411820491234e-07,
+        -5.570688293432546e-07
+      ],
+      "native_sensor_step_s": 6.25e-05,
+      "native_sensor_duration_s": 85.0,
+      "extra_common_phase_error": {
+        "pressure_mmhg": 2.8480684477472096e-09,
+        "volume_ml": 1.0116423254658002e-08,
+        "flow_ml_s": 1.3975409274280537e-08,
+        "muscle_state": 3.2653435511065254e-11,
+        "geometry_volume_ml": 1.2890418441859064e-09,
+        "radius_m": 2.0281692991730438e-13
+      },
+      "extra_periodic_passed": true,
+      "extra_conservation": [
+        3.001332515850663e-11,
+        2.935429677108914e-11,
+        4.547473508864641e-13,
+        3.552713678800501e-15
+      ],
+      "initial_total_blood_ml": 4953.986595307884,
+      "final_total_blood_ml": 4953.986595307912,
+      "base_parameters_changed": false,
+      "conditional_inputs": {
+        "mean_drives": [
+          0.4201906575539423,
+          0.4677851477543149
+        ],
+        "filter_periodic_residual_mmhg": 0.0,
+        "mean_baroreceptor_frequency": 31.07376343644246,
+        "fixed_chemo_input": 3.7,
+        "fixed_stretch_tidal_input_l": 0.583,
+        "interpretation": "条件周期平均冻结自洽，不是逐时动态神经反射"
+      },
+      "healthy_baseline": false
+    },
+    "verification_r1_125us": {
+      "applied_state": [
+        0.41988888471160196,
+        0.4677029992370958
+      ],
+      "native_measured_state": [
+        0.4197865775224382,
+        0.4673650898104731
+      ],
+      "native_closure_residual": [
+        -0.00010230718916376391,
+        -0.00033790942662270673
+      ],
+      "closure_passed": false,
+      "sampled_minus_native_state": [
+        4.4707785246123066e-07,
+        -5.298978648093922e-07
+      ],
+      "native_sensor_step_s": 0.000125,
+      "native_sensor_duration_s": 85.0,
+      "extra_common_phase_error": {
+        "pressure_mmhg": 1.3223443495746778e-07,
+        "volume_ml": 1.499347490607761e-08,
+        "flow_ml_s": 2.2203352045835345e-08,
+        "muscle_state": 1.0249394444178732e-09,
+        "geometry_volume_ml": 1.7899839054556776e-09,
+        "radius_m": 2.8218399839019526e-13
+      },
+      "extra_periodic_passed": true,
+      "extra_conservation": [
+        2.1827872842550278e-11,
+        2.0886403717668145e-11,
+        4.547473508864641e-13,
+        3.552713678800501e-15
+      ],
+      "initial_total_blood_ml": 4953.9865953078315,
+      "final_total_blood_ml": 4953.986595307832,
+      "base_parameters_changed": false,
+      "conditional_inputs": {
+        "mean_drives": [
+          0.4197865775224382,
+          0.4673650898104731
+        ],
+        "filter_periodic_residual_mmhg": 0.0,
+        "mean_baroreceptor_frequency": 31.08349440513831,
+        "fixed_chemo_input": 3.7,
+        "fixed_stretch_tidal_input_l": 0.583,
+        "interpretation": "条件周期平均冻结自洽，不是逐时动态神经反射"
+      },
+      "healthy_baseline": false
+    },
+    "verification_r1_62p5us": {
+      "applied_state": [
+        0.41988888471160196,
+        0.4677029992370958
+      ],
+      "native_measured_state": [
+        0.4199394359369755,
+        0.46752366062429906
+      ],
+      "native_closure_residual": [
+        5.0551225373562936e-05,
+        -0.00017933861279673113
+      ],
+      "closure_passed": true,
+      "sampled_minus_native_state": [
+        4.7147164117244955e-07,
+        -5.535738120676648e-07
+      ],
+      "native_sensor_step_s": 6.25e-05,
+      "native_sensor_duration_s": 85.0,
+      "extra_common_phase_error": {
+        "pressure_mmhg": 2.9367583920247853e-09,
+        "volume_ml": 1.0431676855660044e-08,
+        "flow_ml_s": 1.4257182101573562e-08,
+        "muscle_state": 3.345412835642492e-11,
+        "geometry_volume_ml": 1.3361029947353553e-09,
+        "radius_m": 2.0979745718463505e-13
+      },
+      "extra_periodic_passed": true,
+      "extra_conservation": [
+        3.092281986027956e-11,
+        3.0963231978375916e-11,
+        4.547473508864641e-13,
+        3.552713678800501e-15
+      ],
+      "initial_total_blood_ml": 4953.986595308164,
+      "final_total_blood_ml": 4953.986595308114,
+      "base_parameters_changed": false,
+      "conditional_inputs": {
+        "mean_drives": [
+          0.4199394359369755,
+          0.46752366062429906
+        ],
+        "filter_periodic_residual_mmhg": 0.0,
+        "mean_baroreceptor_frequency": 31.07973398495363,
+        "fixed_chemo_input": 3.7,
+        "fixed_stretch_tidal_input_l": 0.583,
+        "interpretation": "条件周期平均冻结自洽，不是逐时动态神经反射"
+      },
+      "healthy_baseline": false
+    },
+    "verification_r2_125us": {
+      "applied_state": [
+        0.4198495174395686,
+        0.46759782049765797
+      ],
+      "native_measured_state": [
+        0.41985655638365593,
+        0.4674379292571957
+      ],
+      "native_closure_residual": [
+        7.038944087323085e-06,
+        -0.0001598912404622843
+      ],
+      "closure_passed": true,
+      "sampled_minus_native_state": [
+        4.540066002034493e-07,
+        -5.360735665371763e-07
+      ],
+      "native_sensor_step_s": 0.000125,
+      "native_sensor_duration_s": 85.0,
+      "extra_common_phase_error": {
+        "pressure_mmhg": 1.3221743699887156e-07,
+        "volume_ml": 1.4955958249629475e-08,
+        "flow_ml_s": 2.2285568945790146e-08,
+        "muscle_state": 1.0248827773980706e-09,
+        "geometry_volume_ml": 1.800473561474475e-09,
+        "radius_m": 2.836481050039197e-13
+      },
+      "extra_periodic_passed": true,
+      "extra_conservation": [
+        2.000888343900442e-11,
+        1.9833024111903796e-11,
+        4.547473508864641e-13,
+        3.552713678800501e-15
+      ],
+      "initial_total_blood_ml": 4953.986595307812,
+      "final_total_blood_ml": 4953.986595307862,
+      "base_parameters_changed": false,
+      "conditional_inputs": {
+        "mean_drives": [
+          0.41985655638365593,
+          0.4674379292571957
+        ],
+        "filter_periodic_residual_mmhg": 0.0,
+        "mean_baroreceptor_frequency": 31.081831177393237,
+        "fixed_chemo_input": 3.7,
+        "fixed_stretch_tidal_input_l": 0.583,
+        "interpretation": "条件周期平均冻结自洽，不是逐时动态神经反射"
+      },
+      "healthy_baseline": false
+    },
+    "verification_r2_62p5us": {
+      "applied_state": [
+        0.4198495174395686,
+        0.46759782049765797
+      ],
+      "native_measured_state": [
+        0.42000944110239224,
+        0.46759652715927436
+      ],
+      "native_closure_residual": [
+        0.00015992366282363557,
+        -1.2933383836122303e-06
+      ],
+      "closure_passed": true,
+      "sampled_minus_native_state": [
+        4.816255559370042e-07,
+        -5.555061383666349e-07
+      ],
+      "native_sensor_step_s": 6.25e-05,
+      "native_sensor_duration_s": 85.0,
+      "extra_common_phase_error": {
+        "pressure_mmhg": 2.9869227091694484e-09,
+        "volume_ml": 1.0610506251396146e-08,
+        "flow_ml_s": 1.4387246949354449e-08,
+        "muscle_state": 3.386613212086331e-11,
+        "geometry_volume_ml": 1.3582613766355278e-09,
+        "radius_m": 2.1344731537809025e-13
+      },
+      "extra_periodic_passed": true,
+      "extra_conservation": [
+        3.092281986027956e-11,
+        3.0891733615590056e-11,
+        4.547473508864641e-13,
+        3.552713678800501e-15
+      ],
+      "initial_total_blood_ml": 4953.986595307727,
+      "final_total_blood_ml": 4953.986595307631,
+      "base_parameters_changed": false,
+      "conditional_inputs": {
+        "mean_drives": [
+          0.42000944110239224,
+          0.46759652715927436
+        ],
+        "filter_periodic_residual_mmhg": 0.0,
+        "mean_baroreceptor_frequency": 31.078070060602776,
+        "fixed_chemo_input": 3.7,
+        "fixed_stretch_tidal_input_l": 0.583,
+        "interpretation": "条件周期平均冻结自洽，不是逐时动态神经反射"
+      },
+      "healthy_baseline": false
+    },
+    "verification_r3_31p25us": {
+      "applied_state": [
+        0.41988888471160196,
+        0.4677029992370958
+      ],
+      "native_measured_state": [
+        0.4200177477832859,
+        0.46760489677566114
+      ],
+      "native_closure_residual": [
+        0.00012886307168391564,
+        -9.810246143465706e-05
+      ],
+      "closure_passed": true,
+      "sampled_minus_native_state": [
+        4.853745137478604e-07,
+        -5.621340920525242e-07
+      ],
+      "native_sensor_step_s": 3.125e-05,
+      "native_sensor_duration_s": 85.0,
+      "extra_common_phase_error": {
+        "pressure_mmhg": 3.25218572072572e-08,
+        "volume_ml": 5.832589522469789e-09,
+        "flow_ml_s": 1.555982720446991e-08,
+        "muscle_state": 2.5603584791989036e-10,
+        "geometry_volume_ml": 1.998218485208675e-09,
+        "radius_m": 2.8956004261004864e-13
+      },
+      "extra_periodic_passed": true,
+      "extra_conservation": [
+        4.547473508864641e-11,
+        4.3874237576346786e-11,
+        4.547473508864641e-13,
+        3.552713678800501e-15
+      ],
+      "initial_total_blood_ml": 4953.986595307938,
+      "final_total_blood_ml": 4953.986595307804,
+      "base_parameters_changed": false,
+      "conditional_inputs": {
+        "mean_drives": [
+          0.4200177477832859,
+          0.46760489677566114
+        ],
+        "filter_periodic_residual_mmhg": 0.0,
+        "mean_baroreceptor_frequency": 31.077810225781068,
+        "fixed_chemo_input": 3.7,
+        "fixed_stretch_tidal_input_l": 0.583,
+        "interpretation": "条件周期平均冻结自洽，不是逐时动态神经反射"
+      },
+      "healthy_baseline": false
+    }
+  },
+  "inventory_definition": "血管V减各自跨壁零压容积的带符号超额库存；不含心腔激活相关应力定义",
+  "PV_reference_A0_length_ml": 131.90489016474538,
+  "numerical_acceptance_passed": true,
+  "healthy_baseline": false,
+  "base_parameters_changed": false,
+  "clinical_acceptance": "未完成：右房压力及容积等存在偏差，BSA/导管/CMR映射缺失；MAP/LAP无核定同口径正常范围",
+  "model": "原PuVe/PuVeLa＋K2021 pa/pal/pc/分流＋7血池体循环＋动态呼吸；不含冠脉与血气；仅两个血管状态条件周期平均冻结自洽"
+}

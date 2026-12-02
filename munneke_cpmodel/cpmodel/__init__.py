@@ -1,1 +1,2 @@
-"""Munneke20Patch源码心脏、闭合血管与自主呼吸的独立研究模型。"""
+"""Standalone 64-state, 20-Patch cardiopulmonary hemodynamic research model."""
+__version__ = '2026.12.02'

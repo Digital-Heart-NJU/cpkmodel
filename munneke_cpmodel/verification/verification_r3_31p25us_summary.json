@@ -1,0 +1,73 @@
+{
+  "drives": [
+    0.41988888471160196,
+    0.4677029992370958
+  ],
+  "measured_drives": [
+    0.42001823313841297,
+    0.46760433462124074
+  ],
+  "closure_residual": [
+    0.00012934842681100456,
+    -9.86646158550597e-05
+  ],
+  "numerically_periodic": true,
+  "periodic_phase_error": {
+    "pressure_mmhg": 1.5825385446532891e-10,
+    "volume_ml": 1.6884769138414413e-09,
+    "flow_ml_s": 2.491930217729532e-09,
+    "muscle_state": 5.6494808831075716e-12,
+    "geometry_volume_ml": 4.040618208946134e-10,
+    "radius_m": 5.652422974122828e-14
+  },
+  "duration_s": 170.0,
+  "dt_s": 3.125e-05,
+  "CO_L_min": 7.463626717524719,
+  "MAP_mmhg": 114.23790783058257,
+  "RAP_node_mmhg": 0.7989206558360914,
+  "LAP_node_mmhg": 5.171401428832658,
+  "mPAP_mmhg": 20.358102714655285,
+  "initial_total_blood_ml": 4953.986595307881,
+  "final_total_blood_ml": 4953.986595307938,
+  "max_blood_drift_ml": 1.964508555829525e-10,
+  "conservation": [
+    1.0732037480920553e-10,
+    1.0417977591714589e-10,
+    4.547473508864641e-13,
+    3.552713678800501e-15
+  ],
+  "base_parameters_changed": false,
+  "heart_parameters_changed": false,
+  "effective_parameter_vector": [
+    3.5712,
+    586.9699999999999,
+    42.777,
+    14.0,
+    10.997,
+    7.497,
+    1311.271624002475,
+    606.0217604266152,
+    475.9975921744697,
+    294.64,
+    2.7818227748745636,
+    2.469584436340508,
+    3.1431255452376567,
+    6.6667,
+    0.038,
+    0.04,
+    0.05,
+    0.075
+  ],
+  "conditional_inputs": {
+    "mean_drives": [
+      0.42001823313841297,
+      0.46760433462124074
+    ],
+    "filter_periodic_residual_mmhg": 0.0,
+    "mean_baroreceptor_frequency": 31.07781018184535,
+    "fixed_chemo_input": 3.7,
+    "fixed_stretch_tidal_input_l": 0.583,
+    "interpretation": "条件周期平均冻结自洽，不是逐时动态神经反射"
+  },
+  "healthy_baseline": false
+}

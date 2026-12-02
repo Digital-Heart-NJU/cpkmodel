@@ -1,36 +1,80 @@
 {
-  "mechanics": {
-    "laryngeal_compliance": 0.00127,
-    "tracheal_compliance": 0.00238,
-    "bronchial_compliance": 0.0131,
-    "alveolar_compliance": 0.2,
-    "chest_wall_compliance": 0.2445,
-    "abdominal_compliance": 0.183,
-    "laryngeal_unstressed": 0.0344,
-    "tracheal_unstressed": 0.00663,
-    "bronchial_unstressed": 0.0187,
-    "alveolar_unstressed": 1.263,
-    "mouth_resistance": 1.021,
-    "larynx_trachea_resistance": 0.3369,
-    "trachea_bronchi_resistance": 0.3063,
-    "bronchi_alveoli_resistance": 0.0817,
-    "inspiratory_expiratory_ratio": 0.6,
-    "expiration_tau_fraction": 0.2,
-    "pleural_end_expiratory": -5.0,
-    "abdominal_end_expiratory": 2.45,
-    "nominal_frc": 2.4
+  "period_s": 5.0,
+  "rate_min": 12.0,
+  "muscle_min_cmh2o": -5.0,
+  "periodic_state_difference_l": 2.0750401397151563e-11,
+  "original_Albanese_parameters": {
+    "resistance_cmh2o_s_l": [
+      1.021,
+      0.3369,
+      0.3063,
+      0.0817
+    ],
+    "compliance_l_cmh2o": [
+      0.00127,
+      0.00238,
+      0.0131,
+      0.2
+    ],
+    "unstressed_volume_l": [
+      0.0344,
+      0.00663,
+      0.0187,
+      1.263
+    ],
+    "chest_wall_compliance_l_cmh2o": 0.2445,
+    "pleural_end_expiratory_cmh2o": -5.0
   },
-  "metadata": {
-    "sources_sha256": {
-      "runs/coupling_tables_20261021/source_archive/Cardio-respiratory-model-main/source_files/lungMechanics.cc": "5da1b1c09308f4ab5a1c8f9de13fc906f6f636ab56b9c51a4bf5c71b8dd403e2",
-      "runs/coupling_tables_20261021/source_archive/Cardio-respiratory-model-main/test/params/lungMechanics.dat": "f47feb182afd54eb8762060c1a2165fff0dec79d6e7be34bf23d21dbd6a52985",
-      "runs/coupling_tables_20261021/source_archive/Cardio-respiratory-model-main/test/params/commonParams.dat": "eb67bf481a1044e6caafe41534f7fe5e7e4b3b89c72ee0545c59b72200d09abb",
-      "cardiopinn/fluid/reference_parameters.json": "2c524349a9c735196838dff4493b1aee2b19bfae60f6785b7f418f46592992af"
-    },
-    "equations": "R01-R08, existing coupled equations 20261021",
-    "source_authors": "Bianca Maria Laudenzi, Caterina Dalmaso, Lucas Omar Muller (2025), Apache-2.0",
-    "rbA_note": "file rba differs from source rbA, actual default 0.0817 used",
-    "heart_interface": "conservative_zero_storage_bridge_with_fixed_transmural_atrial_pressures",
-    "scope": "self-breathing mechanics only; no blood gas, no lung water to CA feedback"
-  }
+  "existing_K2021_entry_parameters": {
+    "resistance_cmh2o_s_l": [
+      1.021,
+      0.3369,
+      0.3063,
+      0.0817
+    ],
+    "compliance_l_cmh2o": [
+      0.00127,
+      0.00238,
+      0.0131,
+      0.2
+    ],
+    "unstressed_volume_l": [
+      0.0344,
+      0.00663,
+      0.0187,
+      1.25
+    ],
+    "chest_wall_compliance_l_cmh2o": 0.2445,
+    "pleural_end_expiratory_cmh2o": -5.0
+  },
+  "Vua_mapping": "2.25 L + 0.2 L/cmH2O × (-5 cmH2O) = 1.25 L，沿用既有pulmonary.py入口",
+  "original_Albanese_Vua_l": 1.263,
+  "used_Vua_l": 1.25,
+  "end_point_difference_raw": [
+    -4.4364512064021255e-13,
+    -4.4686303268814953e-13,
+    -8.881784197001252e-16
+  ],
+  "midpoint_interpolation_errors": [
+    1.482547151709923e-07,
+    1.5003932901658246e-07,
+    9.614170792815457e-09
+  ],
+  "mean_Ppl_mmhg": -4.353727558799359,
+  "Ppl_range_mmhg": [
+    -5.728571954434085,
+    -3.672368035528627
+  ],
+  "mean_PA_mmhg": -9.195236501866102e-10,
+  "PA_range_mmhg": [
+    -0.49388797253836125,
+    0.6552366479028715
+  ],
+  "VA_range_l": [
+    2.25166829857423,
+    2.754182703131292
+  ],
+  "tidal_VA_l": 0.5025144045570622,
+  "one_way_source": true,
+  "circulatory_feedback_to_respiration": false
 }

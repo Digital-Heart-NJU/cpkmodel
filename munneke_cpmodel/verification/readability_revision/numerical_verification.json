@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "full_heartbeat_duration_s": 0.85,
+  "reference_state_and_observation_match": true,
+  "error": {
+    "volume_max_ml": 0.0,
+    "pressure_max_mmhg": 0.0,
+    "flow_max_ml_s": 0.0
+  },
+  "conservation": {
+    "max_blood_drift_ml": 1.000444171950221e-11,
+    "max_partition_integral_error_ml": 8.338219004144776e-12,
+    "max_instant_mass_error_ml_s": 3.410605131648481e-13,
+    "max_port_pressure_error_mmhg": 3.552713678800501e-15
+  },
+  "runtime_external_research_directory_required": false,
+  "clinical_healthy_baseline": false,
+  "reference_sha256": "68d0430470f63dbadca806b6bc1ec06d7ec87afa9f7ffa2f6631ddb2f5fc01b8",
+  "parameter_sha256": "158fa70d154f0b5e682325686317b2945fa1b8efb22023c686b3aed1b2ccce8e"
+}

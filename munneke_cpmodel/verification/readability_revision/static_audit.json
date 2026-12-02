@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "module_count": 11,
+  "compatibility_aliases_checked": 39,
+  "modules": {
+    "__init__.py": {
+      "before_sha256": "0176946324e02e27f2f0404a5e671cec69b317db6e6b1108a6cdc88481ebfb59",
+      "after_sha256": "27035ee4c7ee672b96c1288a2426f0eeb9f2bc536d0fc50b3ac3323f2434de5c",
+      "bilingual_documented_definitions": 1,
+      "computation_ast_equal_after_inverse_rename": true,
+      "computation_ast_sha256": "d76ba1cec7ee756c5d95a7b501ed0695bb765720408b29b55bbcf7339a2195e1"
+    },
+    "__main__.py": {
+      "before_sha256": "8f0b662387594465a315bbcf032f5b3f25e495e96e48380f3f240a3eca91570b",
+      "after_sha256": "ca26755cdbd3db1aab13a0bb55edff674978de5524f95ea797de0d9663924ba4",
+      "bilingual_documented_definitions": 2,
+      "computation_ast_equal_after_inverse_rename": true,
+      "computation_ast_sha256": "b7a69814f631fbf1f68c6b32f5e76998625b59f4517056cf5dff54ac806c6c30"
+    },
+    "heart.py": {
+      "before_sha256": "b8571b672c03dfdff4167f7c0b39fb44ed240de7bb52c0c72fefca091925de92",
+      "after_sha256": "27579f388b12de6b8e597bf7cc3b04bc98421fde2d691d5c809654ab28ae5699",
+      "bilingual_documented_definitions": 14,
+      "computation_ast_equal_after_inverse_rename": true,
+      "computation_ast_sha256": "fec19582156a295c3659d7d7092920084c9f9169c5b7171048eb0584fe8e0d61"
+    },
+    "heart_fast.py": {
+      "before_sha256": "338068e95f2073309aecd59ead7a4b1e56493d0d22772522f325afc1a9a0d196",
+      "after_sha256": "d32a565a1c1d50ea0864f27095c900780a6e024e762f2aef8f482a995c475915",
+      "bilingual_documented_definitions": 10,
+      "computation_ast_equal_after_inverse_rename": true,
+      "computation_ast_sha256": "bbaf09a032f2f0ebe9f09ad49f59d67dc94d72b03202e7edcba6fde0bad3bf96"
+    },
+    "kernel.py": {
+      "before_sha256": "47dc789e886d1e5de36736cab83e7ef0df66b4cb36cc64a80ff04b95f23f6767",
+      "after_sha256": "85bd14b28209a8821baced3b65d25e10ce11c0e19ca55698ac147e8b977e2514",
+      "bilingual_documented_definitions": 9,
+      "computation_ast_equal_after_inverse_rename": true,
+      "computation_ast_sha256": "a6d2398181ad8a9435e5023038e9de15d3f4ba3234fa5dc038df30918f41d307"
+    },
+    "model.py": {
+      "before_sha256": "13327ec3054e061943746369a9d7c7bfab62fa452906d004eb248bbbbd13559d",
+      "after_sha256": "e62064cb9b6c646288545de7e2fb3783fe66fd338e9b6db330228e6eefdfcbdb",
+      "bilingual_documented_definitions": 7,
+      "computation_ast_equal_after_inverse_rename": true,
+      "computation_ast_sha256": "50b3799573cbba1f02bc699de8968cddb52e4cf43eb5bc79d5f36928f1ba5fe6"
+    },
+    "plot.py": {
+      "before_sha256": "7233b4583c1a8754e61b6095f74d90f851a434be6fef54904fd468300da1b1fd",
+      "after_sha256": "f6b1c2793d9834d1b1e95d1bb2e665a6e3888bf9c745547fc0556859bb423549",
+      "bilingual_documented_definitions": 2,
+      "computation_ast_equal_after_inverse_rename": true,
+      "computation_ast_sha256": "e89d92f69be2424c36d455dee69f8ab8c26eb7b06d33159ce0a6772b8bf082a3"
+    },
+    "respiration.py": {
+      "before_sha256": "49e4fb6553a66d12f375b7bb40e0a114e2c12296901d21016422cf88049ea7dd",
+      "after_sha256": "605c9db14b7183759bc1484cee223ee88b90c14e9e04efd4fd63a998dccbc08a",
+      "bilingual_documented_definitions": 8,
+      "computation_ast_equal_after_inverse_rename": true,
+      "computation_ast_sha256": "96e6cc67ead0710bd7ecdf28357c8caf577fe5289eac4db041bb9b3813e885b6"
+    },
+    "runtime.py": {
+      "before_sha256": "6d45d95ff636082b729161d403854f6efaefb60af2ac832132de3b365f8f6957",
+      "after_sha256": "a883aa97044aaf5567b94e0c10eef0ab7f9e67b0e3e4310ba3576a60e78d7c17",
+      "bilingual_documented_definitions": 2,
+      "computation_ast_equal_after_inverse_rename": true,
+      "computation_ast_sha256": "9165ac4dcab653bd8c059fbe3fb6bf8fb5702dfe043237fc09615e4c095a4388"
+    },
+    "settings.py": {
+      "before_sha256": "589f4550896bfaf388de37d727e322ecd0d6662875de5dc74b7bda060d66992e",
+      "after_sha256": "d47a8e2fd633c61459042ab5634be8e0f97e6e3926001f87856cf0f0f92cf505",
+      "bilingual_documented_definitions": 1,
+      "computation_ast_equal_after_inverse_rename": true,
+      "computation_ast_sha256": "5c8bc440cff33d27f04748b038a986c6f9f2e6a8d99a10c52d3d2d8526e6b956"
+    },
+    "timings.py": {
+      "before_sha256": "675992ef3bf4d125a91aae0c22c78f4b389155bf2eff7c9084bcf2016b4e107c",
+      "after_sha256": "6b9bd41dfa62f7c1d93edd4b2215ff06804ce4e1a42d79a8220542b0aaa04f82",
+      "bilingual_documented_definitions": 2,
+      "computation_ast_equal_after_inverse_rename": true,
+      "computation_ast_sha256": "711215084c0d02a2e7c3782ff64fab4eec2da8f77f6a0087700e30e3b25c5e73"
+    }
+  },
+  "data_parameters_checkpoint_and_original_reference_files_unchanged": true,
+  "computation_expressions_order_and_constants_unchanged": true,
+  "changes": "描述性函数重命名、排版、中英文文档与注释；不改方程或参数。",
+  "changes_en": "Descriptive function renaming, formatting, Chinese/English docs/comments; no equation or parameter changes."
+}

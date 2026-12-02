@@ -1,0 +1,402 @@
+{
+  "BSA_m2": null,
+  "sex": null,
+  "CMR_convention": null,
+  "literature_limits": {
+    "men": {
+      "LV_EDVi": [
+        50,
+        108
+      ],
+      "LV_ESVi": [
+        11,
+        47
+      ],
+      "LV_EF": [
+        49,
+        79
+      ],
+      "RV_EDVi": [
+        53,
+        123
+      ],
+      "RV_ESVi": [
+        17,
+        59
+      ],
+      "RV_EF": [
+        42,
+        72
+      ],
+      "RV_EDVi_papillary_mass": [
+        58,
+        109
+      ],
+      "RV_ESVi_papillary_mass": [
+        12,
+        46
+      ],
+      "RV_EF_papillary_mass": [
+        51,
+        80
+      ],
+      "LA_max_i": [
+        25,
+        56
+      ],
+      "LA_min_i": [
+        9,
+        25
+      ],
+      "RA_max_i": [
+        32,
+        79
+      ],
+      "RA_min_i": [
+        10,
+        42
+      ],
+      "LA_max_i_appendage_excluded": [
+        24,
+        57
+      ],
+      "LA_min_i_appendage_excluded": [
+        9,
+        28
+      ],
+      "RA_max_i_appendage_excluded": [
+        28,
+        76
+      ],
+      "RA_min_i_appendage_excluded": [
+        9,
+        45
+      ]
+    },
+    "women": {
+      "LV_EDVi": [
+        50,
+        96
+      ],
+      "LV_ESVi": [
+        10,
+        40
+      ],
+      "LV_EF": [
+        52,
+        79
+      ],
+      "RV_EDVi": [
+        48,
+        104
+      ],
+      "RV_ESVi": [
+        13,
+        48
+      ],
+      "RV_EF": [
+        46,
+        74
+      ],
+      "RV_EDVi_papillary_mass": [
+        51,
+        97
+      ],
+      "RV_ESVi_papillary_mass": [
+        9,
+        42
+      ],
+      "RV_EF_papillary_mass": [
+        52,
+        80
+      ],
+      "LA_max_i": [
+        25,
+        53
+      ],
+      "LA_min_i": [
+        7,
+        23
+      ],
+      "RA_max_i": [
+        31,
+        69
+      ],
+      "RA_min_i": [
+        8,
+        32
+      ],
+      "LA_max_i_appendage_excluded": [
+        28,
+        60
+      ],
+      "LA_min_i_appendage_excluded": [
+        11,
+        27
+      ],
+      "RA_max_i_appendage_excluded": [
+        31,
+        71
+      ],
+      "RA_min_i_appendage_excluded": [
+        12,
+        35
+      ]
+    }
+  },
+  "conditional_index_checks": [
+    {
+      "sex_condition": "男性",
+      "metric": "LV最大容积代理EDV",
+      "volume_ml": 162.88013546729445,
+      "index_limits_ml_m2": [
+        50,
+        108
+      ],
+      "BSA_condition_interval_m2": [
+        1.5081494024749487,
+        3.257602709345889
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "男性",
+      "metric": "LV最小容积代理ESV",
+      "volume_ml": 56.4251921635449,
+      "index_limits_ml_m2": [
+        11,
+        47
+      ],
+      "BSA_condition_interval_m2": [
+        1.2005360034796788,
+        5.129562923958627
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "男性",
+      "metric": "RV最大容积代理EDV",
+      "volume_ml": 149.85816399954055,
+      "index_limits_ml_m2": [
+        53,
+        123
+      ],
+      "BSA_condition_interval_m2": [
+        1.2183590569068337,
+        2.827512528293218
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "男性",
+      "metric": "RV最小容积代理ESV",
+      "volume_ml": 42.22239242113175,
+      "index_limits_ml_m2": [
+        17,
+        59
+      ],
+      "BSA_condition_interval_m2": [
+        0.7156337698496907,
+        2.483670142419515
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "男性",
+      "metric": "RA最大容积",
+      "volume_ml": 57.553874880836474,
+      "index_limits_ml_m2": [
+        32,
+        79
+      ],
+      "BSA_condition_interval_m2": [
+        0.7285300617827402,
+        1.7985585900261398
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "男性",
+      "metric": "RA最小容积",
+      "volume_ml": 22.995225063119506,
+      "index_limits_ml_m2": [
+        10,
+        42
+      ],
+      "BSA_condition_interval_m2": [
+        0.5475053586457025,
+        2.2995225063119507
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "男性",
+      "metric": "LA最大容积",
+      "volume_ml": 73.11794311210645,
+      "index_limits_ml_m2": [
+        25,
+        56
+      ],
+      "BSA_condition_interval_m2": [
+        1.3056775555733293,
+        2.9247177244842577
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "男性",
+      "metric": "LA最小容积",
+      "volume_ml": 22.11999530011418,
+      "index_limits_ml_m2": [
+        9,
+        25
+      ],
+      "BSA_condition_interval_m2": [
+        0.8847998120045673,
+        2.4577772555682422
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "女性",
+      "metric": "LV最大容积代理EDV",
+      "volume_ml": 162.88013546729445,
+      "index_limits_ml_m2": [
+        50,
+        96
+      ],
+      "BSA_condition_interval_m2": [
+        1.6966680777843173,
+        3.257602709345889
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "女性",
+      "metric": "LV最小容积代理ESV",
+      "volume_ml": 56.4251921635449,
+      "index_limits_ml_m2": [
+        10,
+        40
+      ],
+      "BSA_condition_interval_m2": [
+        1.4106298040886225,
+        5.64251921635449
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "女性",
+      "metric": "RV最大容积代理EDV",
+      "volume_ml": 149.85816399954055,
+      "index_limits_ml_m2": [
+        48,
+        104
+      ],
+      "BSA_condition_interval_m2": [
+        1.4409438846109668,
+        3.1220450833237616
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "女性",
+      "metric": "RV最小容积代理ESV",
+      "volume_ml": 42.22239242113175,
+      "index_limits_ml_m2": [
+        13,
+        48
+      ],
+      "BSA_condition_interval_m2": [
+        0.8796331754402448,
+        3.247876340087058
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "女性",
+      "metric": "RA最大容积",
+      "volume_ml": 57.553874880836474,
+      "index_limits_ml_m2": [
+        31,
+        69
+      ],
+      "BSA_condition_interval_m2": [
+        0.834114128707775,
+        1.856576609059241
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "女性",
+      "metric": "RA最小容积",
+      "volume_ml": 22.995225063119506,
+      "index_limits_ml_m2": [
+        8,
+        32
+      ],
+      "BSA_condition_interval_m2": [
+        0.7186007832224846,
+        2.874403132889938
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "女性",
+      "metric": "LA最大容积",
+      "volume_ml": 73.11794311210645,
+      "index_limits_ml_m2": [
+        25,
+        53
+      ],
+      "BSA_condition_interval_m2": [
+        1.3795838323038951,
+        2.9247177244842577
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    },
+    {
+      "sex_condition": "女性",
+      "metric": "LA最小容积",
+      "volume_ml": 22.11999530011418,
+      "index_limits_ml_m2": [
+        7,
+        23
+      ],
+      "BSA_condition_interval_m2": [
+        0.9617389260919209,
+        3.15999932858774
+      ],
+      "accepted": false,
+      "interpretation": "只是让该单项指数落入范围的数学BSA条件；不是反推真实BSA或联合健康结论"
+    }
+  ],
+  "mean_max_volume_ml": [
+    57.553874880836474,
+    73.11794311210645,
+    162.88013546729445,
+    149.85816399954055
+  ],
+  "mean_min_volume_ml": [
+    22.995225063119506,
+    22.11999530011418,
+    56.4251921635449,
+    42.22239242113175
+  ],
+  "interpretation": "未指定BSA、性别、CMR分割；不倒推身份，不宣称临床容积验收通过"
+}

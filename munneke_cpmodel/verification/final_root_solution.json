@@ -1,0 +1,21 @@
+{
+  "state": [
+    0.41988888471160196,
+    0.4677029992370958
+  ],
+  "converged_at_declared_tolerance": true,
+  "max_native_residual": 0.00017933861279673113,
+  "tolerance": 0.0002,
+  "verification_step_s": [
+    6.25e-05,
+    3.125e-05
+  ],
+  "conditional_inputs": {
+    "chemical": 3.7,
+    "tidal_l": 0.583
+  },
+  "actual_dynamic_neural_states_added": false,
+  "interpretation": "两个网格在原生压力传感器采样下均通过冻结周期平均状态闭合；不是精确零残差或动态神经反馈",
+  "base_parameters_changed": false,
+  "healthy_baseline": false
+}

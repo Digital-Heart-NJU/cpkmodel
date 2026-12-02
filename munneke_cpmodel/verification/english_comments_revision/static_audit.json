@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "scope": "Python source comments and docstrings only; reading guide/README synchronized.",
+  "modules": {
+    "cpmodel/heart.py": {
+      "before_sha256": "27579f388b12de6b8e597bf7cc3b04bc98421fde2d691d5c809654ab28ae5699",
+      "after_sha256": "f1ebb6d4d78b948efd7678851296f4db879694b6b2049f91b98a49507dbbd840",
+      "documented_definitions": 14,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    },
+    "cpmodel/heart_fast.py": {
+      "before_sha256": "d32a565a1c1d50ea0864f27095c900780a6e024e762f2aef8f482a995c475915",
+      "after_sha256": "c5fa8427872b0d6588f2717a28def34ab63991e5cb7b7b64cbceeaf278e401c9",
+      "documented_definitions": 10,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    },
+    "cpmodel/kernel.py": {
+      "before_sha256": "85bd14b28209a8821baced3b65d25e10ce11c0e19ca55698ac147e8b977e2514",
+      "after_sha256": "4633ec8a417cbf9a6a66aeeb0fdd2b46c5edd6ece167525bbaa63398323a8c6e",
+      "documented_definitions": 9,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    },
+    "cpmodel/model.py": {
+      "before_sha256": "e62064cb9b6c646288545de7e2fb3783fe66fd338e9b6db330228e6eefdfcbdb",
+      "after_sha256": "13fb2a79ab88f25cbca3aac814eb9fc5ae7b513e0821e94ca80bf8829e4c9252",
+      "documented_definitions": 7,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    },
+    "cpmodel/plot.py": {
+      "before_sha256": "f6b1c2793d9834d1b1e95d1bb2e665a6e3888bf9c745547fc0556859bb423549",
+      "after_sha256": "5240c0c67b66417ec6167b7a93ce713d067a1997b4c488d663cbbbb1ce259e22",
+      "documented_definitions": 2,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    },
+    "cpmodel/respiration.py": {
+      "before_sha256": "605c9db14b7183759bc1484cee223ee88b90c14e9e04efd4fd63a998dccbc08a",
+      "after_sha256": "9d48df971d0b32c17b337ff4363f69656d9bf220b2e9924630ed6f30da100cc2",
+      "documented_definitions": 8,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    },
+    "cpmodel/runtime.py": {
+      "before_sha256": "a883aa97044aaf5567b94e0c10eef0ab7f9e67b0e3e4310ba3576a60e78d7c17",
+      "after_sha256": "430a7dcbae799f59d60e7ad6aea21898f8df99aa95a446983214617f28ce87b3",
+      "documented_definitions": 2,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    },
+    "cpmodel/settings.py": {
+      "before_sha256": "d47a8e2fd633c61459042ab5634be8e0f97e6e3926001f87856cf0f0f92cf505",
+      "after_sha256": "e064336e1bf3cb501ad1c8bd9ee67665f05ef7f677c1d86e8c9a036b1dff5f61",
+      "documented_definitions": 1,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    },
+    "cpmodel/timings.py": {
+      "before_sha256": "6b9bd41dfa62f7c1d93edd4b2215ff06804ce4e1a42d79a8220542b0aaa04f82",
+      "after_sha256": "109b850631f23447febe3f91b1c85619a9bbb06a300a003e0ba71a42d75124aa",
+      "documented_definitions": 2,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    },
+    "cpmodel/__init__.py": {
+      "before_sha256": "27035ee4c7ee672b96c1288a2426f0eeb9f2bc536d0fc50b3ac3323f2434de5c",
+      "after_sha256": "bff47da4335489b62236503be42481ad225a4a41e10feaec860d09a1177f51c2",
+      "documented_definitions": 1,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    },
+    "cpmodel/__main__.py": {
+      "before_sha256": "ca26755cdbd3db1aab13a0bb55edff674978de5524f95ea797de0d9663924ba4",
+      "after_sha256": "3fb8e9a47ed0bfdfb9fbe65c51d448b552ccda13d4f3c734e472556eb1fd2575",
+      "documented_definitions": 2,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    },
+    "verification/verify_package.py": {
+      "before_sha256": "96bd088412abd33c3861d3785650f300784f24ed6b0133ad4aea21696467ce78",
+      "after_sha256": "f6bf402bd01c72aabb671f0f1f606e85cbfac31af439855add127ccded79661b",
+      "documented_definitions": 1,
+      "computation_ast_unchanged": true,
+      "comments_and_docstrings_english_only": true
+    }
+  },
+  "computation_ast_unchanged": true,
+  "parameters_checkpoint_and_runtime_strings_unchanged": true,
+  "prior_readability_audit_is_historical": true
+}

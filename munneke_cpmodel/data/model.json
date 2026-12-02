@@ -1,0 +1,34 @@
+{
+  "model_id": "nativepv64_selfconsistent_20261202",
+  "state_count": 64,
+  "patch_count": 20,
+  "period_s": 0.85,
+  "respiratory_period_s": 5.0,
+  "default_step_s": 3.125e-05,
+  "output_step_s": 0.001,
+  "source_time_s": 170.0,
+  "total_blood_ml": 4953.986595307938,
+  "frozen_neural_state": [
+    0.41988888471160196,
+    0.4677029992370958
+  ],
+  "conditional_inputs": {
+    "chemical": 3.7,
+    "tidal_l": 0.583
+  },
+  "base_parameters_changed": false,
+  "healthy_baseline": false,
+  "dynamic_neural_feedback": false,
+  "respiratory_drive": "已计算的5秒自主呼吸稳态驱动，线性插值周期回放",
+  "gas_exchange": false,
+  "coronary": false,
+  "renal": false,
+  "parameters_sha256": "158fa70d154f0b5e682325686317b2945fa1b8efb22023c686b3aed1b2ccce8e",
+  "pack_scalar_indices": [
+    5,
+    6,
+    7
+  ],
+  "pack_count": 12,
+  "pressure_kind": "生理外压已计入的血池源压；接口节点压另外导出"
+}

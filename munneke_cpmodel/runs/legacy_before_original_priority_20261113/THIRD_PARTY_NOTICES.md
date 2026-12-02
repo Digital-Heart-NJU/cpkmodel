@@ -1,9 +1,0 @@
-**来源与第三方说明**
-
-当前心脏方程来源为CircAdapt/Munneke2023，固定提交85d9d8bdaddb6b09902ba3578cba1721caa6e145。原始MATLAB文件、作者注释和PRef.mat保存于third_party/Munneke2023，文件保持原样，没有为其重新指定许可证。该固定提交未附独立LICENSE。当前Python实现提取其基础心脏，去掉冠脉网络和供需/耗氧调节；源码归档包含这些原始文件，归档不表示运行时启用这些机制。
-
-此前Arts2024来源d8bebc1c9dc99031abe5412e09f1af9322aa276c的原始资料仍保存在third_party/Arts2024ContractionModel及旧版备份。它不是当前运行后端，不把其Xb/Ca当作Munneke的C状态。两版源码移植与16池/呼吸耦合是本项目工作，不冒充2409 DLL的C++源码。
-
-呼吸力学来自原工程已实现的容积状态形式，上游为Bianca Maria Laudenzi、Caterina Dalmaso、Lucas Omar Muller的Cardio-respiratory-model项目，原工程记载Apache-2.0；原始许可证保留为 `third_party/respiratory_LICENSE`。
-
-原CircAdapt 2409 DLL、wrapper和其许可随此前版本备份保存，默认入口不再调用。历史使用条款不因本次源码移植而改变。源码移植尚未证明与完整MATLAB循环或原DLL逐点等价。

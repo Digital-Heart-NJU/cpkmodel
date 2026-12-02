@@ -1,0 +1,170 @@
+{
+  "only_new_model": true,
+  "model": {
+    "dataset": "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\nativepv_vascular_closure_20261201\\verification_r3_31p25us\\final_cycle.npz",
+    "integrator_step_s": 3.125e-05,
+    "output_step_s": 0.001,
+    "frozen_neural_state": [
+      0.41988888471160196,
+      0.4677029992370958
+    ],
+    "source_columns": {
+      "RA": 0,
+      "LA": 1,
+      "RV": 3,
+      "LV": 2,
+      "Ao": 24,
+      "PV": 61
+    },
+    "max_node_minus_source_difference_mmhg": {
+      "RA": 3.5083310180203027,
+      "LA": 8.164231779737431,
+      "RV": 4.911920167269322,
+      "LV": 8.496305192148014,
+      "Ao": 0.0,
+      "PV": 4.138452845229797
+    },
+    "source_definition": "obs0:4心腔源压含心包/胸膜外压；Ao=Vsa/Csa；PuVe本构跨壁压+Ppl；未加接口Z乘净流量项"
+  },
+  "selected_cycle": {
+    "start_absolute_s": 199.0198437339819,
+    "end_absolute_s": 199.87038937001242,
+    "duration_s": 0.8505456360305175,
+    "respiratory_phase_at_start": 0.8039687467963802,
+    "samples": 853,
+    "interior_samples_unchanged": true,
+    "pressure_mmhg": {
+      "RA": {
+        "min": -2.756770504463261,
+        "max": 6.498312235347654,
+        "mean": 1.2407367289701157
+      },
+      "LA": {
+        "min": -1.7684001788280936,
+        "max": 19.105051345087205,
+        "mean": 6.233535553052838
+      },
+      "RV": {
+        "min": -2.5170948192053997,
+        "max": 40.80040211330528,
+        "mean": 11.700011054256743
+      },
+      "LV": {
+        "min": 0.804441308067043,
+        "max": 155.16725585088872,
+        "mean": 53.41383224037524
+      },
+      "Ao": {
+        "min": 98.30289957932945,
+        "max": 141.30269228677747,
+        "mean": 114.82627718287242
+      },
+      "PV": {
+        "min": 4.360257420889169,
+        "max": 7.999635059769206,
+        "mean": 6.038936244175061
+      }
+    },
+    "Ppl_range_mmhg": [
+      -3.7021388562921524,
+      -3.6741732860667264
+    ]
+  },
+  "mapping": {
+    "RA": {
+      "title": "右心房",
+      "inflow": "腔静脉回流",
+      "outflow": "三尖瓣流量",
+      "obs_inflow_columns": [
+        4
+      ],
+      "obs_outflow_columns": [
+        8
+      ]
+    },
+    "LA": {
+      "title": "左心房",
+      "inflow": "肺静脉回流",
+      "outflow": "二尖瓣流量",
+      "obs_inflow_columns": [
+        5
+      ],
+      "obs_outflow_columns": [
+        9
+      ]
+    },
+    "RV": {
+      "title": "右心室",
+      "inflow": "三尖瓣流量",
+      "outflow": "肺动脉瓣流量",
+      "obs_inflow_columns": [
+        8
+      ],
+      "obs_outflow_columns": [
+        7
+      ]
+    },
+    "LV": {
+      "title": "左心室",
+      "inflow": "二尖瓣流量",
+      "outflow": "主动脉瓣流量",
+      "obs_inflow_columns": [
+        9
+      ],
+      "obs_outflow_columns": [
+        6
+      ]
+    },
+    "Ao": {
+      "title": "主动脉",
+      "inflow": "主动脉瓣流量",
+      "outflow": "体循环外周流量",
+      "obs_inflow_columns": [
+        6
+      ],
+      "obs_outflow_columns": [
+        35
+      ]
+    },
+    "PV": {
+      "title": "肺静脉",
+      "inflow": "毛细血管＋分流",
+      "outflow": "回流至左房",
+      "obs_inflow_columns": [
+        46,
+        47
+      ],
+      "obs_outflow_columns": [
+        5
+      ]
+    }
+  },
+  "upper": "血池源压",
+  "lower": "实际流入和流出血流",
+  "guide_times_s": [
+    0.0,
+    0.2,
+    0.4,
+    0.6000000000000001,
+    0.8
+  ],
+  "vertical_connectors": 30,
+  "pressure_exactly_matches_previous_figure": true,
+  "flow_pressure_same_timestamps": true,
+  "raw_interior_samples_unchanged": true,
+  "only_window_endpoints_interpolated": true,
+  "flow_independent_phase_shift_applied": false,
+  "smoothing_applied": false,
+  "source_sha256": {
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\nativepv_vascular_closure_20261201\\verification_r3_31p25us\\final_cycle.npz": "ca72325cd880a00a022fa2ea62a3fac7feb72b3a79dcd2b31d3062d48f895038",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\munneke_karamolegkos_hemodynamics_20261130\\data\\native_systemic_parameters.json": "50ef69513d44b0c7818302e3d90faaf4d056e1050f865a6b3e7d0a89711a4dc8",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\nativepv_vascular_closure_20261201\\verification_r3_31p25us\\verification.json": "8abab2d387852df058ddb80b7e6735b626d579297de81b771723de7efc9e78fb",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\nativepv_vascular_closure_20261201\\final_selection.json": "8c6152252f0ddf8d7de1754610245f64a35202278cdbeff161e3ddb44e9c44a1",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\nativepv_vascular_closure_20261201\\final_root_solution.json": "9c30e79737c32d7dbd72be45f9ba3cec1a6baa3121fa4c21653592349b7d8324",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\nativepv_vascular_closure_20261201\\final_manifest.json": "ed2d5837d0dc9a85df8239eb1b35481e1e18c95df5dc2af50d9fcfff96f94612",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\nativepv_paired_pressure_flow_20261202\\plot_paired.py": "e4dc689faa15ad0f6028844599714d15e878293e3ae5adf478cb8b38fe6b7b51",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\nativepv_source_pressure_vs2409_20261201\\plot_source_pressure.py": "54b012db41a8542cf3dbc2920bfce2a2f31c046b51a016141970af5ddeac5407",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\nativepv_source_pressure_vs2409_20261201\\压力口径核验与来源.json": "b3c67d19a6d200899d8deeee30ab954f8617eed8ea79ce468827a281ab178823",
+    "D:\\data\\OneDrive\\Desktop\\CardioPINN-Research-Agent\\runs\\nativepv_source_pressure_vs2409_20261201\\新心肺模型_血池源压.csv": "1a07985dad537d2f06d4fa4068db1292b4fcf16a909bda904d5ce5c22c071ce7"
+  }
+}
